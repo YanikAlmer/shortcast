@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>The problem</title><link rel="stylesheet" href="base.css">
+<style>
+  .land { bottom: -330px; opacity: 0.9; }
+  .stage { display: grid; grid-template-columns: 430px 1fr 1fr; grid-template-rows: auto 1fr; gap: 22px; padding: 44px 48px 48px; }
+  h2 { grid-column: 1 / -1; font-size: 64px; }
+  h2 em { font-style: normal; color: var(--high); }
+  .card { padding: 26px 28px; display: flex; flex-direction: column; }
+  .notice .med { font-size: 24px; font-weight: 600; margin: 10px 0 2px; }
+  .notice .pack { color: var(--ink3); font-size: 16px; }
+  .date { margin-top: 20px; padding: 14px 16px; border-radius: 14px; background: var(--raise); box-shadow: inset 0 0 0 1px var(--line); }
+  .date .lbl { font-size: 15px; color: var(--ink3); }
+  .date .val { font-size: 46px; margin-top: 6px; }
+  .old .val { text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: var(--critical); color: var(--ink2); }
+  .new { box-shadow: inset 0 0 0 1.5px rgba(255, 171, 102, 0.6); background: rgba(255, 171, 102, 0.1); }
+  .new .val { color: var(--high); }
+  .arrow { text-align: center; color: var(--high); font: 600 15px/1 "IBM Plex Mono", monospace; margin: 12px 0 0; }
+  .big { display: flex; align-items: baseline; gap: 12px; margin-top: 8px; }
+  .big .figure { font-size: 92px; }
+  .waffle { display: grid; grid-template-columns: repeat(27, 1fr); gap: 4px; margin-top: 16px; }
+  .waffle i { aspect-ratio: 1; border-radius: 3px; background: rgba(190, 212, 255, 0.14); }
+  .waffle i.s { background: var(--high); }
+  .waffle i.r { background: rgba(169, 200, 255, 0.4); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; font-size: 15px; color: var(--ink2); }
+  .legend b { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
+  svg text { font-family: "IBM Plex Mono", monospace; fill: var(--ink3); font-size: 13px; }
+  .foot { margin-top: auto; padding-top: 12px; }
+</style></head>
+<body style="--w: 1600px; --h: 760px">
+  <div class="scene"><div class="sky dawn"></div><div class="aurora a1" style="opacity:.25"></div><div class="aurora a4" style="opacity:.25"></div><div class="stars"></div>
+    <img class="land" src="../../../web/public/art/land-night.webp" alt=""><div class="shade"></div></div>
+  <div class="stage">
+    <h2 class="display">The announced return date <em>often slips</em></h2>
+
+    <div class="card glass deep notice">
+      <p class="cap">One real notice, Finland</p>
+      <div class="med">Ketipinor depot 50 mg</div>
+      <div class="pack">quetiapine, prolonged-release tablets, 100 pcs</div>
+      <div class="date old"><div class="lbl">Expected back, as read on 8 May 2026</div><div class="val figure">29 June 2026</div></div>
+      <p class="arrow">↓ &nbsp;same notice, read again 3 Dec 2026</p>
+      <div class="date new"><div class="lbl">Expected back now</div><div class="val figure">19 April 2027</div></div>
+      <p class="src foot">Pharmaca Fennica page: stored copy (May 2026) vs live, both read through Keenable</p>
+    </div>
+
+    <div class="card glass">
+      <p class="cap">431 announced return dates checked</p>
+      <div class="big"><span class="figure">106</span><span class="ink2" style="font-size:22px; font-weight:600">slipped: about 1 in 4</span></div>
+      <div class="waffle" id="waffle"></div>
+      <div class="legend">
+        <span><b style="background:var(--high)"></b>slipped (106)</span>
+        <span><b style="background:rgba(169,200,255,.4)"></b>ended (280)</span>
+        <span><b style="background:rgba(190,212,255,.14)"></b>recurred or still on the old date (45)</span>
+      </div>
+      <p class="src foot">Slipped = same notice still listed, end date moved more than 14 days. 296 products, captures 124–214 days apart, so this is a lower bound.</p>
+    </div>
+
+    <div class="card glass">
+      <p class="cap">How far the 106 slipped</p>
+      <div class="big"><span class="figure">7.1</span><span class="ink2" style="font-size:22px; font-weight:600">months, the median delay</span></div>
+      <svg id="hist" width="100%" height="270" viewBox="0 0 560 270"></svg>
+      <p class="src foot">Source: data/labels.jsonl, predict/README.md (make slip-backtest)</p>
+    </div>
+  </div>
+<script>
+  // 431 dates: 106 slipped, 280 ended, 24 recurred, 21 held (data/labels.jsonl).
+  const w = document.getElementById("waffle");
+  const kinds = [...Array(106).fill("s"), ...Array(280).fill("r"), ...Array(45).fill("")];
+  w.innerHTML = kinds.map((k) => `<i class="${k}"></i>`).join("");
+  // Slip size in months (floor of days / 30.44), last bin = 24.
+  const bins = [0, 2, 5, 4, 10, 6, 16, 27, 10, 12, 2, 3, 0, 0, 6, 0, 0, 2, 0, 0, 0, 0, 0, 0, 1];
+  const svg = document.getElementById("hist"), X0 = 34, W = 510, H = 215, T0 = 14, max = 30, bw = W / bins.length;
+  let s = "";
+  for (const v of [0, 10, 20, 30]) { const y = T0 + H - (v / max) * H; s += `<line x1="${X0}" x2="${X0 + W}" y1="${y}" y2="${y}" stroke="rgba(190,212,255,.12)"/><text x="${X0 - 8}" y="${y + 4}" text-anchor="end">${v}</text>`; }
+  bins.forEach((v, i) => { const h = (v / max) * H; s += `<rect x="${X0 + i * bw + 2}" y="${T0 + H - h}" width="${bw - 4}" height="${h}" rx="3" fill="${i === 7 ? "#ffab66" : "rgba(255,171,102,.55)"}"/>`; });
+  const mx = X0 + 7.06 * bw;
+  s += `<line x1="${mx}" x2="${mx}" y1="${T0 - 4}" y2="${T0 + H}" stroke="#f4f7ff" stroke-dasharray="4 4" stroke-width="1.5"/><text x="${mx + 8}" y="${T0 + 10}" style="fill:#f4f7ff">median 7.1</text>`;
+  for (const m of [0, 6, 12, 18, 24]) s += `<text x="${X0 + m * bw + bw / 2}" y="${T0 + H + 22}" text-anchor="middle">${m}</text>`;
+  s += `<text x="${X0 + W}" y="${T0 + H + 42}" text-anchor="end">months later than announced</text>`;
+  svg.innerHTML = s;
+</script>
+</body>
+</html>

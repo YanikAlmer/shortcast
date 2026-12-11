@@ -1,0 +1,12 @@
+{"id": "f1", "answer": "(b)", "raw": "(b)", "seconds": 1.0, "tokens": 100}
+{"id": "f2", "answer": "b", "raw": "b", "seconds": 1.0, "tokens": 100}
+{"id": "f3", "answer": "a", "raw": "a", "seconds": 1.0, "tokens": 100}
+{"id": "f4", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100}
+{"id": "f5", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100}
+{"id": "f6", "answer": "(c)", "raw": "(c)", "seconds": 1.0, "tokens": 100}
+{"id": "c1", "answer": "b", "raw": "b", "seconds": 1.0, "tokens": 100}
+{"id": "c2", "answer": "b", "raw": "b", "seconds": 1.0, "tokens": 100}
+{"id": "c3", "answer": "a", "raw": "a", "seconds": 1.0, "tokens": 100}
+{"id": "c4", "answer": "a", "raw": "a", "seconds": 1.0, "tokens": 100}
+{"id": "c5", "answer": null, "raw": "I think it's going down", "seconds": 3.0, "tokens": {"input": 150, "output": 10}}
+{"id": "c6", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100}

@@ -1,0 +1,175 @@
+{
+ "reasons": [
+  {
+   "type": "bwl_duration",
+   "text": "This pack is on BWL's shortage list (since 21 Aug 2026). BWL's expected end: 2 Apr 2027. BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is more than 90 days away: in the reports so far, between 76% and 89% of such packs were still short after 90 days, depending on which closures count as back in supply (about 19 of 25 with the labels used).",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_announced",
+   "text": "BWL lists a shortage of this pack that starts on 1 May 2027.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_duration",
+   "text": "This pack is on BWL's shortage list (announced for 1 May 2027). BWL gives no expected end. No return is announced.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_duration",
+   "text": "This pack is on BWL's shortage list (since 21 Aug 2026). BWL gives no expected end. No return is announced.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_duration",
+   "text": "This pack is on BWL's shortage list (since 21 Aug 2026). BWL gives no expected end. BWL's remark says the product is withdrawn from the market; no return is announced.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_duration",
+   "text": "This pack is on BWL's shortage list (since 21 Aug 2026). BWL's expected end: 20 Dec 2026. BWL's date is within 30 days or already past: in the reports so far, between 28% and 51% of such packs were still short after 30 days, depending on which closures count as back in supply (about 14 of 42 with the labels used). BWL's date is within 90 days or already past: in the reports so far, between 15% and 46% of such packs were still short after 90 days, depending on which closures count as back in supply (about 9 of 56 with the labels used).",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_duration",
+   "text": "This pack is on BWL's shortage list (since 21 Aug 2026). BWL's expected end: 20 Jan 2027. BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is within 90 days or already past: in the reports so far, about 9 of 56 such packs were still short after 90 days.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_sibling",
+   "text": "Another pack of the same substance is on BWL's shortage list now: Azithromycin Spirig HC 500 mg, Filmtabletten, since 21 Aug 2026.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_sibling",
+   "text": "Another pack of the same substance is on BWL's shortage list now: Azithromycin-Mepha 500 mg, Filmtabletten, since 2 Sep 2026 (2 open reports for this substance).",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_sibling",
+   "text": "Another pack of the same substance was on BWL's shortage list in the last 90 days: Azithromycin-Mepha 500 mg, Filmtabletten (last listed 6 Dec 2026).",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_sibling",
+   "text": "A pack of the same substance is being withdrawn from the market (BWL remark): Azithromycin Spirig HC 500 mg, Filmtabletten.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_announced",
+   "text": "BWL lists a coming shortage of another pack of the same substance: Azithromycin-Mepha 500 mg, Filmtabletten, from 1 Feb 2027.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "bwl_sibling",
+   "text": "A related medicine in the same chemical group (J01FA) is on BWL's shortage list: BWL NAME.",
+   "source_label": "BWL shortage report (open data, LINDAS)"
+  },
+  {
+   "type": "illness_wave",
+   "text": "RSV in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.2. Children's fever medicine sells faster in this wave (draft map, to be confirmed by a pharmacist).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  },
+  {
+   "type": "illness_wave",
+   "text": "Flu in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.76. Children's fever medicine sells faster in this wave (draft map, to be confirmed by a pharmacist).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  },
+  {
+   "type": "illness_wave",
+   "text": "Flu in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.76. Flu antiviral sells faster in this wave (draft map, to be confirmed by a pharmacist).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  },
+  {
+   "type": "illness_wave",
+   "text": "Flu in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.76. Fever and pain sells faster in this wave (draft map, to be confirmed by a pharmacist).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  },
+  {
+   "type": "illness_wave",
+   "text": "COVID-19 in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.3. Fever and pain sells faster in this wave (draft map, to be confirmed by a pharmacist). COVID is less reliable as an alarm: in past seasons this forecast caught 4 of 15 surges, and about one in four of its 17 surge alerts was right (flu: 52 of 63 surges caught).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  },
+  {
+   "type": "illness_wave",
+   "text": "RSV in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.2. Fever and pain sells faster in this wave (draft map, to be confirmed by a pharmacist).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  },
+  {
+   "type": "illness_wave",
+   "text": "Flu in Switzerland: 80 → 100 lab-confirmed cases in the last two weeks (to 2026-W48). Forecast for the next two weeks: ×1.76. Flu antiviral sells faster in this wave (draft map, to be confirmed by a pharmacist).",
+   "source_label": "BAG Infectious Diseases Dashboard"
+  }
+ ],
+ "supplier_notes": [
+  "Not on BWL's list of vital substances, so there is no supplier forecast for this pack.",
+  "Rank 120 of 1 vital substances this week. In past weeks, 3% of substances ranked below 30 or without a signal got a new BWL report within six weeks (208 of 6,460 weekly entries; all substances: 4%). It does not foresee shortages of substances with no open report.",
+  "Rank 14 of 1 vital substances this week. This is a follow-on warning: it rises when BWL recently reported another pack of this substance, or of a related one, short. In past weeks, about one in ten substances ranked 11 to 30 got a new BWL report within six weeks, usually for another pack (11%, 43 of 400 weekly entries from 9 substances; 90% interval 4 to 17%; all substances: 4%). It does not foresee shortages of substances with no open report.",
+  "Rank 3 of 1 vital substances this week. This is a follow-on warning: it rises when BWL recently reported another pack of this substance, or of a related one, short. In past weeks, about one in five substances in the top 10 got a new BWL report within six weeks, usually for another pack (21%, 42 of 200 weekly entries from 9 substances; 90% interval 13 to 29%; all substances: 4%). It does not foresee shortages of substances with no open report.",
+  "Rank 40 of 1 vital substances this week. In past weeks, 3% of substances ranked below 30 or without a signal got a new BWL report within six weeks (208 of 6,460 weekly entries; all substances: 4%). It does not foresee shortages of substances with no open report.",
+  "The supplier cannot deliver this pack now or soon: no order quantity. Look at the alternatives instead."
+ ],
+ "shelf_notes": [
+  "Antibiotic for bacterial waves (strep A): no weekly Swiss series for this wave yet, so no forecast. Shown for context.",
+  "Children's fever medicine: demand about ×1.38 over the next two weeks, so your stock lasts about 2.2 days instead of 3.",
+  "Flu antiviral: demand about ×1.76 over the next two weeks, so your stock lasts about 5.7 days instead of 10.",
+  "Flu antiviral: no wave expected to move demand. Stock lasts about 10 days.",
+  "Macrolide (Mycoplasma): no weekly Swiss series for this wave yet, so no forecast. Shown for context.",
+  "No usage given, so no sell-out date. Enter monthly usage to get one."
+ ],
+ "categories": {
+  "fever_pain": "Fever and pain",
+  "kids_fever": "Children's fever medicine",
+  "cough_cold": "Cough and cold",
+  "inhaler": "Salbutamol inhaler",
+  "flu_antiviral": "Flu antiviral",
+  "bacterial": "Antibiotic for bacterial waves (strep A)",
+  "mycoplasma": "Macrolide (Mycoplasma)"
+ },
+ "illness_map": [
+  {
+   "wave": "Flu, RSV and COVID",
+   "medicines": "Paracetamol and ibuprofen, above all children's syrups; cough and cold products; salbutamol inhalers",
+   "categories": [
+    "fever_pain",
+    "kids_fever",
+    "cough_cold",
+    "inhaler"
+   ]
+  },
+  {
+   "wave": "Flu",
+   "medicines": "Oseltamivir",
+   "categories": [
+    "flu_antiviral"
+   ]
+  },
+  {
+   "wave": "Bacterial waves such as strep A",
+   "medicines": "Amoxicillin, amoxicillin with clavulanic acid, penicillin V",
+   "categories": [
+    "bacterial"
+   ]
+  },
+  {
+   "wave": "Mycoplasma",
+   "medicines": "Macrolides",
+   "categories": [
+    "mycoplasma"
+   ]
+  }
+ ],
+ "pathogens": {
+  "flu": "Flu",
+  "covid": "COVID-19",
+  "rsv": "RSV"
+ },
+ "labels": [
+  "BWL shortage report (open data, LINDAS)",
+  "BAG Infectious Diseases Dashboard"
+ ],
+ "units": [
+  "RSV detections in Sentinella samples",
+  "lab-confirmed cases"
+ ]
+}

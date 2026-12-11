@@ -1,0 +1,9011 @@
+{
+ "split": "dev",
+ "full": true,
+ "regression_check": false,
+ "date": "2026-12-07",
+ "commit": "84ee68e",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v3",
+ "turn_budget": 8,
+ "runs_per_case": 8,
+ "as_of": "2026-12-06",
+ "wall_seconds": 283,
+ "log": "data/evals/resolver/dev-dev-arc74/runs.jsonl",
+ "pass_rule": {
+  "plan_match": 0.85,
+  "steps_without_source": 0,
+  "failed_runs_share": 0.05
+ },
+ "margin": 0.1,
+ "workflow": {
+  "runs": 104,
+  "cases": 13,
+  "plan_match": 1.0,
+  "raw_plan_match": null,
+  "cases_all_runs_match": 13,
+  "cases_majority_match": 13,
+  "steps_without_source": 0,
+  "failed_runs": 0,
+  "failed_runs_share": 0.0,
+  "runs_with_intervention": 0.0,
+  "interventions_per_run": 0.0,
+  "interventions_by_rule": {},
+  "run_agreement": 1.0,
+  "mean_turns": 1.0,
+  "mean_tool_calls": 6.0,
+  "tool_errors": 0,
+  "tool_use": {
+   "check_foreign_pack": 104,
+   "check_partial_quantity": 104,
+   "find_interchangeable": 104,
+   "fixed_citations": 104,
+   "get_forecast": 104,
+   "get_shortage": 104
+  },
+  "model_calls": 0,
+  "mean_tokens": 0,
+  "tokens_total": 0,
+  "mean_seconds": 0.02,
+  "per_case": {
+   "azithromycin-spirig-500": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none": 8
+    },
+    "why": {}
+   },
+   "prednison-spirig-5": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "caspofungin-viatris-50": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "rimstar": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "no step|see_doctor|ask_new_prescription": 8
+    },
+    "why": {}
+   },
+   "holoxan-2g": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "bwl_supply|set_aside|none": 8
+    },
+    "why": {}
+   },
+   "succinolin-100": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "tavanic-iv-500": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "amoxi-mepha-500": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "ciproxin-suspension-5g": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "tamiflu-75": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "moxifloxacin-mepha": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "docetaxel-teva-80": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "no step|back_in_stock|none": 8
+    },
+    "why": {}
+   },
+   "itraconazol-sandoz-100": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none": 8
+    },
+    "why": {}
+   }
+  },
+  "per_branch": {
+   "back in stock": {
+    "matches": 8,
+    "runs": 8
+   },
+   "interchangeable pack": {
+    "matches": 32,
+    "runs": 32
+   },
+   "none available": {
+    "matches": 8,
+    "runs": 8
+   },
+   "nothing but the prescriber": {
+    "matches": 8,
+    "runs": 8
+   },
+   "only another strength": {
+    "matches": 24,
+    "runs": 24
+   },
+   "partial quantity": {
+    "matches": 16,
+    "runs": 16
+   },
+   "strength not in the name": {
+    "matches": 8,
+    "runs": 8
+   }
+  }
+ },
+ "agent": {
+  "runs": 104,
+  "cases": 13,
+  "plan_match": 1.0,
+  "raw_plan_match": 0.99,
+  "cases_all_runs_match": 13,
+  "cases_majority_match": 13,
+  "steps_without_source": 0,
+  "failed_runs": 0,
+  "failed_runs_share": 0.0,
+  "runs_with_intervention": 0.01,
+  "interventions_per_run": 0.01,
+  "interventions_by_rule": {
+   "source": 1
+  },
+  "run_agreement": 1.0,
+  "mean_turns": 2.08,
+  "mean_tool_calls": 3.99,
+  "tool_errors": 0,
+  "tool_use": {
+   "check_foreign_pack": 4,
+   "check_partial_quantity": 104,
+   "find_interchangeable": 104,
+   "get_forecast": 89,
+   "get_shortage": 104,
+   "search_guidance": 10
+  },
+  "model_calls": 216,
+  "mean_tokens": 14135,
+  "tokens_total": 1470059,
+  "mean_seconds": 10.6,
+  "per_case": {
+   "azithromycin-spirig-500": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none": 8
+    },
+    "why": {}
+   },
+   "prednison-spirig-5": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "caspofungin-viatris-50": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "rimstar": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "no step|see_doctor|ask_new_prescription": 8
+    },
+    "why": {}
+   },
+   "holoxan-2g": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "bwl_supply|set_aside|none": 8
+    },
+    "why": {}
+   },
+   "succinolin-100": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "tavanic-iv-500": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "amoxi-mepha-500": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution": 8
+    },
+    "why": {}
+   },
+   "ciproxin-suspension-5g": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "tamiflu-75": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "moxifloxacin-mepha": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "other_strength_or_form|solution_ready|ask_agreement": 8
+    },
+    "why": {}
+   },
+   "docetaxel-teva-80": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "no step|back_in_stock|none": 8
+    },
+    "why": {}
+   },
+   "itraconazol-sandoz-100": {
+    "matches": 8,
+    "runs": 8,
+    "signatures": {
+     "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none": 8
+    },
+    "why": {}
+   }
+  },
+  "per_branch": {
+   "back in stock": {
+    "matches": 8,
+    "runs": 8
+   },
+   "interchangeable pack": {
+    "matches": 32,
+    "runs": 32
+   },
+   "none available": {
+    "matches": 8,
+    "runs": 8
+   },
+   "nothing but the prescriber": {
+    "matches": 8,
+    "runs": 8
+   },
+   "only another strength": {
+    "matches": 24,
+    "runs": 24
+   },
+   "partial quantity": {
+    "matches": 16,
+    "runs": 16
+   },
+   "strength not in the name": {
+    "matches": 8,
+    "runs": 8
+   }
+  }
+ },
+ "agent_passed": true,
+ "verdict": "as good: the workflow ships",
+ "runs": [
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.06
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680701910032",
+      "7680677610011",
+      "7680677610028"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680508210021",
+      "7680696400037",
+      "7680696400044"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680604940082",
+      "7680508210038",
+      "7680508210045"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.08
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "rimstar",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680602450118",
+      "7680602450125",
+      "7680590850082"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680407120056",
+      "7680688150025",
+      "7680562030016",
+      "7680562030030"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390045",
+      "7680569390052",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.05
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680552130047",
+      "7680552130061",
+      "7680631830011"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.07
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.06
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.03
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.02
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "workflow",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": null,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680575440086",
+      "7680575440093",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 1,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "check_foreign_pack",
+    "fixed_citations"
+   ],
+   "tool_errors": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.01
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680574820056",
+      "7680534880014",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680574820018",
+      "7680534880137",
+      "7680676540012"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12960,
+   "output_tokens": 966,
+   "seconds": 9.6
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680574820056",
+      "7680534880014",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680574820018",
+      "7680534880137",
+      "7680701910032"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13510,
+   "output_tokens": 1050,
+   "seconds": 9.5
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680534880014",
+      "7680574820056",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680534880137",
+      "7680574820018",
+      "7680676540012"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13565,
+   "output_tokens": 1107,
+   "seconds": 10.9
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680534880014",
+      "7680574820056",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680534880137",
+      "7680574820018",
+      "7680676540012"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13497,
+   "output_tokens": 1041,
+   "seconds": 10.1
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680574820056",
+      "7680534880014",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680574820018",
+      "7680534880137",
+      "7680701910018"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13474,
+   "output_tokens": 1013,
+   "seconds": 9.7
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680701910025",
+      "7680677610035",
+      "7680534880014",
+      "7680574820056"
+     ],
+     "other_strength_or_form": [
+      "7680701910018",
+      "7680677610011",
+      "7680534880137",
+      "7680574820018"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13600,
+   "output_tokens": 1136,
+   "seconds": 10.4
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680574820056",
+      "7680534880014",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680574820018",
+      "7680534880137",
+      "7680701910018"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13497,
+   "output_tokens": 1032,
+   "seconds": 10.5
+  },
+  {
+   "case": "azithromycin-spirig-500",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680677610035",
+      "7680574820056",
+      "7680534880014",
+      "7680701910025"
+     ],
+     "other_strength_or_form": [
+      "7680677610011",
+      "7680574820018",
+      "7680534880137",
+      "7680676540012"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13374,
+   "output_tokens": 915,
+   "seconds": 9.7
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680293490370",
+      "7680587610019",
+      "7680508210014",
+      "7680696400037"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680508210038",
+      "7680696400013",
+      "7680696400051"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14549,
+   "output_tokens": 1167,
+   "seconds": 11.1
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490370",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680508210038",
+      "7680696400051"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14495,
+   "output_tokens": 1106,
+   "seconds": 10.3
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490455",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680508210038",
+      "7680508210052",
+      "7680696400013"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14573,
+   "output_tokens": 1199,
+   "seconds": 11.5
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490370",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680508210038",
+      "7680696400013"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14510,
+   "output_tokens": 1130,
+   "seconds": 11.1
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490370",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680508210038",
+      "7680604940075",
+      "7680696400013",
+      "7680508210052"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14535,
+   "output_tokens": 1160,
+   "seconds": 11.0
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490455",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680508210038",
+      "7680696400051",
+      "7680604940075"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14496,
+   "output_tokens": 1115,
+   "seconds": 10.5
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490370",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680508210038",
+      "7680696400051",
+      "7680696400013"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14503,
+   "output_tokens": 1124,
+   "seconds": 10.2
+  },
+  {
+   "case": "prednison-spirig-5",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680508210014",
+      "7680696400037",
+      "7680293490370",
+      "7680587610019"
+     ],
+     "other_strength_or_form": [
+      "7680604940075",
+      "7680508210038",
+      "7680696400013",
+      "7680696400051"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 14574,
+   "output_tokens": 1196,
+   "seconds": 11.7
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13083,
+   "output_tokens": 1036,
+   "seconds": 9.6
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 17356,
+   "output_tokens": 1175,
+   "seconds": 10.7
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12927,
+   "output_tokens": 878,
+   "seconds": 8.6
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13053,
+   "output_tokens": 1012,
+   "seconds": 9.2
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13108,
+   "output_tokens": 1055,
+   "seconds": 9.7
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13105,
+   "output_tokens": 1063,
+   "seconds": 10.6
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13034,
+   "output_tokens": 991,
+   "seconds": 9.4
+  },
+  {
+   "case": "caspofungin-viatris-50",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680684330018",
+      "7680694530019",
+      "7680667160014"
+     ],
+     "other_strength_or_form": [
+      "7680684330025",
+      "7680694530026",
+      "7680667160021",
+      "7680671860047"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12951,
+   "output_tokens": 910,
+   "seconds": 8.5
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11244,
+   "output_tokens": 832,
+   "seconds": 9.7
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance",
+    "check_foreign_pack"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 23129,
+   "output_tokens": 1563,
+   "seconds": 23.1
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 21960,
+   "output_tokens": 1396,
+   "seconds": 22.5
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11226,
+   "output_tokens": 818,
+   "seconds": 9.1
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance",
+    "check_foreign_pack"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 35380,
+   "output_tokens": 2167,
+   "seconds": 18.6
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance",
+    "check_foreign_pack"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 23145,
+   "output_tokens": 1648,
+   "seconds": 17.8
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "search_guidance",
+    "check_foreign_pack"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 26376,
+   "output_tokens": 1672,
+   "seconds": 18.0
+  },
+  {
+   "case": "rimstar",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "see_doctor",
+    "purpose": "ask_new_prescription"
+   },
+   "signature": "no step|see_doctor|ask_new_prescription",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance",
+    "search_guidance"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 26801,
+   "output_tokens": 1828,
+   "seconds": 17.7
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11667,
+   "output_tokens": 785,
+   "seconds": 8.6
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11623,
+   "output_tokens": 746,
+   "seconds": 8.4
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11628,
+   "output_tokens": 750,
+   "seconds": 8.9
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11114,
+   "output_tokens": 709,
+   "seconds": 8.2
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11139,
+   "output_tokens": 722,
+   "seconds": 8.4
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 19439,
+   "output_tokens": 1226,
+   "seconds": 11.2
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11191,
+   "output_tokens": 785,
+   "seconds": 8.7
+  },
+  {
+   "case": "holoxan-2g",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply"
+    ],
+    "packs": {},
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11689,
+   "output_tokens": 813,
+   "seconds": 8.5
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 23531,
+   "output_tokens": 1813,
+   "seconds": 17.6
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11623,
+   "output_tokens": 885,
+   "seconds": 8.6
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11620,
+   "output_tokens": 897,
+   "seconds": 8.6
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11664,
+   "output_tokens": 936,
+   "seconds": 9.1
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11137,
+   "output_tokens": 880,
+   "seconds": 9.9
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11619,
+   "output_tokens": 895,
+   "seconds": 9.6
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11211,
+   "output_tokens": 948,
+   "seconds": 10.5
+  },
+  {
+   "case": "succinolin-100",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680699390014"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 3,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast",
+    "search_guidance",
+    "search_guidance"
+   ],
+   "tool_errors": 0,
+   "model_calls": 3,
+   "tokens": 28332,
+   "output_tokens": 2279,
+   "seconds": 21.8
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450118",
+      "7680590850105",
+      "7680543650554"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13472,
+   "output_tokens": 1325,
+   "seconds": 12.4
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044",
+      "7680618160049"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680590850082",
+      "7680543650479"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13436,
+   "output_tokens": 1282,
+   "seconds": 11.0
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680590850082",
+      "7680543650479"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13553,
+   "output_tokens": 1399,
+   "seconds": 13.0
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680590850082",
+      "7680543650479"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13344,
+   "output_tokens": 1197,
+   "seconds": 10.9
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680590850082",
+      "7680543650479"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12910,
+   "output_tokens": 1237,
+   "seconds": 11.4
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450125",
+      "7680590850129",
+      "7680543650639"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13360,
+   "output_tokens": 1207,
+   "seconds": 11.2
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680590850082",
+      "7680543650479"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13391,
+   "output_tokens": 1238,
+   "seconds": 11.5
+  },
+  {
+   "case": "tavanic-iv-500",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": false,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680618160032",
+      "7680622070044"
+     ],
+     "other_strength_or_form": [
+      "7680602450101",
+      "7680590850082",
+      "7680543650479"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [
+    {
+     "rule": "source",
+     "where": "step 1 (bwl_supply)",
+     "what": "step dropped: BWL's remark is not quoted"
+    }
+   ],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13524,
+   "output_tokens": 1382,
+   "seconds": 11.8
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680449110350",
+      "7680449110275",
+      "7680499241356",
+      "7680562030054"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12628,
+   "output_tokens": 1111,
+   "seconds": 9.9
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680449110350",
+      "7680449110275",
+      "7680499241356",
+      "7680562030054"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12607,
+   "output_tokens": 1077,
+   "seconds": 10.5
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680449110350",
+      "7680449110275",
+      "7680562030054"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12595,
+   "output_tokens": 1072,
+   "seconds": 9.8
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680562030054",
+      "7680667110019",
+      "7680449110350",
+      "7680449110275"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12604,
+   "output_tokens": 1086,
+   "seconds": 10.5
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680562030054",
+      "7680667110019",
+      "7680449110350",
+      "7680499241356"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12595,
+   "output_tokens": 1074,
+   "seconds": 10.0
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680562030054",
+      "7680667110019",
+      "7680449110350",
+      "7680449110275"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12591,
+   "output_tokens": 1068,
+   "seconds": 10.1
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680449110350",
+      "7680449110275",
+      "7680499241356",
+      "7680562030054"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12627,
+   "output_tokens": 1097,
+   "seconds": 13.1
+  },
+  {
+   "case": "amoxi-mepha-500",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form",
+     "partial_quantity",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680499241196"
+     ],
+     "other_strength_or_form": [
+      "7680449110350",
+      "7680449110275",
+      "7680499241356",
+      "7680562030054"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "inform_substitution"
+   },
+   "signature": "other_strength_or_form+partial_quantity+same_substance_pack|set_aside|inform_substitution",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12635,
+   "output_tokens": 1107,
+   "seconds": 10.0
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950607",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13023,
+   "output_tokens": 1091,
+   "seconds": 10.7
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950447",
+      "7680477950607"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13032,
+   "output_tokens": 1102,
+   "seconds": 11.1
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950447",
+      "7680477950607"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12920,
+   "output_tokens": 995,
+   "seconds": 9.9
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950447",
+      "7680477950607"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12997,
+   "output_tokens": 1061,
+   "seconds": 11.4
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680477950607",
+      "7680477950447",
+      "7680569390052"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 22185,
+   "output_tokens": 1639,
+   "seconds": 14.6
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950447",
+      "7680477950607"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13033,
+   "output_tokens": 1103,
+   "seconds": 11.4
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950447",
+      "7680477950607"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 21130,
+   "output_tokens": 1576,
+   "seconds": 12.8
+  },
+  {
+   "case": "ciproxin-suspension-5g",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680569390038",
+      "7680569390052",
+      "7680477950607",
+      "7680477950447"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12967,
+   "output_tokens": 1042,
+   "seconds": 10.2
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11191,
+   "output_tokens": 883,
+   "seconds": 9.2
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11216,
+   "output_tokens": 905,
+   "seconds": 9.0
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "get_forecast",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11125,
+   "output_tokens": 810,
+   "seconds": 8.1
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11187,
+   "output_tokens": 878,
+   "seconds": 9.4
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11120,
+   "output_tokens": 808,
+   "seconds": 9.2
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11208,
+   "output_tokens": 893,
+   "seconds": 9.1
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11195,
+   "output_tokens": 881,
+   "seconds": 9.4
+  },
+  {
+   "case": "tamiflu-75",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680551960034",
+      "7680551960058",
+      "7680561760037"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 11232,
+   "output_tokens": 911,
+   "seconds": 9.1
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12324,
+   "output_tokens": 984,
+   "seconds": 9.6
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12920,
+   "output_tokens": 1103,
+   "seconds": 11.7
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12848,
+   "output_tokens": 1034,
+   "seconds": 10.4
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12885,
+   "output_tokens": 1065,
+   "seconds": 10.5
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12793,
+   "output_tokens": 977,
+   "seconds": 9.3
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12887,
+   "output_tokens": 1065,
+   "seconds": 10.0
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013",
+      "7680552130047"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12893,
+   "output_tokens": 1083,
+   "seconds": 10.6
+  },
+  {
+   "case": "moxifloxacin-mepha",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "other_strength_or_form"
+    ],
+    "packs": {
+     "other_strength_or_form": [
+      "7680552130023",
+      "7680631830011",
+      "7680653830013"
+     ]
+    },
+    "script": "solution_ready",
+    "purpose": "ask_agreement"
+   },
+   "signature": "other_strength_or_form|solution_ready|ask_agreement",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12853,
+   "output_tokens": 1043,
+   "seconds": 9.8
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13051,
+   "output_tokens": 395,
+   "seconds": 6.1
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 17702,
+   "output_tokens": 583,
+   "seconds": 7.4
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13042,
+   "output_tokens": 389,
+   "seconds": 5.6
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13052,
+   "output_tokens": 393,
+   "seconds": 6.0
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13055,
+   "output_tokens": 396,
+   "seconds": 6.0
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 12881,
+   "output_tokens": 371,
+   "seconds": 6.3
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13056,
+   "output_tokens": 391,
+   "seconds": 5.7
+  },
+  {
+   "case": "docetaxel-teva-80",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [],
+    "packs": {},
+    "script": "back_in_stock",
+    "purpose": "none"
+   },
+   "signature": "no step|back_in_stock|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13046,
+   "output_tokens": 391,
+   "seconds": 6.5
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 1,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13130,
+   "output_tokens": 1021,
+   "seconds": 9.6
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 2,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13648,
+   "output_tokens": 1064,
+   "seconds": 10.8
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 3,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13616,
+   "output_tokens": 1037,
+   "seconds": 9.9
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 4,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13709,
+   "output_tokens": 1129,
+   "seconds": 10.2
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 5,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13644,
+   "output_tokens": 1051,
+   "seconds": 9.8
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 6,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680574930076",
+      "7680536300145"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13650,
+   "output_tokens": 1069,
+   "seconds": 10.8
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 7,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019",
+      "7680573680026",
+      "7680573680033"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13158,
+   "output_tokens": 1052,
+   "seconds": 9.9
+  },
+  {
+   "case": "itraconazol-sandoz-100",
+   "mode": "agent",
+   "run": 8,
+   "status": "ok",
+   "error": null,
+   "match": true,
+   "why": [],
+   "raw_match": true,
+   "outcome": {
+    "kinds": [
+     "bwl_supply",
+     "other_strength_or_form",
+     "same_substance_pack"
+    ],
+    "packs": {
+     "same_substance_pack": [
+      "7680573680019"
+     ],
+     "other_strength_or_form": [
+      "7680575440079",
+      "7680536300145",
+      "7680574930076"
+     ]
+    },
+    "script": "set_aside",
+    "purpose": "none"
+   },
+   "signature": "bwl_supply+other_strength_or_form+same_substance_pack|set_aside|none",
+   "steps_without_source": [],
+   "interventions": [],
+   "turns": 2,
+   "tools": [
+    "get_shortage",
+    "find_interchangeable",
+    "check_partial_quantity",
+    "get_forecast"
+   ],
+   "tool_errors": 0,
+   "model_calls": 2,
+   "tokens": 13766,
+   "output_tokens": 1183,
+   "seconds": 10.8
+  }
+ ]
+}

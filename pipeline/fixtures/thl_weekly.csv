@@ -1,0 +1,2333 @@
+# source: https://sampo.thl.fi/pivot/prod/en/ttr/casesweek/fact_ttr_casesweek.csv?row=yearweek-1240687L&column=nidrreportgroup-877719.877997.877943.1131307.878195&filter=measure-877837
+# fetched_at: 2026-12-03T12:54:38+00:00 (Keenable fetch, live)
+Reporting group;Time;val
+Influenza;Year 2018 Week 01;1227
+RSV;Year 2018 Week 01;580
+Coronavirus SARS-CoV-2;Year 2018 Week 01;
+Rhinovirus;Year 2018 Week 01;19
+Mycoplasma;Year 2018 Week 01;57
+Influenza;Year 2018 Week 02;1001
+RSV;Year 2018 Week 02;498
+Coronavirus SARS-CoV-2;Year 2018 Week 02;
+Rhinovirus;Year 2018 Week 02;22
+Mycoplasma;Year 2018 Week 02;62
+Influenza;Year 2018 Week 03;1226
+RSV;Year 2018 Week 03;499
+Coronavirus SARS-CoV-2;Year 2018 Week 03;
+Rhinovirus;Year 2018 Week 03;28
+Mycoplasma;Year 2018 Week 03;46
+Influenza;Year 2018 Week 04;1650
+RSV;Year 2018 Week 04;634
+Coronavirus SARS-CoV-2;Year 2018 Week 04;
+Rhinovirus;Year 2018 Week 04;27
+Mycoplasma;Year 2018 Week 04;55
+Influenza;Year 2018 Week 05;2029
+RSV;Year 2018 Week 05;669
+Coronavirus SARS-CoV-2;Year 2018 Week 05;
+Rhinovirus;Year 2018 Week 05;18
+Mycoplasma;Year 2018 Week 05;65
+Influenza;Year 2018 Week 06;2501
+RSV;Year 2018 Week 06;639
+Coronavirus SARS-CoV-2;Year 2018 Week 06;
+Rhinovirus;Year 2018 Week 06;22
+Mycoplasma;Year 2018 Week 06;49
+Influenza;Year 2018 Week 07;3116
+RSV;Year 2018 Week 07;693
+Coronavirus SARS-CoV-2;Year 2018 Week 07;
+Rhinovirus;Year 2018 Week 07;22
+Mycoplasma;Year 2018 Week 07;64
+Influenza;Year 2018 Week 08;3497
+RSV;Year 2018 Week 08;659
+Coronavirus SARS-CoV-2;Year 2018 Week 08;
+Rhinovirus;Year 2018 Week 08;19
+Mycoplasma;Year 2018 Week 08;57
+Influenza;Year 2018 Week 09;3647
+RSV;Year 2018 Week 09;614
+Coronavirus SARS-CoV-2;Year 2018 Week 09;
+Rhinovirus;Year 2018 Week 09;34
+Mycoplasma;Year 2018 Week 09;51
+Influenza;Year 2018 Week 10;3159
+RSV;Year 2018 Week 10;490
+Coronavirus SARS-CoV-2;Year 2018 Week 10;
+Rhinovirus;Year 2018 Week 10;30
+Mycoplasma;Year 2018 Week 10;52
+Influenza;Year 2018 Week 11;2990
+RSV;Year 2018 Week 11;443
+Coronavirus SARS-CoV-2;Year 2018 Week 11;
+Rhinovirus;Year 2018 Week 11;33
+Mycoplasma;Year 2018 Week 11;39
+Influenza;Year 2018 Week 12;2372
+RSV;Year 2018 Week 12;374
+Coronavirus SARS-CoV-2;Year 2018 Week 12;
+Rhinovirus;Year 2018 Week 12;23
+Mycoplasma;Year 2018 Week 12;41
+Influenza;Year 2018 Week 13;1892
+RSV;Year 2018 Week 13;272
+Coronavirus SARS-CoV-2;Year 2018 Week 13;
+Rhinovirus;Year 2018 Week 13;37
+Mycoplasma;Year 2018 Week 13;27
+Influenza;Year 2018 Week 14;1448
+RSV;Year 2018 Week 14;212
+Coronavirus SARS-CoV-2;Year 2018 Week 14;
+Rhinovirus;Year 2018 Week 14;42
+Mycoplasma;Year 2018 Week 14;26
+Influenza;Year 2018 Week 15;1005
+RSV;Year 2018 Week 15;154
+Coronavirus SARS-CoV-2;Year 2018 Week 15;
+Rhinovirus;Year 2018 Week 15;30
+Mycoplasma;Year 2018 Week 15;35
+Influenza;Year 2018 Week 16;753
+RSV;Year 2018 Week 16;133
+Coronavirus SARS-CoV-2;Year 2018 Week 16;
+Rhinovirus;Year 2018 Week 16;36
+Mycoplasma;Year 2018 Week 16;29
+Influenza;Year 2018 Week 17;508
+RSV;Year 2018 Week 17;83
+Coronavirus SARS-CoV-2;Year 2018 Week 17;
+Rhinovirus;Year 2018 Week 17;46
+Mycoplasma;Year 2018 Week 17;28
+Influenza;Year 2018 Week 18;342
+RSV;Year 2018 Week 18;66
+Coronavirus SARS-CoV-2;Year 2018 Week 18;
+Rhinovirus;Year 2018 Week 18;46
+Mycoplasma;Year 2018 Week 18;35
+Influenza;Year 2018 Week 19;202
+RSV;Year 2018 Week 19;46
+Coronavirus SARS-CoV-2;Year 2018 Week 19;
+Rhinovirus;Year 2018 Week 19;42
+Mycoplasma;Year 2018 Week 19;34
+Influenza;Year 2018 Week 20;96
+RSV;Year 2018 Week 20;19
+Coronavirus SARS-CoV-2;Year 2018 Week 20;
+Rhinovirus;Year 2018 Week 20;52
+Mycoplasma;Year 2018 Week 20;33
+Influenza;Year 2018 Week 21;51
+RSV;Year 2018 Week 21;13
+Coronavirus SARS-CoV-2;Year 2018 Week 21;
+Rhinovirus;Year 2018 Week 21;28
+Mycoplasma;Year 2018 Week 21;36
+Influenza;Year 2018 Week 22;22
+RSV;Year 2018 Week 22;9
+Coronavirus SARS-CoV-2;Year 2018 Week 22;
+Rhinovirus;Year 2018 Week 22;34
+Mycoplasma;Year 2018 Week 22;21
+Influenza;Year 2018 Week 23;11
+RSV;Year 2018 Week 23;4
+Coronavirus SARS-CoV-2;Year 2018 Week 23;
+Rhinovirus;Year 2018 Week 23;41
+Mycoplasma;Year 2018 Week 23;27
+Influenza;Year 2018 Week 24;8
+RSV;Year 2018 Week 24;8
+Coronavirus SARS-CoV-2;Year 2018 Week 24;
+Rhinovirus;Year 2018 Week 24;32
+Mycoplasma;Year 2018 Week 24;19
+Influenza;Year 2018 Week 25;4
+RSV;Year 2018 Week 25;6
+Coronavirus SARS-CoV-2;Year 2018 Week 25;
+Rhinovirus;Year 2018 Week 25;20
+Mycoplasma;Year 2018 Week 25;19
+Influenza;Year 2018 Week 26;1
+RSV;Year 2018 Week 26;0
+Coronavirus SARS-CoV-2;Year 2018 Week 26;
+Rhinovirus;Year 2018 Week 26;20
+Mycoplasma;Year 2018 Week 26;21
+Influenza;Year 2018 Week 27;1
+RSV;Year 2018 Week 27;4
+Coronavirus SARS-CoV-2;Year 2018 Week 27;
+Rhinovirus;Year 2018 Week 27;10
+Mycoplasma;Year 2018 Week 27;19
+Influenza;Year 2018 Week 28;0
+RSV;Year 2018 Week 28;1
+Coronavirus SARS-CoV-2;Year 2018 Week 28;
+Rhinovirus;Year 2018 Week 28;25
+Mycoplasma;Year 2018 Week 28;22
+Influenza;Year 2018 Week 29;1
+RSV;Year 2018 Week 29;0
+Coronavirus SARS-CoV-2;Year 2018 Week 29;
+Rhinovirus;Year 2018 Week 29;15
+Mycoplasma;Year 2018 Week 29;14
+Influenza;Year 2018 Week 30;0
+RSV;Year 2018 Week 30;2
+Coronavirus SARS-CoV-2;Year 2018 Week 30;
+Rhinovirus;Year 2018 Week 30;19
+Mycoplasma;Year 2018 Week 30;10
+Influenza;Year 2018 Week 31;0
+RSV;Year 2018 Week 31;0
+Coronavirus SARS-CoV-2;Year 2018 Week 31;
+Rhinovirus;Year 2018 Week 31;21
+Mycoplasma;Year 2018 Week 31;14
+Influenza;Year 2018 Week 32;1
+RSV;Year 2018 Week 32;2
+Coronavirus SARS-CoV-2;Year 2018 Week 32;
+Rhinovirus;Year 2018 Week 32;26
+Mycoplasma;Year 2018 Week 32;24
+Influenza;Year 2018 Week 33;0
+RSV;Year 2018 Week 33;0
+Coronavirus SARS-CoV-2;Year 2018 Week 33;
+Rhinovirus;Year 2018 Week 33;33
+Mycoplasma;Year 2018 Week 33;19
+Influenza;Year 2018 Week 34;0
+RSV;Year 2018 Week 34;1
+Coronavirus SARS-CoV-2;Year 2018 Week 34;
+Rhinovirus;Year 2018 Week 34;30
+Mycoplasma;Year 2018 Week 34;16
+Influenza;Year 2018 Week 35;0
+RSV;Year 2018 Week 35;4
+Coronavirus SARS-CoV-2;Year 2018 Week 35;
+Rhinovirus;Year 2018 Week 35;56
+Mycoplasma;Year 2018 Week 35;21
+Influenza;Year 2018 Week 36;2
+RSV;Year 2018 Week 36;2
+Coronavirus SARS-CoV-2;Year 2018 Week 36;
+Rhinovirus;Year 2018 Week 36;32
+Mycoplasma;Year 2018 Week 36;11
+Influenza;Year 2018 Week 37;1
+RSV;Year 2018 Week 37;5
+Coronavirus SARS-CoV-2;Year 2018 Week 37;
+Rhinovirus;Year 2018 Week 37;53
+Mycoplasma;Year 2018 Week 37;36
+Influenza;Year 2018 Week 38;0
+RSV;Year 2018 Week 38;3
+Coronavirus SARS-CoV-2;Year 2018 Week 38;
+Rhinovirus;Year 2018 Week 38;53
+Mycoplasma;Year 2018 Week 38;37
+Influenza;Year 2018 Week 39;0
+RSV;Year 2018 Week 39;6
+Coronavirus SARS-CoV-2;Year 2018 Week 39;
+Rhinovirus;Year 2018 Week 39;52
+Mycoplasma;Year 2018 Week 39;30
+Influenza;Year 2018 Week 40;2
+RSV;Year 2018 Week 40;0
+Coronavirus SARS-CoV-2;Year 2018 Week 40;
+Rhinovirus;Year 2018 Week 40;39
+Mycoplasma;Year 2018 Week 40;46
+Influenza;Year 2018 Week 41;2
+RSV;Year 2018 Week 41;4
+Coronavirus SARS-CoV-2;Year 2018 Week 41;
+Rhinovirus;Year 2018 Week 41;41
+Mycoplasma;Year 2018 Week 41;58
+Influenza;Year 2018 Week 42;2
+RSV;Year 2018 Week 42;2
+Coronavirus SARS-CoV-2;Year 2018 Week 42;
+Rhinovirus;Year 2018 Week 42;26
+Mycoplasma;Year 2018 Week 42;50
+Influenza;Year 2018 Week 43;9
+RSV;Year 2018 Week 43;5
+Coronavirus SARS-CoV-2;Year 2018 Week 43;
+Rhinovirus;Year 2018 Week 43;37
+Mycoplasma;Year 2018 Week 43;43
+Influenza;Year 2018 Week 44;39
+RSV;Year 2018 Week 44;3
+Coronavirus SARS-CoV-2;Year 2018 Week 44;
+Rhinovirus;Year 2018 Week 44;31
+Mycoplasma;Year 2018 Week 44;48
+Influenza;Year 2018 Week 45;22
+RSV;Year 2018 Week 45;3
+Coronavirus SARS-CoV-2;Year 2018 Week 45;
+Rhinovirus;Year 2018 Week 45;30
+Mycoplasma;Year 2018 Week 45;49
+Influenza;Year 2018 Week 46;29
+RSV;Year 2018 Week 46;5
+Coronavirus SARS-CoV-2;Year 2018 Week 46;
+Rhinovirus;Year 2018 Week 46;46
+Mycoplasma;Year 2018 Week 46;51
+Influenza;Year 2018 Week 47;39
+RSV;Year 2018 Week 47;5
+Coronavirus SARS-CoV-2;Year 2018 Week 47;
+Rhinovirus;Year 2018 Week 47;41
+Mycoplasma;Year 2018 Week 47;60
+Influenza;Year 2018 Week 48;51
+RSV;Year 2018 Week 48;8
+Coronavirus SARS-CoV-2;Year 2018 Week 48;
+Rhinovirus;Year 2018 Week 48;65
+Mycoplasma;Year 2018 Week 48;28
+Influenza;Year 2018 Week 49;78
+RSV;Year 2018 Week 49;18
+Coronavirus SARS-CoV-2;Year 2018 Week 49;
+Rhinovirus;Year 2018 Week 49;25
+Mycoplasma;Year 2018 Week 49;33
+Influenza;Year 2018 Week 50;138
+RSV;Year 2018 Week 50;28
+Coronavirus SARS-CoV-2;Year 2018 Week 50;
+Rhinovirus;Year 2018 Week 50;31
+Mycoplasma;Year 2018 Week 50;44
+Influenza;Year 2018 Week 51;238
+RSV;Year 2018 Week 51;27
+Coronavirus SARS-CoV-2;Year 2018 Week 51;
+Rhinovirus;Year 2018 Week 51;29
+Mycoplasma;Year 2018 Week 51;40
+Influenza;Year 2018 Week 52;336
+RSV;Year 2018 Week 52;43
+Coronavirus SARS-CoV-2;Year 2018 Week 52;
+Rhinovirus;Year 2018 Week 52;19
+Mycoplasma;Year 2018 Week 52;14
+Influenza;Year 2019 Week 01;331
+RSV;Year 2019 Week 01;57
+Coronavirus SARS-CoV-2;Year 2019 Week 01;
+Rhinovirus;Year 2019 Week 01;14
+Mycoplasma;Year 2019 Week 01;34
+Influenza;Year 2019 Week 02;390
+RSV;Year 2019 Week 02;59
+Coronavirus SARS-CoV-2;Year 2019 Week 02;
+Rhinovirus;Year 2019 Week 02;13
+Mycoplasma;Year 2019 Week 02;48
+Influenza;Year 2019 Week 03;497
+RSV;Year 2019 Week 03;57
+Coronavirus SARS-CoV-2;Year 2019 Week 03;
+Rhinovirus;Year 2019 Week 03;24
+Mycoplasma;Year 2019 Week 03;43
+Influenza;Year 2019 Week 04;737
+RSV;Year 2019 Week 04;80
+Coronavirus SARS-CoV-2;Year 2019 Week 04;
+Rhinovirus;Year 2019 Week 04;17
+Mycoplasma;Year 2019 Week 04;51
+Influenza;Year 2019 Week 05;1175
+RSV;Year 2019 Week 05;115
+Coronavirus SARS-CoV-2;Year 2019 Week 05;
+Rhinovirus;Year 2019 Week 05;33
+Mycoplasma;Year 2019 Week 05;37
+Influenza;Year 2019 Week 06;1638
+RSV;Year 2019 Week 06;149
+Coronavirus SARS-CoV-2;Year 2019 Week 06;
+Rhinovirus;Year 2019 Week 06;19
+Mycoplasma;Year 2019 Week 06;46
+Influenza;Year 2019 Week 07;1699
+RSV;Year 2019 Week 07;150
+Coronavirus SARS-CoV-2;Year 2019 Week 07;
+Rhinovirus;Year 2019 Week 07;13
+Mycoplasma;Year 2019 Week 07;46
+Influenza;Year 2019 Week 08;1678
+RSV;Year 2019 Week 08;192
+Coronavirus SARS-CoV-2;Year 2019 Week 08;
+Rhinovirus;Year 2019 Week 08;18
+Mycoplasma;Year 2019 Week 08;43
+Influenza;Year 2019 Week 09;1594
+RSV;Year 2019 Week 09;183
+Coronavirus SARS-CoV-2;Year 2019 Week 09;
+Rhinovirus;Year 2019 Week 09;25
+Mycoplasma;Year 2019 Week 09;44
+Influenza;Year 2019 Week 10;1381
+RSV;Year 2019 Week 10;187
+Coronavirus SARS-CoV-2;Year 2019 Week 10;
+Rhinovirus;Year 2019 Week 10;17
+Mycoplasma;Year 2019 Week 10;35
+Influenza;Year 2019 Week 11;1206
+RSV;Year 2019 Week 11;199
+Coronavirus SARS-CoV-2;Year 2019 Week 11;
+Rhinovirus;Year 2019 Week 11;19
+Mycoplasma;Year 2019 Week 11;24
+Influenza;Year 2019 Week 12;1016
+RSV;Year 2019 Week 12;184
+Coronavirus SARS-CoV-2;Year 2019 Week 12;
+Rhinovirus;Year 2019 Week 12;15
+Mycoplasma;Year 2019 Week 12;33
+Influenza;Year 2019 Week 13;932
+RSV;Year 2019 Week 13;188
+Coronavirus SARS-CoV-2;Year 2019 Week 13;
+Rhinovirus;Year 2019 Week 13;26
+Mycoplasma;Year 2019 Week 13;43
+Influenza;Year 2019 Week 14;735
+RSV;Year 2019 Week 14;230
+Coronavirus SARS-CoV-2;Year 2019 Week 14;
+Rhinovirus;Year 2019 Week 14;39
+Mycoplasma;Year 2019 Week 14;28
+Influenza;Year 2019 Week 15;679
+RSV;Year 2019 Week 15;188
+Coronavirus SARS-CoV-2;Year 2019 Week 15;
+Rhinovirus;Year 2019 Week 15;25
+Mycoplasma;Year 2019 Week 15;25
+Influenza;Year 2019 Week 16;578
+RSV;Year 2019 Week 16;174
+Coronavirus SARS-CoV-2;Year 2019 Week 16;
+Rhinovirus;Year 2019 Week 16;15
+Mycoplasma;Year 2019 Week 16;21
+Influenza;Year 2019 Week 17;438
+RSV;Year 2019 Week 17;177
+Coronavirus SARS-CoV-2;Year 2019 Week 17;
+Rhinovirus;Year 2019 Week 17;28
+Mycoplasma;Year 2019 Week 17;23
+Influenza;Year 2019 Week 18;268
+RSV;Year 2019 Week 18;130
+Coronavirus SARS-CoV-2;Year 2019 Week 18;
+Rhinovirus;Year 2019 Week 18;20
+Mycoplasma;Year 2019 Week 18;19
+Influenza;Year 2019 Week 19;249
+RSV;Year 2019 Week 19;119
+Coronavirus SARS-CoV-2;Year 2019 Week 19;
+Rhinovirus;Year 2019 Week 19;15
+Mycoplasma;Year 2019 Week 19;35
+Influenza;Year 2019 Week 20;148
+RSV;Year 2019 Week 20;84
+Coronavirus SARS-CoV-2;Year 2019 Week 20;
+Rhinovirus;Year 2019 Week 20;15
+Mycoplasma;Year 2019 Week 20;24
+Influenza;Year 2019 Week 21;81
+RSV;Year 2019 Week 21;74
+Coronavirus SARS-CoV-2;Year 2019 Week 21;
+Rhinovirus;Year 2019 Week 21;11
+Mycoplasma;Year 2019 Week 21;20
+Influenza;Year 2019 Week 22;31
+RSV;Year 2019 Week 22;58
+Coronavirus SARS-CoV-2;Year 2019 Week 22;
+Rhinovirus;Year 2019 Week 22;16
+Mycoplasma;Year 2019 Week 22;17
+Influenza;Year 2019 Week 23;20
+RSV;Year 2019 Week 23;38
+Coronavirus SARS-CoV-2;Year 2019 Week 23;
+Rhinovirus;Year 2019 Week 23;19
+Mycoplasma;Year 2019 Week 23;22
+Influenza;Year 2019 Week 24;9
+RSV;Year 2019 Week 24;37
+Coronavirus SARS-CoV-2;Year 2019 Week 24;
+Rhinovirus;Year 2019 Week 24;14
+Mycoplasma;Year 2019 Week 24;13
+Influenza;Year 2019 Week 25;6
+RSV;Year 2019 Week 25;17
+Coronavirus SARS-CoV-2;Year 2019 Week 25;
+Rhinovirus;Year 2019 Week 25;13
+Mycoplasma;Year 2019 Week 25;13
+Influenza;Year 2019 Week 26;4
+RSV;Year 2019 Week 26;21
+Coronavirus SARS-CoV-2;Year 2019 Week 26;
+Rhinovirus;Year 2019 Week 26;11
+Mycoplasma;Year 2019 Week 26;20
+Influenza;Year 2019 Week 27;3
+RSV;Year 2019 Week 27;10
+Coronavirus SARS-CoV-2;Year 2019 Week 27;
+Rhinovirus;Year 2019 Week 27;8
+Mycoplasma;Year 2019 Week 27;17
+Influenza;Year 2019 Week 28;2
+RSV;Year 2019 Week 28;5
+Coronavirus SARS-CoV-2;Year 2019 Week 28;
+Rhinovirus;Year 2019 Week 28;9
+Mycoplasma;Year 2019 Week 28;14
+Influenza;Year 2019 Week 29;1
+RSV;Year 2019 Week 29;13
+Coronavirus SARS-CoV-2;Year 2019 Week 29;
+Rhinovirus;Year 2019 Week 29;9
+Mycoplasma;Year 2019 Week 29;6
+Influenza;Year 2019 Week 30;0
+RSV;Year 2019 Week 30;2
+Coronavirus SARS-CoV-2;Year 2019 Week 30;
+Rhinovirus;Year 2019 Week 30;8
+Mycoplasma;Year 2019 Week 30;19
+Influenza;Year 2019 Week 31;1
+RSV;Year 2019 Week 31;0
+Coronavirus SARS-CoV-2;Year 2019 Week 31;
+Rhinovirus;Year 2019 Week 31;10
+Mycoplasma;Year 2019 Week 31;17
+Influenza;Year 2019 Week 32;2
+RSV;Year 2019 Week 32;0
+Coronavirus SARS-CoV-2;Year 2019 Week 32;
+Rhinovirus;Year 2019 Week 32;12
+Mycoplasma;Year 2019 Week 32;17
+Influenza;Year 2019 Week 33;2
+RSV;Year 2019 Week 33;4
+Coronavirus SARS-CoV-2;Year 2019 Week 33;
+Rhinovirus;Year 2019 Week 33;13
+Mycoplasma;Year 2019 Week 33;15
+Influenza;Year 2019 Week 34;1
+RSV;Year 2019 Week 34;1
+Coronavirus SARS-CoV-2;Year 2019 Week 34;
+Rhinovirus;Year 2019 Week 34;32
+Mycoplasma;Year 2019 Week 34;18
+Influenza;Year 2019 Week 35;1
+RSV;Year 2019 Week 35;6
+Coronavirus SARS-CoV-2;Year 2019 Week 35;
+Rhinovirus;Year 2019 Week 35;49
+Mycoplasma;Year 2019 Week 35;17
+Influenza;Year 2019 Week 36;0
+RSV;Year 2019 Week 36;1
+Coronavirus SARS-CoV-2;Year 2019 Week 36;
+Rhinovirus;Year 2019 Week 36;33
+Mycoplasma;Year 2019 Week 36;28
+Influenza;Year 2019 Week 37;6
+RSV;Year 2019 Week 37;3
+Coronavirus SARS-CoV-2;Year 2019 Week 37;
+Rhinovirus;Year 2019 Week 37;23
+Mycoplasma;Year 2019 Week 37;20
+Influenza;Year 2019 Week 38;0
+RSV;Year 2019 Week 38;2
+Coronavirus SARS-CoV-2;Year 2019 Week 38;
+Rhinovirus;Year 2019 Week 38;28
+Mycoplasma;Year 2019 Week 38;19
+Influenza;Year 2019 Week 39;2
+RSV;Year 2019 Week 39;1
+Coronavirus SARS-CoV-2;Year 2019 Week 39;
+Rhinovirus;Year 2019 Week 39;22
+Mycoplasma;Year 2019 Week 39;35
+Influenza;Year 2019 Week 40;4
+RSV;Year 2019 Week 40;8
+Coronavirus SARS-CoV-2;Year 2019 Week 40;
+Rhinovirus;Year 2019 Week 40;31
+Mycoplasma;Year 2019 Week 40;40
+Influenza;Year 2019 Week 41;2
+RSV;Year 2019 Week 41;6
+Coronavirus SARS-CoV-2;Year 2019 Week 41;
+Rhinovirus;Year 2019 Week 41;12
+Mycoplasma;Year 2019 Week 41;36
+Influenza;Year 2019 Week 42;8
+RSV;Year 2019 Week 42;9
+Coronavirus SARS-CoV-2;Year 2019 Week 42;
+Rhinovirus;Year 2019 Week 42;17
+Mycoplasma;Year 2019 Week 42;29
+Influenza;Year 2019 Week 43;19
+RSV;Year 2019 Week 43;8
+Coronavirus SARS-CoV-2;Year 2019 Week 43;
+Rhinovirus;Year 2019 Week 43;16
+Mycoplasma;Year 2019 Week 43;56
+Influenza;Year 2019 Week 44;29
+RSV;Year 2019 Week 44;12
+Coronavirus SARS-CoV-2;Year 2019 Week 44;
+Rhinovirus;Year 2019 Week 44;26
+Mycoplasma;Year 2019 Week 44;30
+Influenza;Year 2019 Week 45;29
+RSV;Year 2019 Week 45;25
+Coronavirus SARS-CoV-2;Year 2019 Week 45;
+Rhinovirus;Year 2019 Week 45;24
+Mycoplasma;Year 2019 Week 45;29
+Influenza;Year 2019 Week 46;53
+RSV;Year 2019 Week 46;32
+Coronavirus SARS-CoV-2;Year 2019 Week 46;
+Rhinovirus;Year 2019 Week 46;15
+Mycoplasma;Year 2019 Week 46;36
+Influenza;Year 2019 Week 47;132
+RSV;Year 2019 Week 47;57
+Coronavirus SARS-CoV-2;Year 2019 Week 47;
+Rhinovirus;Year 2019 Week 47;20
+Mycoplasma;Year 2019 Week 47;28
+Influenza;Year 2019 Week 48;192
+RSV;Year 2019 Week 48;91
+Coronavirus SARS-CoV-2;Year 2019 Week 48;
+Rhinovirus;Year 2019 Week 48;33
+Mycoplasma;Year 2019 Week 48;26
+Influenza;Year 2019 Week 49;283
+RSV;Year 2019 Week 49;98
+Coronavirus SARS-CoV-2;Year 2019 Week 49;
+Rhinovirus;Year 2019 Week 49;25
+Mycoplasma;Year 2019 Week 49;27
+Influenza;Year 2019 Week 50;359
+RSV;Year 2019 Week 50;179
+Coronavirus SARS-CoV-2;Year 2019 Week 50;
+Rhinovirus;Year 2019 Week 50;24
+Mycoplasma;Year 2019 Week 50;30
+Influenza;Year 2019 Week 51;545
+RSV;Year 2019 Week 51;236
+Coronavirus SARS-CoV-2;Year 2019 Week 51;
+Rhinovirus;Year 2019 Week 51;22
+Mycoplasma;Year 2019 Week 51;38
+Influenza;Year 2019 Week 52;491
+RSV;Year 2019 Week 52;301
+Coronavirus SARS-CoV-2;Year 2019 Week 52;
+Rhinovirus;Year 2019 Week 52;9
+Mycoplasma;Year 2019 Week 52;16
+Influenza;Year 2020 Week 01;444
+RSV;Year 2020 Week 01;439
+Coronavirus SARS-CoV-2;Year 2020 Week 01;
+Rhinovirus;Year 2020 Week 01;9
+Mycoplasma;Year 2020 Week 01;31
+Influenza;Year 2020 Week 02;442
+RSV;Year 2020 Week 02;303
+Coronavirus SARS-CoV-2;Year 2020 Week 02;
+Rhinovirus;Year 2020 Week 02;15
+Mycoplasma;Year 2020 Week 02;25
+Influenza;Year 2020 Week 03;582
+RSV;Year 2020 Week 03;327
+Coronavirus SARS-CoV-2;Year 2020 Week 03;
+Rhinovirus;Year 2020 Week 03;16
+Mycoplasma;Year 2020 Week 03;33
+Influenza;Year 2020 Week 04;695
+RSV;Year 2020 Week 04;403
+Coronavirus SARS-CoV-2;Year 2020 Week 04;
+Rhinovirus;Year 2020 Week 04;19
+Mycoplasma;Year 2020 Week 04;34
+Influenza;Year 2020 Week 05;890
+RSV;Year 2020 Week 05;508
+Coronavirus SARS-CoV-2;Year 2020 Week 05;1
+Rhinovirus;Year 2020 Week 05;23
+Mycoplasma;Year 2020 Week 05;25
+Influenza;Year 2020 Week 06;1099
+RSV;Year 2020 Week 06;559
+Coronavirus SARS-CoV-2;Year 2020 Week 06;0
+Rhinovirus;Year 2020 Week 06;22
+Mycoplasma;Year 2020 Week 06;22
+Influenza;Year 2020 Week 07;1258
+RSV;Year 2020 Week 07;593
+Coronavirus SARS-CoV-2;Year 2020 Week 07;0
+Rhinovirus;Year 2020 Week 07;22
+Mycoplasma;Year 2020 Week 07;25
+Influenza;Year 2020 Week 08;1211
+RSV;Year 2020 Week 08;613
+Coronavirus SARS-CoV-2;Year 2020 Week 08;0
+Rhinovirus;Year 2020 Week 08;15
+Mycoplasma;Year 2020 Week 08;24
+Influenza;Year 2020 Week 09;1108
+RSV;Year 2020 Week 09;528
+Coronavirus SARS-CoV-2;Year 2020 Week 09;6
+Rhinovirus;Year 2020 Week 09;36
+Mycoplasma;Year 2020 Week 09;22
+Influenza;Year 2020 Week 10;1137
+RSV;Year 2020 Week 10;552
+Coronavirus SARS-CoV-2;Year 2020 Week 10;32
+Rhinovirus;Year 2020 Week 10;32
+Mycoplasma;Year 2020 Week 10;46
+Influenza;Year 2020 Week 11;964
+RSV;Year 2020 Week 11;469
+Coronavirus SARS-CoV-2;Year 2020 Week 11;305
+Rhinovirus;Year 2020 Week 11;56
+Mycoplasma;Year 2020 Week 11;34
+Influenza;Year 2020 Week 12;399
+RSV;Year 2020 Week 12;342
+Coronavirus SARS-CoV-2;Year 2020 Week 12;509
+Rhinovirus;Year 2020 Week 12;49
+Mycoplasma;Year 2020 Week 12;18
+Influenza;Year 2020 Week 13;88
+RSV;Year 2020 Week 13;171
+Coronavirus SARS-CoV-2;Year 2020 Week 13;604
+Rhinovirus;Year 2020 Week 13;21
+Mycoplasma;Year 2020 Week 13;23
+Influenza;Year 2020 Week 14;21
+RSV;Year 2020 Week 14;98
+Coronavirus SARS-CoV-2;Year 2020 Week 14;919
+Rhinovirus;Year 2020 Week 14;7
+Mycoplasma;Year 2020 Week 14;19
+Influenza;Year 2020 Week 15;8
+RSV;Year 2020 Week 15;58
+Coronavirus SARS-CoV-2;Year 2020 Week 15;938
+Rhinovirus;Year 2020 Week 15;4
+Mycoplasma;Year 2020 Week 15;14
+Influenza;Year 2020 Week 16;5
+RSV;Year 2020 Week 16;32
+Coronavirus SARS-CoV-2;Year 2020 Week 16;781
+Rhinovirus;Year 2020 Week 16;4
+Mycoplasma;Year 2020 Week 16;19
+Influenza;Year 2020 Week 17;3
+RSV;Year 2020 Week 17;17
+Coronavirus SARS-CoV-2;Year 2020 Week 17;744
+Rhinovirus;Year 2020 Week 17;8
+Mycoplasma;Year 2020 Week 17;14
+Influenza;Year 2020 Week 18;3
+RSV;Year 2020 Week 18;4
+Coronavirus SARS-CoV-2;Year 2020 Week 18;636
+Rhinovirus;Year 2020 Week 18;4
+Mycoplasma;Year 2020 Week 18;19
+Influenza;Year 2020 Week 19;2
+RSV;Year 2020 Week 19;7
+Coronavirus SARS-CoV-2;Year 2020 Week 19;602
+Rhinovirus;Year 2020 Week 19;9
+Mycoplasma;Year 2020 Week 19;10
+Influenza;Year 2020 Week 20;4
+RSV;Year 2020 Week 20;1
+Coronavirus SARS-CoV-2;Year 2020 Week 20;387
+Rhinovirus;Year 2020 Week 20;3
+Mycoplasma;Year 2020 Week 20;18
+Influenza;Year 2020 Week 21;1
+RSV;Year 2020 Week 21;5
+Coronavirus SARS-CoV-2;Year 2020 Week 21;230
+Rhinovirus;Year 2020 Week 21;5
+Mycoplasma;Year 2020 Week 21;3
+Influenza;Year 2020 Week 22;0
+RSV;Year 2020 Week 22;1
+Coronavirus SARS-CoV-2;Year 2020 Week 22;214
+Rhinovirus;Year 2020 Week 22;3
+Mycoplasma;Year 2020 Week 22;10
+Influenza;Year 2020 Week 23;0
+RSV;Year 2020 Week 23;4
+Coronavirus SARS-CoV-2;Year 2020 Week 23;141
+Rhinovirus;Year 2020 Week 23;5
+Mycoplasma;Year 2020 Week 23;6
+Influenza;Year 2020 Week 24;0
+RSV;Year 2020 Week 24;3
+Coronavirus SARS-CoV-2;Year 2020 Week 24;68
+Rhinovirus;Year 2020 Week 24;6
+Mycoplasma;Year 2020 Week 24;9
+Influenza;Year 2020 Week 25;1
+RSV;Year 2020 Week 25;0
+Coronavirus SARS-CoV-2;Year 2020 Week 25;50
+Rhinovirus;Year 2020 Week 25;5
+Mycoplasma;Year 2020 Week 25;3
+Influenza;Year 2020 Week 26;1
+RSV;Year 2020 Week 26;1
+Coronavirus SARS-CoV-2;Year 2020 Week 26;53
+Rhinovirus;Year 2020 Week 26;10
+Mycoplasma;Year 2020 Week 26;4
+Influenza;Year 2020 Week 27;0
+RSV;Year 2020 Week 27;1
+Coronavirus SARS-CoV-2;Year 2020 Week 27;44
+Rhinovirus;Year 2020 Week 27;8
+Mycoplasma;Year 2020 Week 27;7
+Influenza;Year 2020 Week 28;2
+RSV;Year 2020 Week 28;0
+Coronavirus SARS-CoV-2;Year 2020 Week 28;40
+Rhinovirus;Year 2020 Week 28;19
+Mycoplasma;Year 2020 Week 28;4
+Influenza;Year 2020 Week 29;1
+RSV;Year 2020 Week 29;1
+Coronavirus SARS-CoV-2;Year 2020 Week 29;47
+Rhinovirus;Year 2020 Week 29;18
+Mycoplasma;Year 2020 Week 29;5
+Influenza;Year 2020 Week 30;0
+RSV;Year 2020 Week 30;1
+Coronavirus SARS-CoV-2;Year 2020 Week 30;53
+Rhinovirus;Year 2020 Week 30;24
+Mycoplasma;Year 2020 Week 30;7
+Influenza;Year 2020 Week 31;0
+RSV;Year 2020 Week 31;1
+Coronavirus SARS-CoV-2;Year 2020 Week 31;79
+Rhinovirus;Year 2020 Week 31;26
+Mycoplasma;Year 2020 Week 31;1
+Influenza;Year 2020 Week 32;0
+RSV;Year 2020 Week 32;0
+Coronavirus SARS-CoV-2;Year 2020 Week 32;171
+Rhinovirus;Year 2020 Week 32;30
+Mycoplasma;Year 2020 Week 32;5
+Influenza;Year 2020 Week 33;0
+RSV;Year 2020 Week 33;1
+Coronavirus SARS-CoV-2;Year 2020 Week 33;176
+Rhinovirus;Year 2020 Week 33;18
+Mycoplasma;Year 2020 Week 33;11
+Influenza;Year 2020 Week 34;0
+RSV;Year 2020 Week 34;2
+Coronavirus SARS-CoV-2;Year 2020 Week 34;185
+Rhinovirus;Year 2020 Week 34;42
+Mycoplasma;Year 2020 Week 34;18
+Influenza;Year 2020 Week 35;0
+RSV;Year 2020 Week 35;0
+Coronavirus SARS-CoV-2;Year 2020 Week 35;165
+Rhinovirus;Year 2020 Week 35;20
+Mycoplasma;Year 2020 Week 35;6
+Influenza;Year 2020 Week 36;0
+RSV;Year 2020 Week 36;1
+Coronavirus SARS-CoV-2;Year 2020 Week 36;236
+Rhinovirus;Year 2020 Week 36;23
+Mycoplasma;Year 2020 Week 36;10
+Influenza;Year 2020 Week 37;0
+RSV;Year 2020 Week 37;1
+Coronavirus SARS-CoV-2;Year 2020 Week 37;354
+Rhinovirus;Year 2020 Week 37;30
+Mycoplasma;Year 2020 Week 37;8
+Influenza;Year 2020 Week 38;0
+RSV;Year 2020 Week 38;0
+Coronavirus SARS-CoV-2;Year 2020 Week 38;467
+Rhinovirus;Year 2020 Week 38;33
+Mycoplasma;Year 2020 Week 38;4
+Influenza;Year 2020 Week 39;0
+RSV;Year 2020 Week 39;0
+Coronavirus SARS-CoV-2;Year 2020 Week 39;710
+Rhinovirus;Year 2020 Week 39;32
+Mycoplasma;Year 2020 Week 39;8
+Influenza;Year 2020 Week 40;0
+RSV;Year 2020 Week 40;1
+Coronavirus SARS-CoV-2;Year 2020 Week 40;1124
+Rhinovirus;Year 2020 Week 40;19
+Mycoplasma;Year 2020 Week 40;9
+Influenza;Year 2020 Week 41;0
+RSV;Year 2020 Week 41;4
+Coronavirus SARS-CoV-2;Year 2020 Week 41;1621
+Rhinovirus;Year 2020 Week 41;19
+Mycoplasma;Year 2020 Week 41;9
+Influenza;Year 2020 Week 42;0
+RSV;Year 2020 Week 42;1
+Coronavirus SARS-CoV-2;Year 2020 Week 42;1270
+Rhinovirus;Year 2020 Week 42;15
+Mycoplasma;Year 2020 Week 42;7
+Influenza;Year 2020 Week 43;1
+RSV;Year 2020 Week 43;2
+Coronavirus SARS-CoV-2;Year 2020 Week 43;1264
+Rhinovirus;Year 2020 Week 43;12
+Mycoplasma;Year 2020 Week 43;4
+Influenza;Year 2020 Week 44;0
+RSV;Year 2020 Week 44;0
+Coronavirus SARS-CoV-2;Year 2020 Week 44;1448
+Rhinovirus;Year 2020 Week 44;19
+Mycoplasma;Year 2020 Week 44;8
+Influenza;Year 2020 Week 45;4
+RSV;Year 2020 Week 45;0
+Coronavirus SARS-CoV-2;Year 2020 Week 45;1417
+Rhinovirus;Year 2020 Week 45;19
+Mycoplasma;Year 2020 Week 45;9
+Influenza;Year 2020 Week 46;2
+RSV;Year 2020 Week 46;1
+Coronavirus SARS-CoV-2;Year 2020 Week 46;1646
+Rhinovirus;Year 2020 Week 46;19
+Mycoplasma;Year 2020 Week 46;6
+Influenza;Year 2020 Week 47;5
+RSV;Year 2020 Week 47;0
+Coronavirus SARS-CoV-2;Year 2020 Week 47;2585
+Rhinovirus;Year 2020 Week 47;32
+Mycoplasma;Year 2020 Week 47;12
+Influenza;Year 2020 Week 48;4
+RSV;Year 2020 Week 48;0
+Coronavirus SARS-CoV-2;Year 2020 Week 48;3138
+Rhinovirus;Year 2020 Week 48;14
+Mycoplasma;Year 2020 Week 48;11
+Influenza;Year 2020 Week 49;0
+RSV;Year 2020 Week 49;0
+Coronavirus SARS-CoV-2;Year 2020 Week 49;3007
+Rhinovirus;Year 2020 Week 49;23
+Mycoplasma;Year 2020 Week 49;9
+Influenza;Year 2020 Week 50;2
+RSV;Year 2020 Week 50;2
+Coronavirus SARS-CoV-2;Year 2020 Week 50;2901
+Rhinovirus;Year 2020 Week 50;21
+Mycoplasma;Year 2020 Week 50;8
+Influenza;Year 2020 Week 51;2
+RSV;Year 2020 Week 51;0
+Coronavirus SARS-CoV-2;Year 2020 Week 51;2330
+Rhinovirus;Year 2020 Week 51;20
+Mycoplasma;Year 2020 Week 51;10
+Influenza;Year 2020 Week 52;0
+RSV;Year 2020 Week 52;0
+Coronavirus SARS-CoV-2;Year 2020 Week 52;1651
+Rhinovirus;Year 2020 Week 52;7
+Mycoplasma;Year 2020 Week 52;4
+Influenza;Year 2020 Week 53;7
+RSV;Year 2020 Week 53;3
+Coronavirus SARS-CoV-2;Year 2020 Week 53;1846
+Rhinovirus;Year 2020 Week 53;3
+Mycoplasma;Year 2020 Week 53;5
+Influenza;Year 2021 Week 01;1
+RSV;Year 2021 Week 01;1
+Coronavirus SARS-CoV-2;Year 2021 Week 01;1951
+Rhinovirus;Year 2021 Week 01;10
+Mycoplasma;Year 2021 Week 01;10
+Influenza;Year 2021 Week 02;3
+RSV;Year 2021 Week 02;1
+Coronavirus SARS-CoV-2;Year 2021 Week 02;1770
+Rhinovirus;Year 2021 Week 02;25
+Mycoplasma;Year 2021 Week 02;11
+Influenza;Year 2021 Week 03;2
+RSV;Year 2021 Week 03;1
+Coronavirus SARS-CoV-2;Year 2021 Week 03;2347
+Rhinovirus;Year 2021 Week 03;51
+Mycoplasma;Year 2021 Week 03;11
+Influenza;Year 2021 Week 04;2
+RSV;Year 2021 Week 04;0
+Coronavirus SARS-CoV-2;Year 2021 Week 04;2710
+Rhinovirus;Year 2021 Week 04;62
+Mycoplasma;Year 2021 Week 04;19
+Influenza;Year 2021 Week 05;1
+RSV;Year 2021 Week 05;1
+Coronavirus SARS-CoV-2;Year 2021 Week 05;2609
+Rhinovirus;Year 2021 Week 05;46
+Mycoplasma;Year 2021 Week 05;10
+Influenza;Year 2021 Week 06;2
+RSV;Year 2021 Week 06;1
+Coronavirus SARS-CoV-2;Year 2021 Week 06;2543
+Rhinovirus;Year 2021 Week 06;8
+Mycoplasma;Year 2021 Week 06;5
+Influenza;Year 2021 Week 07;1
+RSV;Year 2021 Week 07;3
+Coronavirus SARS-CoV-2;Year 2021 Week 07;3543
+Rhinovirus;Year 2021 Week 07;12
+Mycoplasma;Year 2021 Week 07;4
+Influenza;Year 2021 Week 08;1
+RSV;Year 2021 Week 08;0
+Coronavirus SARS-CoV-2;Year 2021 Week 08;3981
+Rhinovirus;Year 2021 Week 08;10
+Mycoplasma;Year 2021 Week 08;8
+Influenza;Year 2021 Week 09;2
+RSV;Year 2021 Week 09;1
+Coronavirus SARS-CoV-2;Year 2021 Week 09;4454
+Rhinovirus;Year 2021 Week 09;11
+Mycoplasma;Year 2021 Week 09;7
+Influenza;Year 2021 Week 10;0
+RSV;Year 2021 Week 10;2
+Coronavirus SARS-CoV-2;Year 2021 Week 10;4934
+Rhinovirus;Year 2021 Week 10;17
+Mycoplasma;Year 2021 Week 10;9
+Influenza;Year 2021 Week 11;1
+RSV;Year 2021 Week 11;2
+Coronavirus SARS-CoV-2;Year 2021 Week 11;4702
+Rhinovirus;Year 2021 Week 11;7
+Mycoplasma;Year 2021 Week 11;5
+Influenza;Year 2021 Week 12;1
+RSV;Year 2021 Week 12;0
+Coronavirus SARS-CoV-2;Year 2021 Week 12;4183
+Rhinovirus;Year 2021 Week 12;8
+Mycoplasma;Year 2021 Week 12;10
+Influenza;Year 2021 Week 13;1
+RSV;Year 2021 Week 13;1
+Coronavirus SARS-CoV-2;Year 2021 Week 13;3263
+Rhinovirus;Year 2021 Week 13;5
+Mycoplasma;Year 2021 Week 13;7
+Influenza;Year 2021 Week 14;0
+RSV;Year 2021 Week 14;3
+Coronavirus SARS-CoV-2;Year 2021 Week 14;2544
+Rhinovirus;Year 2021 Week 14;7
+Mycoplasma;Year 2021 Week 14;8
+Influenza;Year 2021 Week 15;1
+RSV;Year 2021 Week 15;1
+Coronavirus SARS-CoV-2;Year 2021 Week 15;1934
+Rhinovirus;Year 2021 Week 15;9
+Mycoplasma;Year 2021 Week 15;13
+Influenza;Year 2021 Week 16;1
+RSV;Year 2021 Week 16;0
+Coronavirus SARS-CoV-2;Year 2021 Week 16;1613
+Rhinovirus;Year 2021 Week 16;11
+Mycoplasma;Year 2021 Week 16;6
+Influenza;Year 2021 Week 17;2
+RSV;Year 2021 Week 17;1
+Coronavirus SARS-CoV-2;Year 2021 Week 17;1389
+Rhinovirus;Year 2021 Week 17;9
+Mycoplasma;Year 2021 Week 17;5
+Influenza;Year 2021 Week 18;0
+RSV;Year 2021 Week 18;1
+Coronavirus SARS-CoV-2;Year 2021 Week 18;1509
+Rhinovirus;Year 2021 Week 18;9
+Mycoplasma;Year 2021 Week 18;3
+Influenza;Year 2021 Week 19;0
+RSV;Year 2021 Week 19;0
+Coronavirus SARS-CoV-2;Year 2021 Week 19;1425
+Rhinovirus;Year 2021 Week 19;6
+Mycoplasma;Year 2021 Week 19;7
+Influenza;Year 2021 Week 20;1
+RSV;Year 2021 Week 20;1
+Coronavirus SARS-CoV-2;Year 2021 Week 20;1324
+Rhinovirus;Year 2021 Week 20;9
+Mycoplasma;Year 2021 Week 20;5
+Influenza;Year 2021 Week 21;1
+RSV;Year 2021 Week 21;0
+Coronavirus SARS-CoV-2;Year 2021 Week 21;888
+Rhinovirus;Year 2021 Week 21;11
+Mycoplasma;Year 2021 Week 21;10
+Influenza;Year 2021 Week 22;1
+RSV;Year 2021 Week 22;3
+Coronavirus SARS-CoV-2;Year 2021 Week 22;728
+Rhinovirus;Year 2021 Week 22;9
+Mycoplasma;Year 2021 Week 22;5
+Influenza;Year 2021 Week 23;2
+RSV;Year 2021 Week 23;0
+Coronavirus SARS-CoV-2;Year 2021 Week 23;570
+Rhinovirus;Year 2021 Week 23;9
+Mycoplasma;Year 2021 Week 23;7
+Influenza;Year 2021 Week 24;1
+RSV;Year 2021 Week 24;1
+Coronavirus SARS-CoV-2;Year 2021 Week 24;548
+Rhinovirus;Year 2021 Week 24;8
+Mycoplasma;Year 2021 Week 24;3
+Influenza;Year 2021 Week 25;0
+RSV;Year 2021 Week 25;1
+Coronavirus SARS-CoV-2;Year 2021 Week 25;972
+Rhinovirus;Year 2021 Week 25;11
+Mycoplasma;Year 2021 Week 25;1
+Influenza;Year 2021 Week 26;0
+RSV;Year 2021 Week 26;1
+Coronavirus SARS-CoV-2;Year 2021 Week 26;1297
+Rhinovirus;Year 2021 Week 26;4
+Mycoplasma;Year 2021 Week 26;8
+Influenza;Year 2021 Week 27;1
+RSV;Year 2021 Week 27;3
+Coronavirus SARS-CoV-2;Year 2021 Week 27;1685
+Rhinovirus;Year 2021 Week 27;2
+Mycoplasma;Year 2021 Week 27;6
+Influenza;Year 2021 Week 28;0
+RSV;Year 2021 Week 28;0
+Coronavirus SARS-CoV-2;Year 2021 Week 28;2243
+Rhinovirus;Year 2021 Week 28;10
+Mycoplasma;Year 2021 Week 28;2
+Influenza;Year 2021 Week 29;0
+RSV;Year 2021 Week 29;2
+Coronavirus SARS-CoV-2;Year 2021 Week 29;2915
+Rhinovirus;Year 2021 Week 29;8
+Mycoplasma;Year 2021 Week 29;6
+Influenza;Year 2021 Week 30;1
+RSV;Year 2021 Week 30;2
+Coronavirus SARS-CoV-2;Year 2021 Week 30;4642
+Rhinovirus;Year 2021 Week 30;7
+Mycoplasma;Year 2021 Week 30;3
+Influenza;Year 2021 Week 31;0
+RSV;Year 2021 Week 31;0
+Coronavirus SARS-CoV-2;Year 2021 Week 31;5079
+Rhinovirus;Year 2021 Week 31;8
+Mycoplasma;Year 2021 Week 31;3
+Influenza;Year 2021 Week 32;0
+RSV;Year 2021 Week 32;8
+Coronavirus SARS-CoV-2;Year 2021 Week 32;5168
+Rhinovirus;Year 2021 Week 32;9
+Mycoplasma;Year 2021 Week 32;8
+Influenza;Year 2021 Week 33;0
+RSV;Year 2021 Week 33;2
+Coronavirus SARS-CoV-2;Year 2021 Week 33;4378
+Rhinovirus;Year 2021 Week 33;12
+Mycoplasma;Year 2021 Week 33;2
+Influenza;Year 2021 Week 34;0
+RSV;Year 2021 Week 34;12
+Coronavirus SARS-CoV-2;Year 2021 Week 34;4206
+Rhinovirus;Year 2021 Week 34;15
+Mycoplasma;Year 2021 Week 34;7
+Influenza;Year 2021 Week 35;0
+RSV;Year 2021 Week 35;7
+Coronavirus SARS-CoV-2;Year 2021 Week 35;3891
+Rhinovirus;Year 2021 Week 35;30
+Mycoplasma;Year 2021 Week 35;3
+Influenza;Year 2021 Week 36;0
+RSV;Year 2021 Week 36;7
+Coronavirus SARS-CoV-2;Year 2021 Week 36;3163
+Rhinovirus;Year 2021 Week 36;22
+Mycoplasma;Year 2021 Week 36;10
+Influenza;Year 2021 Week 37;0
+RSV;Year 2021 Week 37;7
+Coronavirus SARS-CoV-2;Year 2021 Week 37;2825
+Rhinovirus;Year 2021 Week 37;25
+Mycoplasma;Year 2021 Week 37;3
+Influenza;Year 2021 Week 38;0
+RSV;Year 2021 Week 38;4
+Coronavirus SARS-CoV-2;Year 2021 Week 38;3031
+Rhinovirus;Year 2021 Week 38;20
+Mycoplasma;Year 2021 Week 38;5
+Influenza;Year 2021 Week 39;0
+RSV;Year 2021 Week 39;8
+Coronavirus SARS-CoV-2;Year 2021 Week 39;3918
+Rhinovirus;Year 2021 Week 39;29
+Mycoplasma;Year 2021 Week 39;4
+Influenza;Year 2021 Week 40;1
+RSV;Year 2021 Week 40;14
+Coronavirus SARS-CoV-2;Year 2021 Week 40;4252
+Rhinovirus;Year 2021 Week 40;35
+Mycoplasma;Year 2021 Week 40;4
+Influenza;Year 2021 Week 41;1
+RSV;Year 2021 Week 41;8
+Coronavirus SARS-CoV-2;Year 2021 Week 41;3741
+Rhinovirus;Year 2021 Week 41;30
+Mycoplasma;Year 2021 Week 41;4
+Influenza;Year 2021 Week 42;1
+RSV;Year 2021 Week 42;35
+Coronavirus SARS-CoV-2;Year 2021 Week 42;3698
+Rhinovirus;Year 2021 Week 42;26
+Mycoplasma;Year 2021 Week 42;7
+Influenza;Year 2021 Week 43;2
+RSV;Year 2021 Week 43;57
+Coronavirus SARS-CoV-2;Year 2021 Week 43;4243
+Rhinovirus;Year 2021 Week 43;34
+Mycoplasma;Year 2021 Week 43;4
+Influenza;Year 2021 Week 44;6
+RSV;Year 2021 Week 44;101
+Coronavirus SARS-CoV-2;Year 2021 Week 44;5173
+Rhinovirus;Year 2021 Week 44;21
+Mycoplasma;Year 2021 Week 44;9
+Influenza;Year 2021 Week 45;5
+RSV;Year 2021 Week 45;135
+Coronavirus SARS-CoV-2;Year 2021 Week 45;5998
+Rhinovirus;Year 2021 Week 45;35
+Mycoplasma;Year 2021 Week 45;8
+Influenza;Year 2021 Week 46;12
+RSV;Year 2021 Week 46;231
+Coronavirus SARS-CoV-2;Year 2021 Week 46;7528
+Rhinovirus;Year 2021 Week 46;21
+Mycoplasma;Year 2021 Week 46;5
+Influenza;Year 2021 Week 47;12
+RSV;Year 2021 Week 47;331
+Coronavirus SARS-CoV-2;Year 2021 Week 47;8177
+Rhinovirus;Year 2021 Week 47;20
+Mycoplasma;Year 2021 Week 47;10
+Influenza;Year 2021 Week 48;31
+RSV;Year 2021 Week 48;511
+Coronavirus SARS-CoV-2;Year 2021 Week 48;9542
+Rhinovirus;Year 2021 Week 48;25
+Mycoplasma;Year 2021 Week 48;15
+Influenza;Year 2021 Week 49;57
+RSV;Year 2021 Week 49;646
+Coronavirus SARS-CoV-2;Year 2021 Week 49;10631
+Rhinovirus;Year 2021 Week 49;37
+Mycoplasma;Year 2021 Week 49;4
+Influenza;Year 2021 Week 50;107
+RSV;Year 2021 Week 50;795
+Coronavirus SARS-CoV-2;Year 2021 Week 50;13832
+Rhinovirus;Year 2021 Week 50;34
+Mycoplasma;Year 2021 Week 50;5
+Influenza;Year 2021 Week 51;146
+RSV;Year 2021 Week 51;1004
+Coronavirus SARS-CoV-2;Year 2021 Week 51;21885
+Rhinovirus;Year 2021 Week 51;18
+Mycoplasma;Year 2021 Week 51;9
+Influenza;Year 2021 Week 52;99
+RSV;Year 2021 Week 52;947
+Coronavirus SARS-CoV-2;Year 2021 Week 52;43883
+Rhinovirus;Year 2021 Week 52;16
+Mycoplasma;Year 2021 Week 52;9
+Influenza;Year 2022 Week 01;70
+RSV;Year 2022 Week 01;753
+Coronavirus SARS-CoV-2;Year 2022 Week 01;59004
+Rhinovirus;Year 2022 Week 01;16
+Mycoplasma;Year 2022 Week 01;3
+Influenza;Year 2022 Week 02;42
+RSV;Year 2022 Week 02;518
+Coronavirus SARS-CoV-2;Year 2022 Week 02;60060
+Rhinovirus;Year 2022 Week 02;8
+Mycoplasma;Year 2022 Week 02;7
+Influenza;Year 2022 Week 03;13
+RSV;Year 2022 Week 03;407
+Coronavirus SARS-CoV-2;Year 2022 Week 03;56342
+Rhinovirus;Year 2022 Week 03;3
+Mycoplasma;Year 2022 Week 03;2
+Influenza;Year 2022 Week 04;10
+RSV;Year 2022 Week 04;310
+Coronavirus SARS-CoV-2;Year 2022 Week 04;47776
+Rhinovirus;Year 2022 Week 04;10
+Mycoplasma;Year 2022 Week 04;4
+Influenza;Year 2022 Week 05;7
+RSV;Year 2022 Week 05;201
+Coronavirus SARS-CoV-2;Year 2022 Week 05;44295
+Rhinovirus;Year 2022 Week 05;4
+Mycoplasma;Year 2022 Week 05;4
+Influenza;Year 2022 Week 06;9
+RSV;Year 2022 Week 06;169
+Coronavirus SARS-CoV-2;Year 2022 Week 06;45431
+Rhinovirus;Year 2022 Week 06;6
+Mycoplasma;Year 2022 Week 06;3
+Influenza;Year 2022 Week 07;10
+RSV;Year 2022 Week 07;126
+Coronavirus SARS-CoV-2;Year 2022 Week 07;44984
+Rhinovirus;Year 2022 Week 07;10
+Mycoplasma;Year 2022 Week 07;0
+Influenza;Year 2022 Week 08;10
+RSV;Year 2022 Week 08;113
+Coronavirus SARS-CoV-2;Year 2022 Week 08;44625
+Rhinovirus;Year 2022 Week 08;7
+Mycoplasma;Year 2022 Week 08;3
+Influenza;Year 2022 Week 09;10
+RSV;Year 2022 Week 09;80
+Coronavirus SARS-CoV-2;Year 2022 Week 09;44313
+Rhinovirus;Year 2022 Week 09;8
+Mycoplasma;Year 2022 Week 09;5
+Influenza;Year 2022 Week 10;9
+RSV;Year 2022 Week 10;63
+Coronavirus SARS-CoV-2;Year 2022 Week 10;51553
+Rhinovirus;Year 2022 Week 10;12
+Mycoplasma;Year 2022 Week 10;4
+Influenza;Year 2022 Week 11;25
+RSV;Year 2022 Week 11;67
+Coronavirus SARS-CoV-2;Year 2022 Week 11;53966
+Rhinovirus;Year 2022 Week 11;14
+Mycoplasma;Year 2022 Week 11;2
+Influenza;Year 2022 Week 12;30
+RSV;Year 2022 Week 12;49
+Coronavirus SARS-CoV-2;Year 2022 Week 12;53660
+Rhinovirus;Year 2022 Week 12;20
+Mycoplasma;Year 2022 Week 12;4
+Influenza;Year 2022 Week 13;37
+RSV;Year 2022 Week 13;38
+Coronavirus SARS-CoV-2;Year 2022 Week 13;44511
+Rhinovirus;Year 2022 Week 13;16
+Mycoplasma;Year 2022 Week 13;2
+Influenza;Year 2022 Week 14;107
+RSV;Year 2022 Week 14;35
+Coronavirus SARS-CoV-2;Year 2022 Week 14;37983
+Rhinovirus;Year 2022 Week 14;15
+Mycoplasma;Year 2022 Week 14;19
+Influenza;Year 2022 Week 15;189
+RSV;Year 2022 Week 15;31
+Coronavirus SARS-CoV-2;Year 2022 Week 15;29421
+Rhinovirus;Year 2022 Week 15;8
+Mycoplasma;Year 2022 Week 15;8
+Influenza;Year 2022 Week 16;478
+RSV;Year 2022 Week 16;26
+Coronavirus SARS-CoV-2;Year 2022 Week 16;26734
+Rhinovirus;Year 2022 Week 16;13
+Mycoplasma;Year 2022 Week 16;8
+Influenza;Year 2022 Week 17;757
+RSV;Year 2022 Week 17;26
+Coronavirus SARS-CoV-2;Year 2022 Week 17;19173
+Rhinovirus;Year 2022 Week 17;9
+Mycoplasma;Year 2022 Week 17;4
+Influenza;Year 2022 Week 18;1491
+RSV;Year 2022 Week 18;25
+Coronavirus SARS-CoV-2;Year 2022 Week 18;17639
+Rhinovirus;Year 2022 Week 18;27
+Mycoplasma;Year 2022 Week 18;6
+Influenza;Year 2022 Week 19;1142
+RSV;Year 2022 Week 19;37
+Coronavirus SARS-CoV-2;Year 2022 Week 19;14395
+Rhinovirus;Year 2022 Week 19;16
+Mycoplasma;Year 2022 Week 19;5
+Influenza;Year 2022 Week 20;825
+RSV;Year 2022 Week 20;40
+Coronavirus SARS-CoV-2;Year 2022 Week 20;11409
+Rhinovirus;Year 2022 Week 20;12
+Mycoplasma;Year 2022 Week 20;7
+Influenza;Year 2022 Week 21;637
+RSV;Year 2022 Week 21;29
+Coronavirus SARS-CoV-2;Year 2022 Week 21;10863
+Rhinovirus;Year 2022 Week 21;12
+Mycoplasma;Year 2022 Week 21;5
+Influenza;Year 2022 Week 22;349
+RSV;Year 2022 Week 22;24
+Coronavirus SARS-CoV-2;Year 2022 Week 22;10879
+Rhinovirus;Year 2022 Week 22;9
+Mycoplasma;Year 2022 Week 22;3
+Influenza;Year 2022 Week 23;229
+RSV;Year 2022 Week 23;17
+Coronavirus SARS-CoV-2;Year 2022 Week 23;10484
+Rhinovirus;Year 2022 Week 23;14
+Mycoplasma;Year 2022 Week 23;3
+Influenza;Year 2022 Week 24;84
+RSV;Year 2022 Week 24;22
+Coronavirus SARS-CoV-2;Year 2022 Week 24;10589
+Rhinovirus;Year 2022 Week 24;13
+Mycoplasma;Year 2022 Week 24;16
+Influenza;Year 2022 Week 25;53
+RSV;Year 2022 Week 25;14
+Coronavirus SARS-CoV-2;Year 2022 Week 25;10446
+Rhinovirus;Year 2022 Week 25;8
+Mycoplasma;Year 2022 Week 25;7
+Influenza;Year 2022 Week 26;29
+RSV;Year 2022 Week 26;20
+Coronavirus SARS-CoV-2;Year 2022 Week 26;12463
+Rhinovirus;Year 2022 Week 26;10
+Mycoplasma;Year 2022 Week 26;4
+Influenza;Year 2022 Week 27;7
+RSV;Year 2022 Week 27;7
+Coronavirus SARS-CoV-2;Year 2022 Week 27;12520
+Rhinovirus;Year 2022 Week 27;8
+Mycoplasma;Year 2022 Week 27;7
+Influenza;Year 2022 Week 28;19
+RSV;Year 2022 Week 28;12
+Coronavirus SARS-CoV-2;Year 2022 Week 28;15072
+Rhinovirus;Year 2022 Week 28;7
+Mycoplasma;Year 2022 Week 28;7
+Influenza;Year 2022 Week 29;8
+RSV;Year 2022 Week 29;9
+Coronavirus SARS-CoV-2;Year 2022 Week 29;17723
+Rhinovirus;Year 2022 Week 29;9
+Mycoplasma;Year 2022 Week 29;5
+Influenza;Year 2022 Week 30;11
+RSV;Year 2022 Week 30;9
+Coronavirus SARS-CoV-2;Year 2022 Week 30;16815
+Rhinovirus;Year 2022 Week 30;12
+Mycoplasma;Year 2022 Week 30;2
+Influenza;Year 2022 Week 31;15
+RSV;Year 2022 Week 31;5
+Coronavirus SARS-CoV-2;Year 2022 Week 31;15491
+Rhinovirus;Year 2022 Week 31;11
+Mycoplasma;Year 2022 Week 31;1
+Influenza;Year 2022 Week 32;10
+RSV;Year 2022 Week 32;10
+Coronavirus SARS-CoV-2;Year 2022 Week 32;12929
+Rhinovirus;Year 2022 Week 32;18
+Mycoplasma;Year 2022 Week 32;13
+Influenza;Year 2022 Week 33;6
+RSV;Year 2022 Week 33;8
+Coronavirus SARS-CoV-2;Year 2022 Week 33;10662
+Rhinovirus;Year 2022 Week 33;16
+Mycoplasma;Year 2022 Week 33;7
+Influenza;Year 2022 Week 34;11
+RSV;Year 2022 Week 34;7
+Coronavirus SARS-CoV-2;Year 2022 Week 34;7309
+Rhinovirus;Year 2022 Week 34;31
+Mycoplasma;Year 2022 Week 34;5
+Influenza;Year 2022 Week 35;10
+RSV;Year 2022 Week 35;8
+Coronavirus SARS-CoV-2;Year 2022 Week 35;5911
+Rhinovirus;Year 2022 Week 35;34
+Mycoplasma;Year 2022 Week 35;9
+Influenza;Year 2022 Week 36;14
+RSV;Year 2022 Week 36;8
+Coronavirus SARS-CoV-2;Year 2022 Week 36;6813
+Rhinovirus;Year 2022 Week 36;33
+Mycoplasma;Year 2022 Week 36;7
+Influenza;Year 2022 Week 37;19
+RSV;Year 2022 Week 37;9
+Coronavirus SARS-CoV-2;Year 2022 Week 37;8817
+Rhinovirus;Year 2022 Week 37;20
+Mycoplasma;Year 2022 Week 37;9
+Influenza;Year 2022 Week 38;18
+RSV;Year 2022 Week 38;11
+Coronavirus SARS-CoV-2;Year 2022 Week 38;8294
+Rhinovirus;Year 2022 Week 38;18
+Mycoplasma;Year 2022 Week 38;7
+Influenza;Year 2022 Week 39;13
+RSV;Year 2022 Week 39;20
+Coronavirus SARS-CoV-2;Year 2022 Week 39;10652
+Rhinovirus;Year 2022 Week 39;6
+Mycoplasma;Year 2022 Week 39;7
+Influenza;Year 2022 Week 40;12
+RSV;Year 2022 Week 40;12
+Coronavirus SARS-CoV-2;Year 2022 Week 40;12810
+Rhinovirus;Year 2022 Week 40;1
+Mycoplasma;Year 2022 Week 40;8
+Influenza;Year 2022 Week 41;20
+RSV;Year 2022 Week 41;30
+Coronavirus SARS-CoV-2;Year 2022 Week 41;13983
+Rhinovirus;Year 2022 Week 41;11
+Mycoplasma;Year 2022 Week 41;7
+Influenza;Year 2022 Week 42;23
+RSV;Year 2022 Week 42;40
+Coronavirus SARS-CoV-2;Year 2022 Week 42;13153
+Rhinovirus;Year 2022 Week 42;14
+Mycoplasma;Year 2022 Week 42;1
+Influenza;Year 2022 Week 43;27
+RSV;Year 2022 Week 43;50
+Coronavirus SARS-CoV-2;Year 2022 Week 43;12936
+Rhinovirus;Year 2022 Week 43;6
+Mycoplasma;Year 2022 Week 43;5
+Influenza;Year 2022 Week 44;48
+RSV;Year 2022 Week 44;76
+Coronavirus SARS-CoV-2;Year 2022 Week 44;11991
+Rhinovirus;Year 2022 Week 44;6
+Mycoplasma;Year 2022 Week 44;5
+Influenza;Year 2022 Week 45;76
+RSV;Year 2022 Week 45;118
+Coronavirus SARS-CoV-2;Year 2022 Week 45;12468
+Rhinovirus;Year 2022 Week 45;7
+Mycoplasma;Year 2022 Week 45;6
+Influenza;Year 2022 Week 46;108
+RSV;Year 2022 Week 46;153
+Coronavirus SARS-CoV-2;Year 2022 Week 46;11950
+Rhinovirus;Year 2022 Week 46;9
+Mycoplasma;Year 2022 Week 46;1
+Influenza;Year 2022 Week 47;193
+RSV;Year 2022 Week 47;194
+Coronavirus SARS-CoV-2;Year 2022 Week 47;11684
+Rhinovirus;Year 2022 Week 47;10
+Mycoplasma;Year 2022 Week 47;6
+Influenza;Year 2022 Week 48;353
+RSV;Year 2022 Week 48;301
+Coronavirus SARS-CoV-2;Year 2022 Week 48;11984
+Rhinovirus;Year 2022 Week 48;2
+Mycoplasma;Year 2022 Week 48;7
+Influenza;Year 2022 Week 49;727
+RSV;Year 2022 Week 49;427
+Coronavirus SARS-CoV-2;Year 2022 Week 49;11790
+Rhinovirus;Year 2022 Week 49;4
+Mycoplasma;Year 2022 Week 49;6
+Influenza;Year 2022 Week 50;1407
+RSV;Year 2022 Week 50;571
+Coronavirus SARS-CoV-2;Year 2022 Week 50;10128
+Rhinovirus;Year 2022 Week 50;2
+Mycoplasma;Year 2022 Week 50;5
+Influenza;Year 2022 Week 51;2204
+RSV;Year 2022 Week 51;672
+Coronavirus SARS-CoV-2;Year 2022 Week 51;7012
+Rhinovirus;Year 2022 Week 51;9
+Mycoplasma;Year 2022 Week 51;11
+Influenza;Year 2022 Week 52;2421
+RSV;Year 2022 Week 52;719
+Coronavirus SARS-CoV-2;Year 2022 Week 52;4247
+Rhinovirus;Year 2022 Week 52;2
+Mycoplasma;Year 2022 Week 52;5
+Influenza;Year 2023 Week 01;1498
+RSV;Year 2023 Week 01;646
+Coronavirus SARS-CoV-2;Year 2023 Week 01;2373
+Rhinovirus;Year 2023 Week 01;7
+Mycoplasma;Year 2023 Week 01;8
+Influenza;Year 2023 Week 02;1057
+RSV;Year 2023 Week 02;461
+Coronavirus SARS-CoV-2;Year 2023 Week 02;1426
+Rhinovirus;Year 2023 Week 02;6
+Mycoplasma;Year 2023 Week 02;11
+Influenza;Year 2023 Week 03;648
+RSV;Year 2023 Week 03;449
+Coronavirus SARS-CoV-2;Year 2023 Week 03;884
+Rhinovirus;Year 2023 Week 03;4
+Mycoplasma;Year 2023 Week 03;5
+Influenza;Year 2023 Week 04;571
+RSV;Year 2023 Week 04;432
+Coronavirus SARS-CoV-2;Year 2023 Week 04;699
+Rhinovirus;Year 2023 Week 04;2
+Mycoplasma;Year 2023 Week 04;8
+Influenza;Year 2023 Week 05;501
+RSV;Year 2023 Week 05;401
+Coronavirus SARS-CoV-2;Year 2023 Week 05;606
+Rhinovirus;Year 2023 Week 05;2
+Mycoplasma;Year 2023 Week 05;7
+Influenza;Year 2023 Week 06;412
+RSV;Year 2023 Week 06;377
+Coronavirus SARS-CoV-2;Year 2023 Week 06;589
+Rhinovirus;Year 2023 Week 06;4
+Mycoplasma;Year 2023 Week 06;5
+Influenza;Year 2023 Week 07;413
+RSV;Year 2023 Week 07;338
+Coronavirus SARS-CoV-2;Year 2023 Week 07;567
+Rhinovirus;Year 2023 Week 07;5
+Mycoplasma;Year 2023 Week 07;12
+Influenza;Year 2023 Week 08;352
+RSV;Year 2023 Week 08;323
+Coronavirus SARS-CoV-2;Year 2023 Week 08;691
+Rhinovirus;Year 2023 Week 08;8
+Mycoplasma;Year 2023 Week 08;3
+Influenza;Year 2023 Week 09;332
+RSV;Year 2023 Week 09;290
+Coronavirus SARS-CoV-2;Year 2023 Week 09;690
+Rhinovirus;Year 2023 Week 09;5
+Mycoplasma;Year 2023 Week 09;7
+Influenza;Year 2023 Week 10;271
+RSV;Year 2023 Week 10;272
+Coronavirus SARS-CoV-2;Year 2023 Week 10;772
+Rhinovirus;Year 2023 Week 10;4
+Mycoplasma;Year 2023 Week 10;6
+Influenza;Year 2023 Week 11;223
+RSV;Year 2023 Week 11;186
+Coronavirus SARS-CoV-2;Year 2023 Week 11;952
+Rhinovirus;Year 2023 Week 11;6
+Mycoplasma;Year 2023 Week 11;5
+Influenza;Year 2023 Week 12;274
+RSV;Year 2023 Week 12;205
+Coronavirus SARS-CoV-2;Year 2023 Week 12;1241
+Rhinovirus;Year 2023 Week 12;9
+Mycoplasma;Year 2023 Week 12;9
+Influenza;Year 2023 Week 13;278
+RSV;Year 2023 Week 13;189
+Coronavirus SARS-CoV-2;Year 2023 Week 13;1389
+Rhinovirus;Year 2023 Week 13;5
+Mycoplasma;Year 2023 Week 13;6
+Influenza;Year 2023 Week 14;277
+RSV;Year 2023 Week 14;136
+Coronavirus SARS-CoV-2;Year 2023 Week 14;1574
+Rhinovirus;Year 2023 Week 14;4
+Mycoplasma;Year 2023 Week 14;6
+Influenza;Year 2023 Week 15;231
+RSV;Year 2023 Week 15;93
+Coronavirus SARS-CoV-2;Year 2023 Week 15;1871
+Rhinovirus;Year 2023 Week 15;10
+Mycoplasma;Year 2023 Week 15;4
+Influenza;Year 2023 Week 16;176
+RSV;Year 2023 Week 16;100
+Coronavirus SARS-CoV-2;Year 2023 Week 16;1832
+Rhinovirus;Year 2023 Week 16;6
+Mycoplasma;Year 2023 Week 16;10
+Influenza;Year 2023 Week 17;170
+RSV;Year 2023 Week 17;68
+Coronavirus SARS-CoV-2;Year 2023 Week 17;1946
+Rhinovirus;Year 2023 Week 17;5
+Mycoplasma;Year 2023 Week 17;6
+Influenza;Year 2023 Week 18;129
+RSV;Year 2023 Week 18;67
+Coronavirus SARS-CoV-2;Year 2023 Week 18;1614
+Rhinovirus;Year 2023 Week 18;12
+Mycoplasma;Year 2023 Week 18;3
+Influenza;Year 2023 Week 19;100
+RSV;Year 2023 Week 19;57
+Coronavirus SARS-CoV-2;Year 2023 Week 19;1467
+Rhinovirus;Year 2023 Week 19;8
+Mycoplasma;Year 2023 Week 19;13
+Influenza;Year 2023 Week 20;87
+RSV;Year 2023 Week 20;51
+Coronavirus SARS-CoV-2;Year 2023 Week 20;1222
+Rhinovirus;Year 2023 Week 20;15
+Mycoplasma;Year 2023 Week 20;6
+Influenza;Year 2023 Week 21;54
+RSV;Year 2023 Week 21;29
+Coronavirus SARS-CoV-2;Year 2023 Week 21;861
+Rhinovirus;Year 2023 Week 21;9
+Mycoplasma;Year 2023 Week 21;4
+Influenza;Year 2023 Week 22;35
+RSV;Year 2023 Week 22;21
+Coronavirus SARS-CoV-2;Year 2023 Week 22;658
+Rhinovirus;Year 2023 Week 22;6
+Mycoplasma;Year 2023 Week 22;2
+Influenza;Year 2023 Week 23;23
+RSV;Year 2023 Week 23;13
+Coronavirus SARS-CoV-2;Year 2023 Week 23;583
+Rhinovirus;Year 2023 Week 23;11
+Mycoplasma;Year 2023 Week 23;5
+Influenza;Year 2023 Week 24;21
+RSV;Year 2023 Week 24;11
+Coronavirus SARS-CoV-2;Year 2023 Week 24;639
+Rhinovirus;Year 2023 Week 24;9
+Mycoplasma;Year 2023 Week 24;6
+Influenza;Year 2023 Week 25;17
+RSV;Year 2023 Week 25;5
+Coronavirus SARS-CoV-2;Year 2023 Week 25;407
+Rhinovirus;Year 2023 Week 25;7
+Mycoplasma;Year 2023 Week 25;1
+Influenza;Year 2023 Week 26;6
+RSV;Year 2023 Week 26;12
+Coronavirus SARS-CoV-2;Year 2023 Week 26;305
+Rhinovirus;Year 2023 Week 26;7
+Mycoplasma;Year 2023 Week 26;2
+Influenza;Year 2023 Week 27;6
+RSV;Year 2023 Week 27;5
+Coronavirus SARS-CoV-2;Year 2023 Week 27;212
+Rhinovirus;Year 2023 Week 27;6
+Mycoplasma;Year 2023 Week 27;1
+Influenza;Year 2023 Week 28;4
+RSV;Year 2023 Week 28;4
+Coronavirus SARS-CoV-2;Year 2023 Week 28;176
+Rhinovirus;Year 2023 Week 28;11
+Mycoplasma;Year 2023 Week 28;1
+Influenza;Year 2023 Week 29;4
+RSV;Year 2023 Week 29;3
+Coronavirus SARS-CoV-2;Year 2023 Week 29;152
+Rhinovirus;Year 2023 Week 29;9
+Mycoplasma;Year 2023 Week 29;2
+Influenza;Year 2023 Week 30;5
+RSV;Year 2023 Week 30;6
+Coronavirus SARS-CoV-2;Year 2023 Week 30;171
+Rhinovirus;Year 2023 Week 30;9
+Mycoplasma;Year 2023 Week 30;2
+Influenza;Year 2023 Week 31;3
+RSV;Year 2023 Week 31;5
+Coronavirus SARS-CoV-2;Year 2023 Week 31;177
+Rhinovirus;Year 2023 Week 31;10
+Mycoplasma;Year 2023 Week 31;4
+Influenza;Year 2023 Week 32;10
+RSV;Year 2023 Week 32;3
+Coronavirus SARS-CoV-2;Year 2023 Week 32;212
+Rhinovirus;Year 2023 Week 32;10
+Mycoplasma;Year 2023 Week 32;2
+Influenza;Year 2023 Week 33;3
+RSV;Year 2023 Week 33;2
+Coronavirus SARS-CoV-2;Year 2023 Week 33;248
+Rhinovirus;Year 2023 Week 33;7
+Mycoplasma;Year 2023 Week 33;8
+Influenza;Year 2023 Week 34;2
+RSV;Year 2023 Week 34;4
+Coronavirus SARS-CoV-2;Year 2023 Week 34;263
+Rhinovirus;Year 2023 Week 34;12
+Mycoplasma;Year 2023 Week 34;5
+Influenza;Year 2023 Week 35;8
+RSV;Year 2023 Week 35;0
+Coronavirus SARS-CoV-2;Year 2023 Week 35;303
+Rhinovirus;Year 2023 Week 35;16
+Mycoplasma;Year 2023 Week 35;7
+Influenza;Year 2023 Week 36;4
+RSV;Year 2023 Week 36;2
+Coronavirus SARS-CoV-2;Year 2023 Week 36;415
+Rhinovirus;Year 2023 Week 36;12
+Mycoplasma;Year 2023 Week 36;7
+Influenza;Year 2023 Week 37;3
+RSV;Year 2023 Week 37;1
+Coronavirus SARS-CoV-2;Year 2023 Week 37;412
+Rhinovirus;Year 2023 Week 37;16
+Mycoplasma;Year 2023 Week 37;2
+Influenza;Year 2023 Week 38;4
+RSV;Year 2023 Week 38;9
+Coronavirus SARS-CoV-2;Year 2023 Week 38;542
+Rhinovirus;Year 2023 Week 38;10
+Mycoplasma;Year 2023 Week 38;10
+Influenza;Year 2023 Week 39;2
+RSV;Year 2023 Week 39;1
+Coronavirus SARS-CoV-2;Year 2023 Week 39;577
+Rhinovirus;Year 2023 Week 39;20
+Mycoplasma;Year 2023 Week 39;15
+Influenza;Year 2023 Week 40;2
+RSV;Year 2023 Week 40;1
+Coronavirus SARS-CoV-2;Year 2023 Week 40;653
+Rhinovirus;Year 2023 Week 40;13
+Mycoplasma;Year 2023 Week 40;11
+Influenza;Year 2023 Week 41;2
+RSV;Year 2023 Week 41;7
+Coronavirus SARS-CoV-2;Year 2023 Week 41;1017
+Rhinovirus;Year 2023 Week 41;10
+Mycoplasma;Year 2023 Week 41;10
+Influenza;Year 2023 Week 42;14
+RSV;Year 2023 Week 42;12
+Coronavirus SARS-CoV-2;Year 2023 Week 42;1394
+Rhinovirus;Year 2023 Week 42;8
+Mycoplasma;Year 2023 Week 42;12
+Influenza;Year 2023 Week 43;32
+RSV;Year 2023 Week 43;5
+Coronavirus SARS-CoV-2;Year 2023 Week 43;2323
+Rhinovirus;Year 2023 Week 43;6
+Mycoplasma;Year 2023 Week 43;15
+Influenza;Year 2023 Week 44;46
+RSV;Year 2023 Week 44;16
+Coronavirus SARS-CoV-2;Year 2023 Week 44;3099
+Rhinovirus;Year 2023 Week 44;6
+Mycoplasma;Year 2023 Week 44;13
+Influenza;Year 2023 Week 45;43
+RSV;Year 2023 Week 45;30
+Coronavirus SARS-CoV-2;Year 2023 Week 45;3827
+Rhinovirus;Year 2023 Week 45;6
+Mycoplasma;Year 2023 Week 45;7
+Influenza;Year 2023 Week 46;68
+RSV;Year 2023 Week 46;48
+Coronavirus SARS-CoV-2;Year 2023 Week 46;3426
+Rhinovirus;Year 2023 Week 46;10
+Mycoplasma;Year 2023 Week 46;21
+Influenza;Year 2023 Week 47;148
+RSV;Year 2023 Week 47;87
+Coronavirus SARS-CoV-2;Year 2023 Week 47;2747
+Rhinovirus;Year 2023 Week 47;11
+Mycoplasma;Year 2023 Week 47;18
+Influenza;Year 2023 Week 48;258
+RSV;Year 2023 Week 48;103
+Coronavirus SARS-CoV-2;Year 2023 Week 48;1932
+Rhinovirus;Year 2023 Week 48;3
+Mycoplasma;Year 2023 Week 48;10
+Influenza;Year 2023 Week 49;479
+RSV;Year 2023 Week 49;166
+Coronavirus SARS-CoV-2;Year 2023 Week 49;1625
+Rhinovirus;Year 2023 Week 49;2
+Mycoplasma;Year 2023 Week 49;7
+Influenza;Year 2023 Week 50;947
+RSV;Year 2023 Week 50;258
+Coronavirus SARS-CoV-2;Year 2023 Week 50;1565
+Rhinovirus;Year 2023 Week 50;6
+Mycoplasma;Year 2023 Week 50;18
+Influenza;Year 2023 Week 51;1430
+RSV;Year 2023 Week 51;326
+Coronavirus SARS-CoV-2;Year 2023 Week 51;1350
+Rhinovirus;Year 2023 Week 51;6
+Mycoplasma;Year 2023 Week 51;13
+Influenza;Year 2023 Week 52;1307
+RSV;Year 2023 Week 52;390
+Coronavirus SARS-CoV-2;Year 2023 Week 52;1110
+Rhinovirus;Year 2023 Week 52;0
+Mycoplasma;Year 2023 Week 52;13
+Influenza;Year 2024 Week 01;864
+RSV;Year 2024 Week 01;355
+Coronavirus SARS-CoV-2;Year 2024 Week 01;718
+Rhinovirus;Year 2024 Week 01;5
+Mycoplasma;Year 2024 Week 01;19
+Influenza;Year 2024 Week 02;678
+RSV;Year 2024 Week 02;268
+Coronavirus SARS-CoV-2;Year 2024 Week 02;572
+Rhinovirus;Year 2024 Week 02;2
+Mycoplasma;Year 2024 Week 02;26
+Influenza;Year 2024 Week 03;588
+RSV;Year 2024 Week 03;374
+Coronavirus SARS-CoV-2;Year 2024 Week 03;376
+Rhinovirus;Year 2024 Week 03;4
+Mycoplasma;Year 2024 Week 03;20
+Influenza;Year 2024 Week 04;653
+RSV;Year 2024 Week 04;446
+Coronavirus SARS-CoV-2;Year 2024 Week 04;301
+Rhinovirus;Year 2024 Week 04;5
+Mycoplasma;Year 2024 Week 04;26
+Influenza;Year 2024 Week 05;619
+RSV;Year 2024 Week 05;424
+Coronavirus SARS-CoV-2;Year 2024 Week 05;247
+Rhinovirus;Year 2024 Week 05;6
+Mycoplasma;Year 2024 Week 05;20
+Influenza;Year 2024 Week 06;454
+RSV;Year 2024 Week 06;413
+Coronavirus SARS-CoV-2;Year 2024 Week 06;210
+Rhinovirus;Year 2024 Week 06;4
+Mycoplasma;Year 2024 Week 06;20
+Influenza;Year 2024 Week 07;464
+RSV;Year 2024 Week 07;395
+Coronavirus SARS-CoV-2;Year 2024 Week 07;193
+Rhinovirus;Year 2024 Week 07;3
+Mycoplasma;Year 2024 Week 07;17
+Influenza;Year 2024 Week 08;469
+RSV;Year 2024 Week 08;418
+Coronavirus SARS-CoV-2;Year 2024 Week 08;207
+Rhinovirus;Year 2024 Week 08;2
+Mycoplasma;Year 2024 Week 08;13
+Influenza;Year 2024 Week 09;289
+RSV;Year 2024 Week 09;367
+Coronavirus SARS-CoV-2;Year 2024 Week 09;168
+Rhinovirus;Year 2024 Week 09;6
+Mycoplasma;Year 2024 Week 09;18
+Influenza;Year 2024 Week 10;252
+RSV;Year 2024 Week 10;253
+Coronavirus SARS-CoV-2;Year 2024 Week 10;135
+Rhinovirus;Year 2024 Week 10;0
+Mycoplasma;Year 2024 Week 10;21
+Influenza;Year 2024 Week 11;210
+RSV;Year 2024 Week 11;230
+Coronavirus SARS-CoV-2;Year 2024 Week 11;125
+Rhinovirus;Year 2024 Week 11;4
+Mycoplasma;Year 2024 Week 11;21
+Influenza;Year 2024 Week 12;234
+RSV;Year 2024 Week 12;179
+Coronavirus SARS-CoV-2;Year 2024 Week 12;102
+Rhinovirus;Year 2024 Week 12;2
+Mycoplasma;Year 2024 Week 12;36
+Influenza;Year 2024 Week 13;220
+RSV;Year 2024 Week 13;138
+Coronavirus SARS-CoV-2;Year 2024 Week 13;102
+Rhinovirus;Year 2024 Week 13;2
+Mycoplasma;Year 2024 Week 13;25
+Influenza;Year 2024 Week 14;172
+RSV;Year 2024 Week 14;78
+Coronavirus SARS-CoV-2;Year 2024 Week 14;103
+Rhinovirus;Year 2024 Week 14;3
+Mycoplasma;Year 2024 Week 14;21
+Influenza;Year 2024 Week 15;141
+RSV;Year 2024 Week 15;80
+Coronavirus SARS-CoV-2;Year 2024 Week 15;93
+Rhinovirus;Year 2024 Week 15;7
+Mycoplasma;Year 2024 Week 15;31
+Influenza;Year 2024 Week 16;165
+RSV;Year 2024 Week 16;61
+Coronavirus SARS-CoV-2;Year 2024 Week 16;94
+Rhinovirus;Year 2024 Week 16;12
+Mycoplasma;Year 2024 Week 16;45
+Influenza;Year 2024 Week 17;155
+RSV;Year 2024 Week 17;50
+Coronavirus SARS-CoV-2;Year 2024 Week 17;105
+Rhinovirus;Year 2024 Week 17;9
+Mycoplasma;Year 2024 Week 17;37
+Influenza;Year 2024 Week 18;144
+RSV;Year 2024 Week 18;33
+Coronavirus SARS-CoV-2;Year 2024 Week 18;96
+Rhinovirus;Year 2024 Week 18;6
+Mycoplasma;Year 2024 Week 18;34
+Influenza;Year 2024 Week 19;140
+RSV;Year 2024 Week 19;30
+Coronavirus SARS-CoV-2;Year 2024 Week 19;146
+Rhinovirus;Year 2024 Week 19;8
+Mycoplasma;Year 2024 Week 19;41
+Influenza;Year 2024 Week 20;135
+RSV;Year 2024 Week 20;18
+Coronavirus SARS-CoV-2;Year 2024 Week 20;213
+Rhinovirus;Year 2024 Week 20;11
+Mycoplasma;Year 2024 Week 20;50
+Influenza;Year 2024 Week 21;95
+RSV;Year 2024 Week 21;9
+Coronavirus SARS-CoV-2;Year 2024 Week 21;196
+Rhinovirus;Year 2024 Week 21;6
+Mycoplasma;Year 2024 Week 21;41
+Influenza;Year 2024 Week 22;57
+RSV;Year 2024 Week 22;6
+Coronavirus SARS-CoV-2;Year 2024 Week 22;201
+Rhinovirus;Year 2024 Week 22;8
+Mycoplasma;Year 2024 Week 22;36
+Influenza;Year 2024 Week 23;17
+RSV;Year 2024 Week 23;1
+Coronavirus SARS-CoV-2;Year 2024 Week 23;119
+Rhinovirus;Year 2024 Week 23;3
+Mycoplasma;Year 2024 Week 23;29
+Influenza;Year 2024 Week 24;9
+RSV;Year 2024 Week 24;4
+Coronavirus SARS-CoV-2;Year 2024 Week 24;135
+Rhinovirus;Year 2024 Week 24;8
+Mycoplasma;Year 2024 Week 24;39
+Influenza;Year 2024 Week 25;14
+RSV;Year 2024 Week 25;3
+Coronavirus SARS-CoV-2;Year 2024 Week 25;200
+Rhinovirus;Year 2024 Week 25;6
+Mycoplasma;Year 2024 Week 25;50
+Influenza;Year 2024 Week 26;14
+RSV;Year 2024 Week 26;4
+Coronavirus SARS-CoV-2;Year 2024 Week 26;256
+Rhinovirus;Year 2024 Week 26;9
+Mycoplasma;Year 2024 Week 26;49
+Influenza;Year 2024 Week 27;9
+RSV;Year 2024 Week 27;1
+Coronavirus SARS-CoV-2;Year 2024 Week 27;316
+Rhinovirus;Year 2024 Week 27;8
+Mycoplasma;Year 2024 Week 27;46
+Influenza;Year 2024 Week 28;15
+RSV;Year 2024 Week 28;5
+Coronavirus SARS-CoV-2;Year 2024 Week 28;377
+Rhinovirus;Year 2024 Week 28;5
+Mycoplasma;Year 2024 Week 28;49
+Influenza;Year 2024 Week 29;20
+RSV;Year 2024 Week 29;1
+Coronavirus SARS-CoV-2;Year 2024 Week 29;465
+Rhinovirus;Year 2024 Week 29;7
+Mycoplasma;Year 2024 Week 29;70
+Influenza;Year 2024 Week 30;8
+RSV;Year 2024 Week 30;3
+Coronavirus SARS-CoV-2;Year 2024 Week 30;535
+Rhinovirus;Year 2024 Week 30;20
+Mycoplasma;Year 2024 Week 30;69
+Influenza;Year 2024 Week 31;6
+RSV;Year 2024 Week 31;0
+Coronavirus SARS-CoV-2;Year 2024 Week 31;621
+Rhinovirus;Year 2024 Week 31;19
+Mycoplasma;Year 2024 Week 31;126
+Influenza;Year 2024 Week 32;8
+RSV;Year 2024 Week 32;1
+Coronavirus SARS-CoV-2;Year 2024 Week 32;712
+Rhinovirus;Year 2024 Week 32;12
+Mycoplasma;Year 2024 Week 32;127
+Influenza;Year 2024 Week 33;12
+RSV;Year 2024 Week 33;1
+Coronavirus SARS-CoV-2;Year 2024 Week 33;736
+Rhinovirus;Year 2024 Week 33;10
+Mycoplasma;Year 2024 Week 33;183
+Influenza;Year 2024 Week 34;5
+RSV;Year 2024 Week 34;3
+Coronavirus SARS-CoV-2;Year 2024 Week 34;788
+Rhinovirus;Year 2024 Week 34;15
+Mycoplasma;Year 2024 Week 34;296
+Influenza;Year 2024 Week 35;5
+RSV;Year 2024 Week 35;1
+Coronavirus SARS-CoV-2;Year 2024 Week 35;797
+Rhinovirus;Year 2024 Week 35;8
+Mycoplasma;Year 2024 Week 35;352
+Influenza;Year 2024 Week 36;4
+RSV;Year 2024 Week 36;3
+Coronavirus SARS-CoV-2;Year 2024 Week 36;626
+Rhinovirus;Year 2024 Week 36;24
+Mycoplasma;Year 2024 Week 36;360
+Influenza;Year 2024 Week 37;3
+RSV;Year 2024 Week 37;5
+Coronavirus SARS-CoV-2;Year 2024 Week 37;550
+Rhinovirus;Year 2024 Week 37;19
+Mycoplasma;Year 2024 Week 37;445
+Influenza;Year 2024 Week 38;6
+RSV;Year 2024 Week 38;0
+Coronavirus SARS-CoV-2;Year 2024 Week 38;450
+Rhinovirus;Year 2024 Week 38;28
+Mycoplasma;Year 2024 Week 38;429
+Influenza;Year 2024 Week 39;5
+RSV;Year 2024 Week 39;3
+Coronavirus SARS-CoV-2;Year 2024 Week 39;483
+Rhinovirus;Year 2024 Week 39;37
+Mycoplasma;Year 2024 Week 39;592
+Influenza;Year 2024 Week 40;8
+RSV;Year 2024 Week 40;2
+Coronavirus SARS-CoV-2;Year 2024 Week 40;426
+Rhinovirus;Year 2024 Week 40;30
+Mycoplasma;Year 2024 Week 40;644
+Influenza;Year 2024 Week 41;10
+RSV;Year 2024 Week 41;1
+Coronavirus SARS-CoV-2;Year 2024 Week 41;507
+Rhinovirus;Year 2024 Week 41;12
+Mycoplasma;Year 2024 Week 41;695
+Influenza;Year 2024 Week 42;13
+RSV;Year 2024 Week 42;1
+Coronavirus SARS-CoV-2;Year 2024 Week 42;485
+Rhinovirus;Year 2024 Week 42;12
+Mycoplasma;Year 2024 Week 42;602
+Influenza;Year 2024 Week 43;13
+RSV;Year 2024 Week 43;3
+Coronavirus SARS-CoV-2;Year 2024 Week 43;462
+Rhinovirus;Year 2024 Week 43;13
+Mycoplasma;Year 2024 Week 43;604
+Influenza;Year 2024 Week 44;7
+RSV;Year 2024 Week 44;5
+Coronavirus SARS-CoV-2;Year 2024 Week 44;490
+Rhinovirus;Year 2024 Week 44;17
+Mycoplasma;Year 2024 Week 44;567
+Influenza;Year 2024 Week 45;11
+RSV;Year 2024 Week 45;3
+Coronavirus SARS-CoV-2;Year 2024 Week 45;473
+Rhinovirus;Year 2024 Week 45;29
+Mycoplasma;Year 2024 Week 45;758
+Influenza;Year 2024 Week 46;29
+RSV;Year 2024 Week 46;8
+Coronavirus SARS-CoV-2;Year 2024 Week 46;594
+Rhinovirus;Year 2024 Week 46;12
+Mycoplasma;Year 2024 Week 46;569
+Influenza;Year 2024 Week 47;42
+RSV;Year 2024 Week 47;11
+Coronavirus SARS-CoV-2;Year 2024 Week 47;637
+Rhinovirus;Year 2024 Week 47;10
+Mycoplasma;Year 2024 Week 47;490
+Influenza;Year 2024 Week 48;68
+RSV;Year 2024 Week 48;21
+Coronavirus SARS-CoV-2;Year 2024 Week 48;719
+Rhinovirus;Year 2024 Week 48;12
+Mycoplasma;Year 2024 Week 48;469
+Influenza;Year 2024 Week 49;122
+RSV;Year 2024 Week 49;22
+Coronavirus SARS-CoV-2;Year 2024 Week 49;733
+Rhinovirus;Year 2024 Week 49;14
+Mycoplasma;Year 2024 Week 49;349
+Influenza;Year 2024 Week 50;207
+RSV;Year 2024 Week 50;43
+Coronavirus SARS-CoV-2;Year 2024 Week 50;903
+Rhinovirus;Year 2024 Week 50;11
+Mycoplasma;Year 2024 Week 50;390
+Influenza;Year 2024 Week 51;365
+RSV;Year 2024 Week 51;48
+Coronavirus SARS-CoV-2;Year 2024 Week 51;1087
+Rhinovirus;Year 2024 Week 51;9
+Mycoplasma;Year 2024 Week 51;297
+Influenza;Year 2024 Week 52;460
+RSV;Year 2024 Week 52;48
+Coronavirus SARS-CoV-2;Year 2024 Week 52;927
+Rhinovirus;Year 2024 Week 52;2
+Mycoplasma;Year 2024 Week 52;153
+Influenza;Year 2025 Week 01;408
+RSV;Year 2025 Week 01;51
+Coronavirus SARS-CoV-2;Year 2025 Week 01;791
+Rhinovirus;Year 2025 Week 01;3
+Mycoplasma;Year 2025 Week 01;205
+Influenza;Year 2025 Week 02;521
+RSV;Year 2025 Week 02;68
+Coronavirus SARS-CoV-2;Year 2025 Week 02;608
+Rhinovirus;Year 2025 Week 02;4
+Mycoplasma;Year 2025 Week 02;224
+Influenza;Year 2025 Week 03;628
+RSV;Year 2025 Week 03;68
+Coronavirus SARS-CoV-2;Year 2025 Week 03;514
+Rhinovirus;Year 2025 Week 03;7
+Mycoplasma;Year 2025 Week 03;155
+Influenza;Year 2025 Week 04;759
+RSV;Year 2025 Week 04;93
+Coronavirus SARS-CoV-2;Year 2025 Week 04;369
+Rhinovirus;Year 2025 Week 04;7
+Mycoplasma;Year 2025 Week 04;196
+Influenza;Year 2025 Week 05;770
+RSV;Year 2025 Week 05;114
+Coronavirus SARS-CoV-2;Year 2025 Week 05;282
+Rhinovirus;Year 2025 Week 05;10
+Mycoplasma;Year 2025 Week 05;166
+Influenza;Year 2025 Week 06;824
+RSV;Year 2025 Week 06;123
+Coronavirus SARS-CoV-2;Year 2025 Week 06;215
+Rhinovirus;Year 2025 Week 06;8
+Mycoplasma;Year 2025 Week 06;114
+Influenza;Year 2025 Week 07;1132
+RSV;Year 2025 Week 07;187
+Coronavirus SARS-CoV-2;Year 2025 Week 07;195
+Rhinovirus;Year 2025 Week 07;7
+Mycoplasma;Year 2025 Week 07;128
+Influenza;Year 2025 Week 08;1595
+RSV;Year 2025 Week 08;219
+Coronavirus SARS-CoV-2;Year 2025 Week 08;183
+Rhinovirus;Year 2025 Week 08;7
+Mycoplasma;Year 2025 Week 08;121
+Influenza;Year 2025 Week 09;1795
+RSV;Year 2025 Week 09;280
+Coronavirus SARS-CoV-2;Year 2025 Week 09;173
+Rhinovirus;Year 2025 Week 09;4
+Mycoplasma;Year 2025 Week 09;123
+Influenza;Year 2025 Week 10;1514
+RSV;Year 2025 Week 10;308
+Coronavirus SARS-CoV-2;Year 2025 Week 10;98
+Rhinovirus;Year 2025 Week 10;3
+Mycoplasma;Year 2025 Week 10;110
+Influenza;Year 2025 Week 11;1380
+RSV;Year 2025 Week 11;291
+Coronavirus SARS-CoV-2;Year 2025 Week 11;69
+Rhinovirus;Year 2025 Week 11;20
+Mycoplasma;Year 2025 Week 11;111
+Influenza;Year 2025 Week 12;1447
+RSV;Year 2025 Week 12;323
+Coronavirus SARS-CoV-2;Year 2025 Week 12;67
+Rhinovirus;Year 2025 Week 12;40
+Mycoplasma;Year 2025 Week 12;82
+Influenza;Year 2025 Week 13;1341
+RSV;Year 2025 Week 13;344
+Coronavirus SARS-CoV-2;Year 2025 Week 13;63
+Rhinovirus;Year 2025 Week 13;40
+Mycoplasma;Year 2025 Week 13;78
+Influenza;Year 2025 Week 14;1189
+RSV;Year 2025 Week 14;281
+Coronavirus SARS-CoV-2;Year 2025 Week 14;52
+Rhinovirus;Year 2025 Week 14;41
+Mycoplasma;Year 2025 Week 14;70
+Influenza;Year 2025 Week 15;1052
+RSV;Year 2025 Week 15;276
+Coronavirus SARS-CoV-2;Year 2025 Week 15;27
+Rhinovirus;Year 2025 Week 15;43
+Mycoplasma;Year 2025 Week 15;84
+Influenza;Year 2025 Week 16;944
+RSV;Year 2025 Week 16;217
+Coronavirus SARS-CoV-2;Year 2025 Week 16;26
+Rhinovirus;Year 2025 Week 16;36
+Mycoplasma;Year 2025 Week 16;43
+Influenza;Year 2025 Week 17;586
+RSV;Year 2025 Week 17;255
+Coronavirus SARS-CoV-2;Year 2025 Week 17;37
+Rhinovirus;Year 2025 Week 17;32
+Mycoplasma;Year 2025 Week 17;57
+Influenza;Year 2025 Week 18;392
+RSV;Year 2025 Week 18;203
+Coronavirus SARS-CoV-2;Year 2025 Week 18;28
+Rhinovirus;Year 2025 Week 18;28
+Mycoplasma;Year 2025 Week 18;51
+Influenza;Year 2025 Week 19;381
+RSV;Year 2025 Week 19;148
+Coronavirus SARS-CoV-2;Year 2025 Week 19;41
+Rhinovirus;Year 2025 Week 19;47
+Mycoplasma;Year 2025 Week 19;51
+Influenza;Year 2025 Week 20;282
+RSV;Year 2025 Week 20;107
+Coronavirus SARS-CoV-2;Year 2025 Week 20;30
+Rhinovirus;Year 2025 Week 20;32
+Mycoplasma;Year 2025 Week 20;56
+Influenza;Year 2025 Week 21;224
+RSV;Year 2025 Week 21;103
+Coronavirus SARS-CoV-2;Year 2025 Week 21;38
+Rhinovirus;Year 2025 Week 21;47
+Mycoplasma;Year 2025 Week 21;38
+Influenza;Year 2025 Week 22;150
+RSV;Year 2025 Week 22;84
+Coronavirus SARS-CoV-2;Year 2025 Week 22;48
+Rhinovirus;Year 2025 Week 22;55
+Mycoplasma;Year 2025 Week 22;30
+Influenza;Year 2025 Week 23;66
+RSV;Year 2025 Week 23;75
+Coronavirus SARS-CoV-2;Year 2025 Week 23;42
+Rhinovirus;Year 2025 Week 23;49
+Mycoplasma;Year 2025 Week 23;24
+Influenza;Year 2025 Week 24;36
+RSV;Year 2025 Week 24;32
+Coronavirus SARS-CoV-2;Year 2025 Week 24;64
+Rhinovirus;Year 2025 Week 24;53
+Mycoplasma;Year 2025 Week 24;35
+Influenza;Year 2025 Week 25;23
+RSV;Year 2025 Week 25;30
+Coronavirus SARS-CoV-2;Year 2025 Week 25;43
+Rhinovirus;Year 2025 Week 25;39
+Mycoplasma;Year 2025 Week 25;21
+Influenza;Year 2025 Week 26;13
+RSV;Year 2025 Week 26;20
+Coronavirus SARS-CoV-2;Year 2025 Week 26;35
+Rhinovirus;Year 2025 Week 26;36
+Mycoplasma;Year 2025 Week 26;16
+Influenza;Year 2025 Week 27;17
+RSV;Year 2025 Week 27;14
+Coronavirus SARS-CoV-2;Year 2025 Week 27;77
+Rhinovirus;Year 2025 Week 27;31
+Mycoplasma;Year 2025 Week 27;15
+Influenza;Year 2025 Week 28;13
+RSV;Year 2025 Week 28;10
+Coronavirus SARS-CoV-2;Year 2025 Week 28;75
+Rhinovirus;Year 2025 Week 28;36
+Mycoplasma;Year 2025 Week 28;14
+Influenza;Year 2025 Week 29;5
+RSV;Year 2025 Week 29;5
+Coronavirus SARS-CoV-2;Year 2025 Week 29;68
+Rhinovirus;Year 2025 Week 29;38
+Mycoplasma;Year 2025 Week 29;26
+Influenza;Year 2025 Week 30;6
+RSV;Year 2025 Week 30;10
+Coronavirus SARS-CoV-2;Year 2025 Week 30;76
+Rhinovirus;Year 2025 Week 30;55
+Mycoplasma;Year 2025 Week 30;19
+Influenza;Year 2025 Week 31;8
+RSV;Year 2025 Week 31;7
+Coronavirus SARS-CoV-2;Year 2025 Week 31;58
+Rhinovirus;Year 2025 Week 31;36
+Mycoplasma;Year 2025 Week 31;21
+Influenza;Year 2025 Week 32;9
+RSV;Year 2025 Week 32;4
+Coronavirus SARS-CoV-2;Year 2025 Week 32;71
+Rhinovirus;Year 2025 Week 32;45
+Mycoplasma;Year 2025 Week 32;15
+Influenza;Year 2025 Week 33;2
+RSV;Year 2025 Week 33;3
+Coronavirus SARS-CoV-2;Year 2025 Week 33;70
+Rhinovirus;Year 2025 Week 33;62
+Mycoplasma;Year 2025 Week 33;28
+Influenza;Year 2025 Week 34;4
+RSV;Year 2025 Week 34;2
+Coronavirus SARS-CoV-2;Year 2025 Week 34;110
+Rhinovirus;Year 2025 Week 34;79
+Mycoplasma;Year 2025 Week 34;28
+Influenza;Year 2025 Week 35;14
+RSV;Year 2025 Week 35;5
+Coronavirus SARS-CoV-2;Year 2025 Week 35;134
+Rhinovirus;Year 2025 Week 35;115
+Mycoplasma;Year 2025 Week 35;39
+Influenza;Year 2025 Week 36;13
+RSV;Year 2025 Week 36;4
+Coronavirus SARS-CoV-2;Year 2025 Week 36;142
+Rhinovirus;Year 2025 Week 36;94
+Mycoplasma;Year 2025 Week 36;32
+Influenza;Year 2025 Week 37;18
+RSV;Year 2025 Week 37;3
+Coronavirus SARS-CoV-2;Year 2025 Week 37;138
+Rhinovirus;Year 2025 Week 37;96
+Mycoplasma;Year 2025 Week 37;31
+Influenza;Year 2025 Week 38;35
+RSV;Year 2025 Week 38;4
+Coronavirus SARS-CoV-2;Year 2025 Week 38;107
+Rhinovirus;Year 2025 Week 38;85
+Mycoplasma;Year 2025 Week 38;29
+Influenza;Year 2025 Week 39;47
+RSV;Year 2025 Week 39;8
+Coronavirus SARS-CoV-2;Year 2025 Week 39;140
+Rhinovirus;Year 2025 Week 39;74
+Mycoplasma;Year 2025 Week 39;46
+Influenza;Year 2025 Week 40;70
+RSV;Year 2025 Week 40;4
+Coronavirus SARS-CoV-2;Year 2025 Week 40;153
+Rhinovirus;Year 2025 Week 40;79
+Mycoplasma;Year 2025 Week 40;44
+Influenza;Year 2025 Week 41;96
+RSV;Year 2025 Week 41;5
+Coronavirus SARS-CoV-2;Year 2025 Week 41;182
+Rhinovirus;Year 2025 Week 41;65
+Mycoplasma;Year 2025 Week 41;44
+Influenza;Year 2025 Week 42;73
+RSV;Year 2025 Week 42;5
+Coronavirus SARS-CoV-2;Year 2025 Week 42;221
+Rhinovirus;Year 2025 Week 42;62
+Mycoplasma;Year 2025 Week 42;34
+Influenza;Year 2025 Week 43;92
+RSV;Year 2025 Week 43;7
+Coronavirus SARS-CoV-2;Year 2025 Week 43;230
+Rhinovirus;Year 2025 Week 43;53
+Mycoplasma;Year 2025 Week 43;43
+Influenza;Year 2025 Week 44;99
+RSV;Year 2025 Week 44;5
+Coronavirus SARS-CoV-2;Year 2025 Week 44;210
+Rhinovirus;Year 2025 Week 44;33
+Mycoplasma;Year 2025 Week 44;45
+Influenza;Year 2025 Week 45;152
+RSV;Year 2025 Week 45;5
+Coronavirus SARS-CoV-2;Year 2025 Week 45;187
+Rhinovirus;Year 2025 Week 45;51
+Mycoplasma;Year 2025 Week 45;33
+Influenza;Year 2025 Week 46;163
+RSV;Year 2025 Week 46;8
+Coronavirus SARS-CoV-2;Year 2025 Week 46;154
+Rhinovirus;Year 2025 Week 46;59
+Mycoplasma;Year 2025 Week 46;47
+Influenza;Year 2025 Week 47;255
+RSV;Year 2025 Week 47;4
+Coronavirus SARS-CoV-2;Year 2025 Week 47;123
+Rhinovirus;Year 2025 Week 47;45
+Mycoplasma;Year 2025 Week 47;33
+Influenza;Year 2025 Week 48;460
+RSV;Year 2025 Week 48;8
+Coronavirus SARS-CoV-2;Year 2025 Week 48;172
+Rhinovirus;Year 2025 Week 48;46
+Mycoplasma;Year 2025 Week 48;38
+Influenza;Year 2025 Week 49;711
+RSV;Year 2025 Week 49;9
+Coronavirus SARS-CoV-2;Year 2025 Week 49;205
+Rhinovirus;Year 2025 Week 49;27
+Mycoplasma;Year 2025 Week 49;35
+Influenza;Year 2025 Week 50;884
+RSV;Year 2025 Week 50;13
+Coronavirus SARS-CoV-2;Year 2025 Week 50;237
+Rhinovirus;Year 2025 Week 50;28
+Mycoplasma;Year 2025 Week 50;31
+Influenza;Year 2025 Week 51;1414
+RSV;Year 2025 Week 51;17
+Coronavirus SARS-CoV-2;Year 2025 Week 51;267
+Rhinovirus;Year 2025 Week 51;54
+Mycoplasma;Year 2025 Week 51;25
+Influenza;Year 2025 Week 52;1299
+RSV;Year 2025 Week 52;27
+Coronavirus SARS-CoV-2;Year 2025 Week 52;243
+Rhinovirus;Year 2025 Week 52;18
+Mycoplasma;Year 2025 Week 52;21
+Influenza;Year 2026 Week 01;1129
+RSV;Year 2026 Week 01;34
+Coronavirus SARS-CoV-2;Year 2026 Week 01;300
+Rhinovirus;Year 2026 Week 01;25
+Mycoplasma;Year 2026 Week 01;25
+Influenza;Year 2026 Week 02;942
+RSV;Year 2026 Week 02;48
+Coronavirus SARS-CoV-2;Year 2026 Week 02;265
+Rhinovirus;Year 2026 Week 02;16
+Mycoplasma;Year 2026 Week 02;18
+Influenza;Year 2026 Week 03;978
+RSV;Year 2026 Week 03;55
+Coronavirus SARS-CoV-2;Year 2026 Week 03;223
+Rhinovirus;Year 2026 Week 03;16
+Mycoplasma;Year 2026 Week 03;24
+Influenza;Year 2026 Week 04;1038
+RSV;Year 2026 Week 04;63
+Coronavirus SARS-CoV-2;Year 2026 Week 04;212
+Rhinovirus;Year 2026 Week 04;35
+Mycoplasma;Year 2026 Week 04;27
+Influenza;Year 2026 Week 05;1041
+RSV;Year 2026 Week 05;77
+Coronavirus SARS-CoV-2;Year 2026 Week 05;175
+Rhinovirus;Year 2026 Week 05;36
+Mycoplasma;Year 2026 Week 05;22
+Influenza;Year 2026 Week 06;1310
+RSV;Year 2026 Week 06;80
+Coronavirus SARS-CoV-2;Year 2026 Week 06;267
+Rhinovirus;Year 2026 Week 06;30
+Mycoplasma;Year 2026 Week 06;24
+Influenza;Year 2026 Week 07;1450
+RSV;Year 2026 Week 07;142
+Coronavirus SARS-CoV-2;Year 2026 Week 07;267
+Rhinovirus;Year 2026 Week 07;39
+Mycoplasma;Year 2026 Week 07;40
+Influenza;Year 2026 Week 08;1454
+RSV;Year 2026 Week 08;214
+Coronavirus SARS-CoV-2;Year 2026 Week 08;267
+Rhinovirus;Year 2026 Week 08;40
+Mycoplasma;Year 2026 Week 08;18
+Influenza;Year 2026 Week 09;1019
+RSV;Year 2026 Week 09;268
+Coronavirus SARS-CoV-2;Year 2026 Week 09;199
+Rhinovirus;Year 2026 Week 09;25
+Mycoplasma;Year 2026 Week 09;20
+Influenza;Year 2026 Week 10;604
+RSV;Year 2026 Week 10;314
+Coronavirus SARS-CoV-2;Year 2026 Week 10;186
+Rhinovirus;Year 2026 Week 10;25
+Mycoplasma;Year 2026 Week 10;15
+Influenza;Year 2026 Week 11;381
+RSV;Year 2026 Week 11;336
+Coronavirus SARS-CoV-2;Year 2026 Week 11;113
+Rhinovirus;Year 2026 Week 11;21
+Mycoplasma;Year 2026 Week 11;20
+Influenza;Year 2026 Week 12;253
+RSV;Year 2026 Week 12;360
+Coronavirus SARS-CoV-2;Year 2026 Week 12;99
+Rhinovirus;Year 2026 Week 12;44
+Mycoplasma;Year 2026 Week 12;11
+Influenza;Year 2026 Week 13;198
+RSV;Year 2026 Week 13;371
+Coronavirus SARS-CoV-2;Year 2026 Week 13;73
+Rhinovirus;Year 2026 Week 13;36
+Mycoplasma;Year 2026 Week 13;17
+Influenza;Year 2026 Week 14;110
+RSV;Year 2026 Week 14;315
+Coronavirus SARS-CoV-2;Year 2026 Week 14;66
+Rhinovirus;Year 2026 Week 14;36
+Mycoplasma;Year 2026 Week 14;24
+Influenza;Year 2026 Week 15;66
+RSV;Year 2026 Week 15;281
+Coronavirus SARS-CoV-2;Year 2026 Week 15;37
+Rhinovirus;Year 2026 Week 15;55
+Mycoplasma;Year 2026 Week 15;20
+Influenza;Year 2026 Week 16;58
+RSV;Year 2026 Week 16;275
+Coronavirus SARS-CoV-2;Year 2026 Week 16;37
+Rhinovirus;Year 2026 Week 16;42
+Mycoplasma;Year 2026 Week 16;11
+Influenza;Year 2026 Week 17;44
+RSV;Year 2026 Week 17;261
+Coronavirus SARS-CoV-2;Year 2026 Week 17;28
+Rhinovirus;Year 2026 Week 17;50
+Mycoplasma;Year 2026 Week 17;14
+Influenza;Year 2026 Week 18;37
+RSV;Year 2026 Week 18;205
+Coronavirus SARS-CoV-2;Year 2026 Week 18;27
+Rhinovirus;Year 2026 Week 18;22
+Mycoplasma;Year 2026 Week 18;18
+Influenza;Year 2026 Week 19;40
+RSV;Year 2026 Week 19;164
+Coronavirus SARS-CoV-2;Year 2026 Week 19;27
+Rhinovirus;Year 2026 Week 19;42
+Mycoplasma;Year 2026 Week 19;25
+Influenza;Year 2026 Week 20;27
+RSV;Year 2026 Week 20;124
+Coronavirus SARS-CoV-2;Year 2026 Week 20;21
+Rhinovirus;Year 2026 Week 20;47
+Mycoplasma;Year 2026 Week 20;11
+Influenza;Year 2026 Week 21;25
+RSV;Year 2026 Week 21;109
+Coronavirus SARS-CoV-2;Year 2026 Week 21;10
+Rhinovirus;Year 2026 Week 21;56
+Mycoplasma;Year 2026 Week 21;15
+Influenza;Year 2026 Week 22;21
+RSV;Year 2026 Week 22;68
+Coronavirus SARS-CoV-2;Year 2026 Week 22;6
+Rhinovirus;Year 2026 Week 22;52
+Mycoplasma;Year 2026 Week 22;13
+Influenza;Year 2026 Week 23;27
+RSV;Year 2026 Week 23;49
+Coronavirus SARS-CoV-2;Year 2026 Week 23;7
+Rhinovirus;Year 2026 Week 23;55
+Mycoplasma;Year 2026 Week 23;15
+Influenza;Year 2026 Week 24;17
+RSV;Year 2026 Week 24;37
+Coronavirus SARS-CoV-2;Year 2026 Week 24;3
+Rhinovirus;Year 2026 Week 24;49
+Mycoplasma;Year 2026 Week 24;7
+Influenza;Year 2026 Week 25;8
+RSV;Year 2026 Week 25;24
+Coronavirus SARS-CoV-2;Year 2026 Week 25;5
+Rhinovirus;Year 2026 Week 25;39
+Mycoplasma;Year 2026 Week 25;12
+Influenza;Year 2026 Week 26;7
+RSV;Year 2026 Week 26;18
+Coronavirus SARS-CoV-2;Year 2026 Week 26;4
+Rhinovirus;Year 2026 Week 26;30
+Mycoplasma;Year 2026 Week 26;15
+Influenza;Year 2026 Week 27;1
+RSV;Year 2026 Week 27;8
+Coronavirus SARS-CoV-2;Year 2026 Week 27;7
+Rhinovirus;Year 2026 Week 27;38
+Mycoplasma;Year 2026 Week 27;8
+Influenza;Year 2026 Week 28;4
+RSV;Year 2026 Week 28;7
+Coronavirus SARS-CoV-2;Year 2026 Week 28;2
+Rhinovirus;Year 2026 Week 28;32
+Mycoplasma;Year 2026 Week 28;5
+Influenza;Year 2026 Week 29;2
+RSV;Year 2026 Week 29;7
+Coronavirus SARS-CoV-2;Year 2026 Week 29;7
+Rhinovirus;Year 2026 Week 29;59
+Mycoplasma;Year 2026 Week 29;10
+Influenza;Year 2026 Week 30;2
+RSV;Year 2026 Week 30;3
+Coronavirus SARS-CoV-2;Year 2026 Week 30;2
+Rhinovirus;Year 2026 Week 30;31
+Mycoplasma;Year 2026 Week 30;10
+Influenza;Year 2026 Week 31;4
+RSV;Year 2026 Week 31;3
+Coronavirus SARS-CoV-2;Year 2026 Week 31;7
+Rhinovirus;Year 2026 Week 31;46
+Mycoplasma;Year 2026 Week 31;18
+Influenza;Year 2026 Week 32;1
+RSV;Year 2026 Week 32;2
+Coronavirus SARS-CoV-2;Year 2026 Week 32;2
+Rhinovirus;Year 2026 Week 32;55
+Mycoplasma;Year 2026 Week 32;14
+Influenza;Year 2026 Week 33;6
+RSV;Year 2026 Week 33;0
+Coronavirus SARS-CoV-2;Year 2026 Week 33;7
+Rhinovirus;Year 2026 Week 33;28
+Mycoplasma;Year 2026 Week 33;18
+Influenza;Year 2026 Week 34;9
+RSV;Year 2026 Week 34;1
+Coronavirus SARS-CoV-2;Year 2026 Week 34;4
+Rhinovirus;Year 2026 Week 34;55
+Mycoplasma;Year 2026 Week 34;14
+Influenza;Year 2026 Week 35;10
+RSV;Year 2026 Week 35;0
+Coronavirus SARS-CoV-2;Year 2026 Week 35;8
+Rhinovirus;Year 2026 Week 35;94
+Mycoplasma;Year 2026 Week 35;29
+Influenza;Year 2026 Week 36;24
+RSV;Year 2026 Week 36;2
+Coronavirus SARS-CoV-2;Year 2026 Week 36;11
+Rhinovirus;Year 2026 Week 36;117
+Mycoplasma;Year 2026 Week 36;34
+Influenza;Year 2026 Week 37;20
+RSV;Year 2026 Week 37;0
+Coronavirus SARS-CoV-2;Year 2026 Week 37;17
+Rhinovirus;Year 2026 Week 37;116
+Mycoplasma;Year 2026 Week 37;41
+Influenza;Year 2026 Week 38;20
+RSV;Year 2026 Week 38;1
+Coronavirus SARS-CoV-2;Year 2026 Week 38;15
+Rhinovirus;Year 2026 Week 38;75
+Mycoplasma;Year 2026 Week 38;23
+Influenza;Year 2026 Week 39;16
+RSV;Year 2026 Week 39;1
+Coronavirus SARS-CoV-2;Year 2026 Week 39;33
+Rhinovirus;Year 2026 Week 39;76
+Mycoplasma;Year 2026 Week 39;46
+Influenza;Year 2026 Week 40;40
+RSV;Year 2026 Week 40;2
+Coronavirus SARS-CoV-2;Year 2026 Week 40;30
+Rhinovirus;Year 2026 Week 40;80
+Mycoplasma;Year 2026 Week 40;53
+Influenza;Year 2026 Week 41;41
+RSV;Year 2026 Week 41;2
+Coronavirus SARS-CoV-2;Year 2026 Week 41;33
+Rhinovirus;Year 2026 Week 41;89
+Mycoplasma;Year 2026 Week 41;47
+Influenza;Year 2026 Week 42;49
+RSV;Year 2026 Week 42;3
+Coronavirus SARS-CoV-2;Year 2026 Week 42;27
+Rhinovirus;Year 2026 Week 42;65
+Mycoplasma;Year 2026 Week 42;56
+Influenza;Year 2026 Week 43;89
+RSV;Year 2026 Week 43;5
+Coronavirus SARS-CoV-2;Year 2026 Week 43;57
+Rhinovirus;Year 2026 Week 43;77
+Mycoplasma;Year 2026 Week 43;43
+Influenza;Year 2026 Week 44;91
+RSV;Year 2026 Week 44;4
+Coronavirus SARS-CoV-2;Year 2026 Week 44;61
+Rhinovirus;Year 2026 Week 44;63
+Mycoplasma;Year 2026 Week 44;26
+Influenza;Year 2026 Week 45;74
+RSV;Year 2026 Week 45;9
+Coronavirus SARS-CoV-2;Year 2026 Week 45;36
+Rhinovirus;Year 2026 Week 45;63
+Mycoplasma;Year 2026 Week 45;44
+Influenza;Year 2026 Week 46;108
+RSV;Year 2026 Week 46;11
+Coronavirus SARS-CoV-2;Year 2026 Week 46;59
+Rhinovirus;Year 2026 Week 46;48
+Mycoplasma;Year 2026 Week 46;35
+Influenza;Year 2026 Week 47;164
+RSV;Year 2026 Week 47;16
+Coronavirus SARS-CoV-2;Year 2026 Week 47;83
+Rhinovirus;Year 2026 Week 47;55
+Mycoplasma;Year 2026 Week 47;33
+Influenza;Year 2026 Week 48;248
+RSV;Year 2026 Week 48;10
+Coronavirus SARS-CoV-2;Year 2026 Week 48;102
+Rhinovirus;Year 2026 Week 48;49
+Mycoplasma;Year 2026 Week 48;27
+Influenza;Year 2026 Week 49;194
+RSV;Year 2026 Week 49;8
+Coronavirus SARS-CoV-2;Year 2026 Week 49;45
+Rhinovirus;Year 2026 Week 49;24
+Mycoplasma;Year 2026 Week 49;8

@@ -1,0 +1,14 @@
+node_modules/
+out/
+.whisper/
+*.log
+
+# Filmed clips, recordings and music: large media, dropped in by hand
+public/clips/*
+!public/clips/.gitkeep
+public/music.mp3
+
+# Made by `npm run voice` / `npm run scan`
+public/scratch/
+src/timing.generated.json
+.heavy.lock/

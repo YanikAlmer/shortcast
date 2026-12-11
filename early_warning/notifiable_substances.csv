@@ -1,0 +1,356 @@
+# Notifiable substances, annex of SR 531.215.32 (https://fedlex.data.admin.ch/eli/cc/2025/402, versions 20260115, 20260615).
+# Group entries expanded with https://ogd.swissmedic.cloud/ogd-arzneimittel/Daten/OGD.zip (opendata.swiss ZL172@swissmedic, terms_open (opendata.swiss: Open use), as of 2026-11-30). Built by early_warning/substances.py.
+atc,annex_entry,annex_name,annex_remark,source,annex_since
+A07AA02,A07A,Intestinale Antiinfektiva,,register,2026-01-15
+A07AA06,A07A,Intestinale Antiinfektiva,,register,2026-01-15
+A07AA07,A07A,Intestinale Antiinfektiva,,register,2026-01-15
+A07AA09,A07A,Intestinale Antiinfektiva,,register,2026-01-15
+A07AA11,A07A,Intestinale Antiinfektiva,,register,2026-01-15
+A07AA12,A07A,Intestinale Antiinfektiva,,register,2026-01-15
+A09AA02,A09AA02,"Multienzyme (Lipase, Protease usw.)",,annex,2026-01-15
+A10AB01,A10A,Insuline und Analoga,,register,2026-01-15
+A10AB04,A10A,Insuline und Analoga,,register,2026-01-15
+A10AB05,A10A,Insuline und Analoga,,register,2026-01-15
+A10AB06,A10A,Insuline und Analoga,,register,2026-01-15
+A10AC01,A10A,Insuline und Analoga,,register,2026-01-15
+A10AD06,A10A,Insuline und Analoga,,register,2026-01-15
+A10AE04,A10A,Insuline und Analoga,,register,2026-01-15
+A10AE05,A10A,Insuline und Analoga,,register,2026-01-15
+A10AE06,A10A,Insuline und Analoga,,register,2026-01-15
+A10AE56,A10A,Insuline und Analoga,,register,2026-01-15
+A11CC05,A11CC05,Colecalciferol (Vitamin D3),parenterale Formen,annex,2026-01-15
+A11DA01,A11DA01,Thiamin (Vitamin B1),parenterale Formen,annex,2026-01-15
+A11DB,A11DB,Vitamin B1 in Kombination mit Vitamin B6 oder Vitamin B12,parenterale Formen,group,2026-01-15
+A11GA01,A11GA01,Ascorbinsäure (Vitamin C),parenterale Formen,annex,2026-01-15
+A11HA02,A11HA02,Pyridoxin (Vitamin B6),parenterale Formen,annex,2026-01-15
+A11HA04,A11HA04,Riboflavin (Vitamin B2),parenterale Formen,annex,2026-01-15
+A12CC02,A12CC02,Magnesiumsulfat,parenterale Formen,annex,2026-01-15
+A12CE02,A12CE02,Natriumselenit,parenterale Formen,annex,2026-01-15
+B01AA04,B01AA04,Phenprocoumon,,annex,2026-01-15
+B01AA07,B01AA07,Acenocoumarol,,annex,2026-01-15
+B01AB01,B01AB01,Heparin,> 100 IE/mL,annex,2026-01-15
+B01AB02,B01AB02,Antithrombin III,,annex,2026-01-15
+B01AB04,B01AB04,Dalteparin,,annex,2026-01-15
+B01AB05,B01AB05,Enoxaparin,,annex,2026-01-15
+B01AB06,B01AB06,Nadroparin,,annex,2026-01-15
+B01AB09,B01AB09,Danaparoid,,annex,2026-01-15
+B01AD02,B01AD02,Alteplase,Dosierung > 2 mg,annex,2026-01-15
+B01AD04,B01AD04,Urokinase,,annex,2026-01-15
+B01AD11,B01AD11,Tenecteplase,,annex,2026-01-15
+B01AE03,B01AE03,Argatroban,,annex,2026-01-15
+B01AE07,B01AE07,Dabigatranetexilat,,annex,2026-01-15
+B01AF01,B01AF01,Rivaroxaban,,annex,2026-01-15
+B01AF02,B01AF02,Apixaban,,annex,2026-01-15
+B01AF03,B01AF03,Edoxaban,,annex,2026-01-15
+B01AX05,B01AX05,Fondaparinux,,annex,2026-01-15
+B02AA02,B02AA02,Tranexamsäure,parenterale Formen,annex,2026-01-15
+B02BD01,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD02,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD03,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD04,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD05,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD06,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD07,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD08,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD10,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B02BD16,B02BD,Blutgerinnungsfaktoren,,register,2026-01-15
+B05AA01,B05AA01,Albumin,,annex,2026-01-15
+B05BA01,B05BA01,Aminosäuren,parenterale Formen,annex,2026-01-15
+B05BA02,B05BA02,Fettemulsionen,parenterale Formen,annex,2026-01-15
+B05BA03,B05BA03,Kohlenhydrate,"parenterale Formen mit Glukose Konzentration ≥ 20 % w/V, Volumen > 50 ml",annex,2026-01-15
+B05BA10,B05BA10,"Lösungen zur parenteralen Ernährung, Kombinationen",zentralvenös formulierte Dreikammerbeutelsysteme,annex,2026-01-15
+B05BB01,B05BB01,Elektrolytlösungen,,annex,2026-01-15
+B05DB,B05DB,Hypertone Lösungen zur Peritonealdialyse,,group,2026-01-15
+B05XA14,B05XA14,Dinatrium-1-Glycerinphosphat,parenterale Formen,annex,2026-01-15
+B05XA31,B05XA31,"Elektrolyte, Kombinationen, inkl. reiner Spurenelemente",parenterale Formen,annex,2026-01-15
+B05XB02,B05XB02,Alanyl-Glutamin,parenterale Formen,annex,2026-01-15
+B05XC,B05XC,Vitamine,parenterale Formen,group,2026-01-15
+B05ZB,B05ZB,Hämofiltrate,,group,2026-01-15
+C01CA02,C01CA02,Isoprenalin,,annex,2026-01-15
+C01CA03,C01CA03,Noradrenalin,,annex,2026-01-15
+C01CA07,C01CA07,Dobutamin,,annex,2026-01-15
+C01CA24,C01CA24,Adrenalin,,annex,2026-01-15
+C03CA01,C03CA01,Furosemid,parenterale Formen,annex,2026-01-15
+C07AB02,C07AB02,Metoprolol,parenterale Formen,annex,2026-01-15
+C07AB09,C07AB09,Esmolol,parenterale Formen,annex,2026-01-15
+C07AG01,C07AG01,Labetalol,,annex,2026-01-15
+D08AC52,D08AC52,"Chlorhexidin, Kombinationen",Volumen > 100 mL,annex,2026-01-15
+D08AG02,D08AG02,Iod-Povidon,Volumen > 100 mL,annex,2026-01-15
+D08AJ57,D08AJ57,"Octenidin, Kombinationen",,annex,2026-01-15
+D08AX05,D08AX05,Isopropanol,,annex,2026-01-15
+D08AX53,D08AX53,"Propanol, Kombinationen",,annex,2026-01-15
+G02AD05,G02AD05,Sulproston,,annex,2026-01-15
+H01AA02,H01AA02,Tetracosactid,,annex,2026-01-15
+H01BA02,H01BA02,Desmopressin,parenterale Formen,annex,2026-01-15
+H01BB02,H01BB02,Oxytocin,parenterale Formen,annex,2026-01-15
+H01BB03,H01BB03,Carbetocin,,annex,2026-01-15
+H02AB01,H02AB01,Betamethason,perorale Formen,annex,2026-01-15
+H02AB02,H02AB02,Dexamethason,,annex,2026-01-15
+H02AB04,H02AB04,Methylprednisolon,,annex,2026-01-15
+H02AB06,H02AB06,Prednisolon,perorale Formen,annex,2026-01-15
+H02AB07,H02AB07,Prednison,perorale Formen,annex,2026-01-15
+H02AB09,H02AB09,Hydrocortison,,annex,2026-01-15
+J01AA02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01AA04,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01AA08,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01AA12,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CA04,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CE01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CE02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CE08,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CE10,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CF05,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CR02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01CR05,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DB04,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DC02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DC04,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DD02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DD04,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DD13,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DD52,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DE01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DE51,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DF01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DH02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DH03,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DH51,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DH52,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DI01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DI02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01DI54,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01EE01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01FA01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01FA09,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01FA10,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01FF01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01GB01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01GB03,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01GB06,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01MA02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01MA06,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01MA12,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01MA14,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01MA23,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XA01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XA02,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XA05,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XB01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XC01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XD01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XD03,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XE01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XX01,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XX08,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J01XX09,J01,Antibiotika zur systemischen Anwendung,ohne J01Z,register,2026-01-15
+J02AA01,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AC01,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AC02,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AC03,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AC04,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AC05,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AX04,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AX05,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AX06,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J02AX08,J02,Antimykotika zur systemischen Anwendung,,register,2026-01-15
+J04AB02,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AB04,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AC01,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AK01,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AK02,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AM02,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AM05,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J04AM06,J04A,Mittel zur Behandlung der Tuberkulose,,register,2026-01-15
+J05AB06,J05AB06,Ganciclovir,,annex,2026-01-15
+J05AB14,J05AB14,Valganciclovir,,annex,2026-01-15
+J05AD01,J05AD01,Foscarnet,,annex,2026-01-15
+J05AH02,J05AH02,Oseltamivir,,annex,2026-01-15
+J06BA01,J06BA01,Humane Immunglobuline,"unspezifisch, extravaskulär",annex,2026-01-15
+J06BA02,J06BA02,Humane Immunglobuline,"unspezifisch, intravaskulär",annex,2026-01-15
+J06BB01,J06BB01,Anti-D-Immunglobulin,,annex,2026-01-15
+J06BB02,J06BB02,Tetanus-Immunglobulin,,annex,2026-01-15
+J06BB03,J06BB03,Varizella/Zoster-Immunglobulin,,annex,2026-01-15
+J06BB04,J06BB04,Hepatitis-B-Immunglobulin,,annex,2026-01-15
+J06BB05,J06BB05,Tollwut-Immunglobulin,,annex,2026-01-15
+J07AE01,J07,Impfstoffe,,register,2026-01-15
+J07AG01,J07,Impfstoffe,,register,2026-01-15
+J07AH08,J07,Impfstoffe,,register,2026-01-15
+J07AH09,J07,Impfstoffe,,register,2026-01-15
+J07AJ52,J07,Impfstoffe,,register,2026-01-15
+J07AL01,J07,Impfstoffe,,register,2026-01-15
+J07AL02,J07,Impfstoffe,,register,2026-01-15
+J07AP01,J07,Impfstoffe,,register,2026-01-15
+J07BA01,J07,Impfstoffe,,register,2026-01-15
+J07BA02,J07,Impfstoffe,,register,2026-01-15
+J07BB02,J07,Impfstoffe,,register,2026-01-15
+J07BC01,J07,Impfstoffe,,register,2026-01-15
+J07BC02,J07,Impfstoffe,,register,2026-01-15
+J07BC20,J07,Impfstoffe,,register,2026-01-15
+J07BD52,J07,Impfstoffe,,register,2026-01-15
+J07BD54,J07,Impfstoffe,,register,2026-01-15
+J07BG01,J07,Impfstoffe,,register,2026-01-15
+J07BH01,J07,Impfstoffe,,register,2026-01-15
+J07BK01,J07,Impfstoffe,,register,2026-01-15
+J07BK03,J07,Impfstoffe,,register,2026-01-15
+J07BL01,J07,Impfstoffe,,register,2026-01-15
+J07BM03,J07,Impfstoffe,,register,2026-01-15
+J07BN01,J07,Impfstoffe,,register,2026-01-15
+J07BP02,J07,Impfstoffe,,register,2026-01-15
+J07BX01,J07,Impfstoffe,,register,2026-01-15
+J07BX02,J07,Impfstoffe,,register,2026-01-15
+J07BX04,J07,Impfstoffe,,register,2026-01-15
+J07BX05,J07,Impfstoffe,,register,2026-01-15
+J07CA01,J07,Impfstoffe,,register,2026-01-15
+J07CA02,J07,Impfstoffe,,register,2026-01-15
+J07CA06,J07,Impfstoffe,,register,2026-01-15
+J07CA09,J07,Impfstoffe,,register,2026-01-15
+L01AA01,L01AA01,Cyclophosphamid,,annex,2026-01-15
+L01AA03,L01AA03,Melphalan,,annex,2026-01-15
+L01AA06,L01AA06,Ifosfamid,,annex,2026-01-15
+L01AA09,L01AA09,Bendamustin,,annex,2026-01-15
+L01AB01,L01AB01,Busulfan,,annex,2026-01-15
+L01AC01,L01AC01,Thiotepa,,annex,2026-01-15
+L01AD01,L01AD01,Carmustin,,annex,2026-01-15
+L01AX03,L01AX03,Temozolomid,,annex,2026-01-15
+L01AX04,L01AX04,Dacarbazin,,annex,2026-01-15
+L01BA01,L01BA01,Methotrexat,parenterale Formen,annex,2026-01-15
+L01BB02,L01BB02,Mercaptopurin,,annex,2026-01-15
+L01BB03,L01BB03,Tioguanin,,annex,2026-01-15
+L01BB04,L01BB04,Cladribin,parenterale Formen,annex,2026-01-15
+L01BB05,L01BB05,Fludarabin,,annex,2026-01-15
+L01BB07,L01BB07,Nelarabin,,annex,2026-01-15
+L01BC01,L01BC01,Cytarabin,,annex,2026-01-15
+L01BC02,L01BC02,Fluorouracil,,annex,2026-01-15
+L01BC05,L01BC05,Gemcitabin,,annex,2026-01-15
+L01BC06,L01BC06,Capecitabin,,annex,2026-01-15
+L01BC07,L01BC07,Azacitidin,,annex,2026-01-15
+L01CA02,L01CA02,Vincristin,,annex,2026-01-15
+L01CA04,L01CA04,Vinorelbin,,annex,2026-01-15
+L01CB01,L01CB01,Etoposid,,annex,2026-01-15
+L01CD01,L01CD01,Paclitaxel,,annex,2026-01-15
+L01CD02,L01CD02,Docetaxel,,annex,2026-01-15
+L01CD04,L01CD04,Cabazitaxel,,annex,2026-01-15
+L01CE02,L01CE02,Irinotecan,,annex,2026-01-15
+L01CX01,L01CX01,Trabectedin,,annex,2026-01-15
+L01DB01,L01DB01,Doxorubicin,,annex,2026-01-15
+L01DB03,L01DB03,Epirubicin,,annex,2026-01-15
+L01DC01,L01DC01,Bleomycin,,annex,2026-01-15
+L01EA01,L01EA01,Imatinib,,annex,2026-01-15
+L01EB04,L01EB04,Osimertinib,,annex,2026-01-15
+L01EC02,L01EC02,Dabrafenib,,annex,2026-01-15
+L01EE01,L01EE01,Trametinib,,annex,2026-01-15
+L01EH02,L01EH02,Neratinib,,annex,2026-01-15
+L01EL01,L01EL01,Ibrutinib,,annex,2026-01-15
+L01EX04,L01EX04,Vandetanib,,annex,2026-01-15
+L01EX10,L01EX10,Midostaurin,,annex,2026-01-15
+L01FA01,L01FA01,Rituximab,,annex,2026-01-15
+L01FB01,L01FB01,Inotuzumab-Ozogamicin,,annex,2026-01-15
+L01FC01,L01FC01,Daratumumab,,annex,2026-01-15
+L01FD01,L01FD01,Trastuzumab,,annex,2026-01-15
+L01FD02,L01FD02,Pertuzumab,,annex,2026-01-15
+L01FD03,L01FD03,Trastuzumab-Emtansin,,annex,2026-01-15
+L01FE01,L01FE01,Cetuximab,,annex,2026-01-15
+L01FF02,L01FF02,Pembrolizumab,,annex,2026-01-15
+L01FF03,L01FF03,Durvalumab,,annex,2026-01-15
+L01FF05,L01FF05,Atezolizumab,,annex,2026-01-15
+L01FG01,L01FG01,Bevacizumab,,annex,2026-01-15
+L01FG02,L01FG02,Ramucirumab,,annex,2026-01-15
+L01FX02,L01FX02,Gemtuzumab-Ozogamicin,,annex,2026-01-15
+L01FX04,L01FX04,Ipilimumab,,annex,2026-01-15
+L01FX05,L01FX05,Brentuximab-Vedotin,,annex,2026-01-15
+L01FX07,L01FX07,Blinatumomab,,annex,2026-01-15
+L01XA01,L01XA01,Cisplatin,,annex,2026-01-15
+L01XA02,L01XA02,Carboplatin,,annex,2026-01-15
+L01XA03,L01XA03,Oxaliplatin,,annex,2026-01-15
+L01XF01,L01XF01,Tretinoin,,annex,2026-01-15
+L01XG01,L01XG01,Bortezomib,,annex,2026-01-15
+L01XG02,L01XG02,Carfilzomib,,annex,2026-01-15
+L01XH03,L01XH03,Panobinostat,,annex,2026-01-15
+L01XJ01,L01XJ01,Vismodegib,,annex,2026-01-15
+L01XX05,L01XX05,Hydroxycarbamid,,annex,2026-01-15
+L01XX23,L01XX23,Mitotan,,annex,2026-01-15
+L01XX24,L01XX24,Pegaspargase,,annex,2026-01-15
+L01XX27,L01XX27,Arsentrioxid,,annex,2026-01-15
+L01XX52,L01XX52,Venetoclax,,annex,2026-01-15
+L02AE03,L02AE03,Goserelin,,annex,2026-01-15
+L02BA01,L02BA01,Tamoxifen,,annex,2026-01-15
+L02BA03,L02BA03,Fulvestrant,,annex,2026-01-15
+L03AX03,L03AX03,BCG-Impfstoff,,annex,2026-01-15
+L04AA04,L04AA04,Antithymocytäres Immunglobulin (Kaninchen),,annex,2026-01-15
+L04AA13,L04AA13,Leflunomid,,annex,2026-01-15
+L04AB06,L04AB06,Golimumab,,annex,2026-01-15
+L04AC02,L04AC02,Basiliximab,,annex,2026-01-15
+L04AX01,L04AX01,Azathioprin,perorale Formen,annex,2026-01-15
+L04AX03,L04AX03,Methotrexat,perorale Formen,annex,2026-01-15
+L04AX04,L04AX04,Lenalidomid,,annex,2026-01-15
+M01AB05,M01AB05,Diclofenac,parenterale Formen,annex,2026-01-15
+M01AB15,M01AB15,Ketorolac,parenterale Formen,annex,2026-01-15
+M01AE17,M01AE17,Dexketoprofen,parenterale Formen,annex,2026-01-15
+M03AB01,M03AB01,Suxamethonium,,annex,2026-01-15
+M03AC04,M03AC04,Atracurium,,annex,2026-01-15
+M03AC09,M03AC09,Rocuronium,,annex,2026-01-15
+M03AC11,M03AC11,Cisatracurium,,annex,2026-01-15
+M03CA01,M03CA01,Dantrolen,,annex,2026-01-15
+N01AB07,N01AB07,Desfluran,,annex,2026-01-15
+N01AF03,N01AF03,Thiopental,,annex,2026-01-15
+N01AH01,N01AH,Opioidanästhetika,parenterale Formen,register,2026-01-15
+N01AH02,N01AH,Opioidanästhetika,parenterale Formen,register,2026-01-15
+N01AH03,N01AH,Opioidanästhetika,parenterale Formen,register,2026-01-15
+N01AH06,N01AH06,Remifentanil,,annex,2026-01-15
+N01AH51,N01AH,Opioidanästhetika,parenterale Formen,register,2026-01-15
+N01AX03,N01AX03,Ketamin,,annex,2026-01-15
+N01AX10,N01AX10,Propofol,,annex,2026-01-15
+N01BB02,N01BB02,Lidocain,parenterale Formen,annex,2026-01-15
+N01BB03,N01BB03,Mepivacain,,annex,2026-01-15
+N01BB04,N01BB04,Prilocain,,annex,2026-01-15
+N02AA01,N02AA01,Morphin,,annex,2026-01-15
+N02AA03,N02AA03,Hydromorphon,,annex,2026-01-15
+N02AA05,N02AA05,Oxycodon,,annex,2026-01-15
+N02AA08,N02AA08,Dihydrocodein,exkl. Antitussiva,annex,2026-01-15
+N02AA55,N02AA55,Oxycodon-Naloxon-Kombination,,annex,2026-01-15
+N02AB02,N02AB02,Pethidin,,annex,2026-01-15
+N02AB03,N02AB03,Fentanyl,,annex,2026-01-15
+N02AE01,N02AE01,Buprenorphin,,annex,2026-01-15
+N02AF02,N02AF02,Nalbuphin,,annex,2026-01-15
+N02AJ06,N02AJ06,Codein-Paracetamol-Kombination,,annex,2026-01-15
+N02AJ13,N02AJ13,Tramadol-Paracetamol-Kombination,,annex,2026-01-15
+N02AX01,N02AX01,Tilidin,,annex,2026-01-15
+N02AX02,N02AX02,Tramadol,,annex,2026-01-15
+N02AX06,N02AX06,Tapentadol,,annex,2026-01-15
+N02BA01,N02BA01,"Acetylsalicylsäure, inkl. Lysinacetylsalicylat",parenterale Formen,annex,2026-01-15
+N02BB02,N02BB02,"Metamizol, Natriumsalz",parenterale Formen,annex,2026-01-15
+N02BE01,N02BE01,Paracetamol,parenterale Formen,annex,2026-01-15
+N03AX18,N03AX18,Lacosamid,,annex,2026-01-15
+N05BA01,N05BA01,Diazepam,parenterale Formen und Tropfen,annex,2026-01-15
+N05BA06,N05BA06,Lorazepam,parenterale Formen,annex,2026-01-15
+N05CD08,N05CD08,Midazolam,parenterale Formen,annex,2026-01-15
+N07BC02,N07BC02,Methadon,,annex,2026-01-15
+N07BC05,N07BC05,Levomethadon,,annex,2026-01-15
+R03CC02,R03CC02,Salbutamol,parenterale Formen,annex,2026-01-15
+R03CC05,R03CC05,Hexoprenalin,,annex,2026-01-15
+S01AD03,S01AD03,Aciclovir,Augensalbe,annex,2026-01-15
+S01JA01,S01JA01,Fluorescein,Augentropfen,annex,2026-01-15
+V03AB14,V03AB14,Protamin,,annex,2026-01-15
+V03AB35,V03AB35,Sugammadex,,annex,2026-01-15
+V03AE02,V03AE02,Sevelamer,,annex,2026-01-15
+V03AE03,V03AE03,Lanthan-III-Carbonat,,annex,2026-01-15
+V03AE05,V03AE05,Eisen(III)-Oxidhydroxid Saccharose-Stärke-Komplex,,annex,2026-01-15
+V03AE07,V03AE07,Calciumacetat,,annex,2026-01-15
+V03AF03,V03AF03,Calciumfolinat (Folinsäure),,annex,2026-01-15
+V08AA01,V08AA,Wasserlösliche nephrotrope hochosmolare Röntgenkontrastmittel,,cube,2026-01-15
+V08AA05,V08AA,Wasserlösliche nephrotrope hochosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB02,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB04,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB05,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB07,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB09,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB10,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08AB11,V08AB,Wasserlösliche nephrotrope niederosmolare Röntgenkontrastmittel,,register,2026-01-15
+V08BA01,V08BA,Bariumhaltige Röntgenkontrastmittel,,register,2026-01-15
+V08CA02,V08CA,Paramagnetische Kontrastmittel,,register,2026-01-15
+V08CA04,V08CA,Paramagnetische Kontrastmittel,,register,2026-01-15
+V08CA09,V08CA,Paramagnetische Kontrastmittel,,register,2026-01-15
+V08CA10,V08CA,Paramagnetische Kontrastmittel,,register,2026-01-15
+V08CA12,V08CA,Paramagnetische Kontrastmittel,,register,2026-01-15
+V08CA13,V08CA,Paramagnetische Kontrastmittel,,register,2026-01-15
+V08DA05,V08DA,Ultraschallkontrastmittel,,register,2026-01-15

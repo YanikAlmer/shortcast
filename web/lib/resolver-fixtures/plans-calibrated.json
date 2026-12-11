@@ -1,0 +1,1027 @@
+{
+ "azithromycin": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680676540036",
+   "pack": {
+    "gtin": "7680676540036",
+    "name": "Azithromycin Spirig HC 500 mg, Filmtabletten",
+    "pack_size": "3 TABL",
+    "holder": "Spirig HealthCare AG",
+    "substance": "azithromycinum",
+    "atc": "J01FA10",
+    "strength": "500 mg",
+    "form": "Filmtabletten",
+    "dispensing_category": "A"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-06",
+    "since": "2026-08-21",
+    "remark": "Ware mit kurzem Verfall erhältlich / marchandise disponible mais bientôt échue / merce disponibile ma con scadenza imminente",
+    "expected_end_note": "BWL's expected end: 2027-04-02.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/4031098067bd4222a0b1574f5a49f0fe"
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "dated",
+     "horizons": [
+      {
+       "days": 30,
+       "bwl_date": "after",
+       "reports": 55,
+       "still_short": 45,
+       "share": 0.82,
+       "range": null
+      },
+      {
+       "days": 90,
+       "bwl_date": "after",
+       "reports": 25,
+       "still_short": 19,
+       "share": 0.76,
+       "range": [
+        0.76,
+        0.89
+       ]
+      }
+     ],
+     "text": "BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is more than 90 days away: in the reports so far, between 76% and 89% of such packs were still short after 90 days, depending on which closures count as back in supply (about 19 of 25 with the labels used).",
+     "counted_from": "2026-12-06"
+    },
+    "accuracy": "Tested on BWL's reports to 2026-12-06: the reports that were new in that time, each at the first week it was seen (cross-validation with chemical subgroups kept apart). 30 days, 43 reports: error score 0.119 for this table, 0.163 for BWL's date read as written and 0.159 for a small model (Brier score, lower is better). 90 days, 24 reports: error score 0.148 for this table, 0.177 for BWL's date read as written and 0.200 for a small model (Brier score, lower is better). A small model (logistic regression) was also tested and did not beat this table, so the table is shown. Six months of data; every interval is wide.",
+    "note": "A count of past reports, not a date. It says nothing about which alternative to use."
+   },
+   "steps": [
+    {
+     "kind": "bwl_supply",
+     "evidence": [
+      "T1"
+     ],
+     "packs": [],
+     "quotes": [
+      {
+       "quote": "Ware mit kurzem Verfall erhältlich",
+       "passage": "T1",
+       "where": "BWL's remark on the report",
+       "url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/4031098067bd4222a0b1574f5a49f0fe"
+      }
+     ],
+     "note": "BWL's remark on the report says the market is still supplied with this product.",
+     "flags": [],
+     "basis": []
+    },
+    {
+     "kind": "same_substance_pack",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680701910025",
+       "name": "Azithrolag 500 mg, compresse rivestite con film",
+       "pack_size": "3 TABL",
+       "holder": "Lagap SA"
+      },
+      {
+       "gtin": "7680677610035",
+       "name": "Azithromycin-Mepha 500 mg, Filmtabletten",
+       "pack_size": "3 TABL",
+       "holder": "Mepha Pharma AG"
+      },
+      {
+       "gtin": "7680534880014",
+       "name": "Zithromax 500 mg, Filmtabletten",
+       "pack_size": "3 TABL",
+       "holder": "Pfizer AG"
+      },
+      {
+       "gtin": "7680574820056",
+       "name": "Azithromycin Sandoz 500, Filmtabletten",
+       "pack_size": "3 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs with the same substance, strength and form that are not on BWL's list.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber.",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      }
+     ]
+    },
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680701910018",
+       "name": "Azithrolag 250 mg, compresse rivestite con film",
+       "pack_size": "6 TABL",
+       "holder": "Lagap SA"
+      },
+      {
+       "gtin": "7680701910032",
+       "name": "Azithrolag 250 mg, compresse rivestite con film",
+       "pack_size": "4 TABL",
+       "holder": "Lagap SA"
+      },
+      {
+       "gtin": "7680677610011",
+       "name": "Azithromycin-Mepha 250 mg, Filmtabletten",
+       "pack_size": "4 TABL",
+       "holder": "Mepha Pharma AG"
+      },
+      {
+       "gtin": "7680677610028",
+       "name": "Azithromycin-Mepha 250 mg, Filmtabletten",
+       "pack_size": "6 TABL",
+       "holder": "Mepha Pharma AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form, or whose register name does not show the strength.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ]
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "none",
+    "text": ""
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 67654 or the product name 'Azithromycin Spirig HC 500 mg, Filmtabletten'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "docetaxel": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680607260088",
+   "pack": {
+    "gtin": "7680607260088",
+    "name": "Docetaxel-Teva liquid 80 mg/4 ml, Konzentrat zur Herstellung einer Infusionslösung",
+    "pack_size": "1 DUR",
+    "holder": "Teva Pharma AG",
+    "substance": "docetaxelum",
+    "atc": "L01CD02",
+    "strength": "80 mg/4 ml",
+    "form": "Konzentrat zur Herstellung einer Infusionslösung",
+    "dispensing_category": "A"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "closed_back",
+    "snapshot": "2026-12-06",
+    "since": "2026-09-18",
+    "remark": "Wieder lieferbar / à nouveau disponible / Nuovamente disponibile",
+    "expected_end_note": "BWL's expected end: 2026-11-30.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/970d7240e7c940a9ae3a19b78dd30815"
+   },
+   "forecast": null,
+   "steps": [],
+   "prescriber_note": {
+    "purpose": "none",
+    "text": ""
+   },
+   "patient_script": "back_in_stock",
+   "patient_script_precondition": "Send only when the pack is on the shelf and set aside for the patient.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 60726 or the product name 'Docetaxel-Teva liquid 80 mg/4 ml, Konzentrat zur Herstellung einer Infusionslösung'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "holoxan": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680412171111",
+   "pack": {
+    "gtin": "7680412171111",
+    "name": "Holoxan 2 g, Pulver zur Herstellung einer Infusionslösung",
+    "pack_size": "1 DUR",
+    "holder": "Baxter AG",
+    "substance": "ifosfamidum",
+    "atc": "L01AA06",
+    "strength": "2000 mg",
+    "form": "Pulver zur Herstellung einer Infusionslösung",
+    "dispensing_category": "A"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-06",
+    "since": "2026-02-04",
+    "remark": "Beschränkt lieferbar / disponible en quantité limitée / Disponibile in quantità limitata  Die Bestellungen werden kontingentiert / les commandes sont contingentées / Gli ordini vengono contingentati  Wichtiger Hinweis: Keine Hamsterkäufe tätigen / N.B.: ne pas faire d'achat préventif / N.B.: non fare acquisti per stoccaggio di riserva",
+    "expected_end_note": "BWL's expected end: 2027-03-31.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/10057dfd25fb42708d1cf9cf5b8aa69f"
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "dated",
+     "horizons": [
+      {
+       "days": 30,
+       "bwl_date": "after",
+       "reports": 55,
+       "still_short": 45,
+       "share": 0.82,
+       "range": null
+      },
+      {
+       "days": 90,
+       "bwl_date": "after",
+       "reports": 25,
+       "still_short": 19,
+       "share": 0.76,
+       "range": [
+        0.76,
+        0.89
+       ]
+      }
+     ],
+     "text": "BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is more than 90 days away: in the reports so far, between 76% and 89% of such packs were still short after 90 days, depending on which closures count as back in supply (about 19 of 25 with the labels used).",
+     "counted_from": "2026-12-06"
+    },
+    "accuracy": "Tested on BWL's reports to 2026-12-06: the reports that were new in that time, each at the first week it was seen (cross-validation with chemical subgroups kept apart). 30 days, 43 reports: error score 0.119 for this table, 0.163 for BWL's date read as written and 0.159 for a small model (Brier score, lower is better). 90 days, 24 reports: error score 0.148 for this table, 0.177 for BWL's date read as written and 0.200 for a small model (Brier score, lower is better). A small model (logistic regression) was also tested and did not beat this table, so the table is shown. Six months of data; every interval is wide.",
+    "note": "A count of past reports, not a date. It says nothing about which alternative to use."
+   },
+   "steps": [
+    {
+     "kind": "bwl_supply",
+     "evidence": [
+      "T1"
+     ],
+     "packs": [],
+     "quotes": [
+      {
+       "quote": "Beschränkt lieferbar",
+       "passage": "T1",
+       "where": "BWL's remark on the report",
+       "url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/10057dfd25fb42708d1cf9cf5b8aa69f"
+      }
+     ],
+     "note": "BWL's remark on the report says the market is still supplied with this product.",
+     "flags": [],
+     "basis": []
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "none",
+    "text": ""
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 41217 or the product name 'Holoxan 2 g, Pulver zur Herstellung einer Infusionslösung'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "prednison": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680688990034",
+   "pack": {
+    "gtin": "7680688990034",
+    "name": "Prednison Spirig HC 5 mg, Tabletten",
+    "pack_size": "20 TABL",
+    "holder": "Spirig HealthCare AG",
+    "substance": "prednisonum",
+    "atc": "H02AB07",
+    "strength": "5 mg",
+    "form": "Tabletten",
+    "dispensing_category": "B"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-06",
+    "since": "2026-11-12",
+    "remark": "In Abklärung / éclaircissements en cours / In fase di chiarimento",
+    "expected_end_note": "BWL's expected end: 2026-12-29.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/01a1d02245c9784993a6cdd90314c2fb"
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "dated",
+     "horizons": [
+      {
+       "days": 30,
+       "bwl_date": "before",
+       "reports": 42,
+       "still_short": 14,
+       "share": 0.33,
+       "range": [
+        0.28,
+        0.51
+       ]
+      },
+      {
+       "days": 90,
+       "bwl_date": "before",
+       "reports": 56,
+       "still_short": 9,
+       "share": 0.17,
+       "range": [
+        0.15,
+        0.46
+       ]
+      }
+     ],
+     "text": "BWL's date is within 30 days or already past: in the reports so far, between 28% and 51% of such packs were still short after 30 days, depending on which closures count as back in supply (about 14 of 42 with the labels used). BWL's date is within 90 days or already past: in the reports so far, between 15% and 46% of such packs were still short after 90 days, depending on which closures count as back in supply (about 9 of 56 with the labels used).",
+     "counted_from": "2026-12-06"
+    },
+    "accuracy": "Tested on BWL's reports to 2026-12-06: the reports that were new in that time, each at the first week it was seen (cross-validation with chemical subgroups kept apart). 30 days, 43 reports: error score 0.119 for this table, 0.163 for BWL's date read as written and 0.159 for a small model (Brier score, lower is better). 90 days, 24 reports: error score 0.148 for this table, 0.177 for BWL's date read as written and 0.200 for a small model (Brier score, lower is better). A small model (logistic regression) was also tested and did not beat this table, so the table is shown. Six months of data; every interval is wide.",
+    "note": "A count of past reports, not a date. It says nothing about which alternative to use."
+   },
+   "steps": [
+    {
+     "kind": "same_substance_pack",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680508210014",
+       "name": "Galpred 5 mg, Tabletten",
+       "pack_size": "20 TABL",
+       "holder": "Galepharm AG"
+      },
+      {
+       "gtin": "7680508210021",
+       "name": "Galpred 5 mg, Tabletten",
+       "pack_size": "100 TABL",
+       "holder": "Galepharm AG"
+      },
+      {
+       "gtin": "7680696400037",
+       "name": "Prednison Galepharm 5 mg, Tabletten",
+       "pack_size": "20 TABL",
+       "holder": "Galepharm AG"
+      },
+      {
+       "gtin": "7680696400044",
+       "name": "Prednison Galepharm 5 mg, Tabletten",
+       "pack_size": "100 TABL",
+       "holder": "Galepharm AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs with the same substance, strength and form that are not on BWL's list.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber.",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      }
+     ]
+    },
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680604940075",
+       "name": "Lodotra 5 mg, Tabletten mit veränderter Wirkstofffreisetzung",
+       "pack_size": "30 TABL",
+       "holder": "Mundipharma Medical Company,"
+      },
+      {
+       "gtin": "7680604940082",
+       "name": "Lodotra 5 mg, Tabletten mit veränderter Wirkstofffreisetzung",
+       "pack_size": "100 TABL",
+       "holder": "Mundipharma Medical Company,"
+      },
+      {
+       "gtin": "7680508210038",
+       "name": "Galpred 20 mg, Tabletten",
+       "pack_size": "20 TABL",
+       "holder": "Galepharm AG"
+      },
+      {
+       "gtin": "7680508210045",
+       "name": "Galpred 20 mg, Tabletten",
+       "pack_size": "100 TABL",
+       "holder": "Galepharm AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form, or whose register name does not show the strength.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ]
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "inform_substitution",
+    "text": "The prescribed pack cannot be supplied at present. The pharmacy can dispense a pack with the same active substance, strength and form from the list below, and informs you of the substitution. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 68899 or the product name 'Prednison Spirig HC 5 mg, Tabletten'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "rimstar": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680567680032",
+   "pack": {
+    "gtin": "7680567680032",
+    "name": "Rimstar, Filmtabletten",
+    "pack_size": "60 TABL",
+    "holder": "Sandoz Pharmaceuticals AG",
+    "substance": "rifampicinum, isoniazidum, pyrazinamidum, ethambutoli hydrochloridum",
+    "atc": "J04AM06",
+    "strength": null,
+    "form": "Filmtabletten",
+    "dispensing_category": "A"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-06",
+    "since": "2026-11-20",
+    "remark": "In Abklärung / éclaircissements en cours / In fase di chiarimento",
+    "expected_end_note": "BWL's expected end: 2027-07-30.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/01a1f84b82687b19bccedcd3f2d99601"
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "dated",
+     "horizons": [
+      {
+       "days": 30,
+       "bwl_date": "after",
+       "reports": 55,
+       "still_short": 45,
+       "share": 0.82,
+       "range": null
+      },
+      {
+       "days": 90,
+       "bwl_date": "after",
+       "reports": 25,
+       "still_short": 19,
+       "share": 0.76,
+       "range": [
+        0.76,
+        0.89
+       ]
+      }
+     ],
+     "text": "BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is more than 90 days away: in the reports so far, between 76% and 89% of such packs were still short after 90 days, depending on which closures count as back in supply (about 19 of 25 with the labels used).",
+     "counted_from": "2026-12-06"
+    },
+    "accuracy": "Tested on BWL's reports to 2026-12-06: the reports that were new in that time, each at the first week it was seen (cross-validation with chemical subgroups kept apart). 30 days, 43 reports: error score 0.119 for this table, 0.163 for BWL's date read as written and 0.159 for a small model (Brier score, lower is better). 90 days, 24 reports: error score 0.148 for this table, 0.177 for BWL's date read as written and 0.200 for a small model (Brier score, lower is better). A small model (logistic regression) was also tested and did not beat this table, so the table is shown. Six months of data; every interval is wide.",
+    "note": "A count of past reports, not a date. It says nothing about which alternative to use."
+   },
+   "steps": [
+    {
+     "kind": "import",
+     "evidence": [
+      "T5"
+     ],
+     "packs": [],
+     "quotes": [
+      {
+       "quote": "Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "note": "Next in BAG's order after a Swiss alternative. Not checked for this pack.",
+     "flags": [
+      "not_checked_for_this_pack"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "manual_check": {
+      "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+      "look_for": "authorisation number 56768 or the product name 'Rimstar, Filmtabletten'"
+     }
+    },
+    {
+     "kind": "magistral",
+     "evidence": [],
+     "packs": [],
+     "quotes": [
+      {
+       "quote": "Herstellung einer Magistralrezeptur (vgl. Regelungen in der ALT).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "note": "Last in BAG's order. Not checked for this pack.",
+     "flags": [
+      "not_checked_for_this_pack"
+     ],
+     "basis": [
+      {
+       "quote": "Herstellung einer Magistralrezeptur (vgl. Regelungen in der ALT).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ]
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "ask_new_prescription",
+    "text": "The prescribed pack cannot be supplied at present, and the pharmacy found no pack of the same active substance that it can dispense. A medicine with a different active substance is your decision. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "see_doctor",
+   "patient_script_precondition": "Send only when the note for the prescriber is ready to be picked up.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 56768 or the product name 'Rimstar, Filmtabletten'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "succinolin": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680215050132",
+   "pack": {
+    "gtin": "7680215050132",
+    "name": "Succinolin 100 mg/2 mL, Injektionslösung",
+    "pack_size": "100 x 2 mL AMP",
+    "holder": "Amino AG, Fabrikation",
+    "substance": "suxamethonii chloridum anhydricum",
+    "atc": "M03AB01",
+    "strength": "100 mg/2 ml",
+    "form": "Injektionslösung",
+    "dispensing_category": "B"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-06",
+    "since": "2022-12-08",
+    "remark": "Wirkungsähnliche Substanzen verwenden / utiliser des substances à effet similaire / Utilizzare sostanze con effetti simili",
+    "expected_end_note": "BWL's expected end: 2028-12-31.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/692aca4c8e244ea69a1feea9a92429ef"
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "dated",
+     "horizons": [
+      {
+       "days": 30,
+       "bwl_date": "after",
+       "reports": 55,
+       "still_short": 45,
+       "share": 0.82,
+       "range": null
+      },
+      {
+       "days": 90,
+       "bwl_date": "after",
+       "reports": 25,
+       "still_short": 19,
+       "share": 0.76,
+       "range": [
+        0.76,
+        0.89
+       ]
+      }
+     ],
+     "text": "BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is more than 90 days away: in the reports so far, between 76% and 89% of such packs were still short after 90 days, depending on which closures count as back in supply (about 19 of 25 with the labels used).",
+     "counted_from": "2026-12-06"
+    },
+    "accuracy": "Tested on BWL's reports to 2026-12-06: the reports that were new in that time, each at the first week it was seen (cross-validation with chemical subgroups kept apart). 30 days, 43 reports: error score 0.119 for this table, 0.163 for BWL's date read as written and 0.159 for a small model (Brier score, lower is better). 90 days, 24 reports: error score 0.148 for this table, 0.177 for BWL's date read as written and 0.200 for a small model (Brier score, lower is better). A small model (logistic regression) was also tested and did not beat this table, so the table is shown. Six months of data; every interval is wide.",
+    "note": "A count of past reports, not a date. It says nothing about which alternative to use."
+   },
+   "steps": [
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680699390014",
+       "name": "Suxamethonium Aguettant 10 mg/ml, solution injectable en seringue préremplie",
+       "pack_size": "10 FESP",
+       "holder": "Aguettant Suisse SA"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form, or whose register name does not show the strength.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "import",
+     "evidence": [
+      "T5"
+     ],
+     "packs": [],
+     "quotes": [
+      {
+       "quote": "Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "note": "Next in BAG's order after a Swiss alternative. Not checked for this pack.",
+     "flags": [
+      "not_checked_for_this_pack"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "manual_check": {
+      "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+      "look_for": "authorisation number 21505 or the product name 'Succinolin 100 mg/2 mL, Injektionslösung'"
+     }
+    },
+    {
+     "kind": "magistral",
+     "evidence": [],
+     "packs": [],
+     "quotes": [
+      {
+       "quote": "Herstellung einer Magistralrezeptur (vgl. Regelungen in der ALT).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "note": "Last in BAG's order. Not checked for this pack.",
+     "flags": [
+      "not_checked_for_this_pack"
+     ],
+     "basis": [
+      {
+       "quote": "Herstellung einer Magistralrezeptur (vgl. Regelungen in der ALT).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ]
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "ask_agreement",
+    "text": "The prescribed pack cannot be supplied at present, and no pack with the same strength and form was found. Packs of the same active substance in another strength or form are listed below. Dispensing one of them needs your agreement. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "solution_ready",
+   "patient_script_precondition": "Send only after the prescriber has agreed to the other strength or form.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 21505 or the product name 'Succinolin 100 mg/2 mL, Injektionslösung'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "tavanic": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680543660195",
+   "pack": {
+    "gtin": "7680543660195",
+    "name": "Tavanic i.v. 500, solution pour perfusion",
+    "pack_size": "1 x 100 ml FLAS",
+    "holder": "Sanofi-Aventis (Suisse) SA",
+    "substance": "levofloxacinum",
+    "atc": "J01MA12",
+    "strength": "500 mg",
+    "form": "solution pour perfusion",
+    "dispensing_category": "A"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-06",
+    "since": "2026-11-26",
+    "remark": "In Abklärung / éclaircissements en cours / In fase di chiarimento",
+    "expected_end_note": "BWL's expected end: 2027-01-11.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-06/01a2189e6a927e7b94d86b3b517a5eb8"
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "dated",
+     "horizons": [
+      {
+       "days": 30,
+       "bwl_date": "after",
+       "reports": 55,
+       "still_short": 45,
+       "share": 0.82,
+       "range": null
+      },
+      {
+       "days": 90,
+       "bwl_date": "before",
+       "reports": 56,
+       "still_short": 9,
+       "share": 0.17,
+       "range": [
+        0.15,
+        0.46
+       ]
+      }
+     ],
+     "text": "BWL's date is more than 30 days away: in the reports so far, about 45 of 55 such packs were still short after 30 days. BWL's date is within 90 days or already past: in the reports so far, between 15% and 46% of such packs were still short after 90 days, depending on which closures count as back in supply (about 9 of 56 with the labels used).",
+     "counted_from": "2026-12-06"
+    },
+    "accuracy": "Tested on BWL's reports to 2026-12-06: the reports that were new in that time, each at the first week it was seen (cross-validation with chemical subgroups kept apart). 30 days, 43 reports: error score 0.119 for this table, 0.163 for BWL's date read as written and 0.159 for a small model (Brier score, lower is better). 90 days, 24 reports: error score 0.148 for this table, 0.177 for BWL's date read as written and 0.200 for a small model (Brier score, lower is better). A small model (logistic regression) was also tested and did not beat this table, so the table is shown. Six months of data; every interval is wide.",
+    "note": "A count of past reports, not a date. It says nothing about which alternative to use."
+   },
+   "steps": [
+    {
+     "kind": "same_substance_pack",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680618160032",
+       "name": "Levex i.v. 500, soluzione per perfusione",
+       "pack_size": "10 x 100 ML",
+       "holder": "Lagap SA"
+      },
+      {
+       "gtin": "7680618160049",
+       "name": "Levex i.v. 500, soluzione per perfusione",
+       "pack_size": "24 x 100 ML",
+       "holder": "Lagap SA"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs with the same substance, strength and form that are not on BWL's list.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber.",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      }
+     ]
+    },
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680602450101",
+       "name": "Levofloxacin-Mepha Teva 500 mg, Filmtabletten",
+       "pack_size": "5 TABL",
+       "holder": "Mepha Pharma AG"
+      },
+      {
+       "gtin": "7680602450118",
+       "name": "Levofloxacin-Mepha Teva 500 mg, Filmtabletten",
+       "pack_size": "7 TABL",
+       "holder": "Mepha Pharma AG"
+      },
+      {
+       "gtin": "7680602450125",
+       "name": "Levofloxacin-Mepha Teva 500 mg, Filmtabletten",
+       "pack_size": "10 TABL",
+       "holder": "Mepha Pharma AG"
+      },
+      {
+       "gtin": "7680590850082",
+       "name": "Levofloxacin Sandoz 500, Filmtabletten",
+       "pack_size": "5 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form, or whose register name does not show the strength.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "partial_quantity",
+     "evidence": [
+      "T4"
+     ],
+     "packs": [],
+     "quotes": [],
+     "note": "The substance is on BWL's list for partial quantities.",
+     "flags": [],
+     "basis": [
+      {
+       "quote": "Es wird empfohlen, dass Leistungserbringer von den Arzneimitteln mit diesen Wirkstoffen Teilmengen abgeben.",
+       "passage": "bag-rs-engpass.de:4.1#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > 4 Abgabe von Teilmengen > Ziff. 4.1 Ausgangslage",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Die Abgabe von Teilmengen sowie deren Vergütung ist im Folgemonat nach Streichung eines Wirkstoffes von der Liste noch möglich.",
+       "passage": "bag-rs-engpass.de:4.1#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > 4 Abgabe von Teilmengen > Ziff. 4.1 Ausgangslage",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "list_entry": "J01MA12 Levofloxacin",
+     "list_source": {
+      "label": "Wirkstoffliste Teilmengenabgabe, gültig ab 1. Dezember 2026",
+      "url": "https://www.bwl.admin.ch/dam/de/sd-web/ws5JUrYGfAcj/Liste%20Teilmengen%2001.12.2026-D.pdf",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "inform_substitution",
+    "text": "The prescribed pack cannot be supplied at present. The pharmacy can dispense a pack with the same active substance, strength and form from the list below, and informs you of the substitution. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 54366 or the product name 'Tavanic i.v. 500, solution pour perfusion'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ }
+}

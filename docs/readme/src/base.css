@@ -1,0 +1,88 @@
+/* The README figures: the public pages' look (web/app/globals.css) as a still. Rendered to PNG by render.mjs. */
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=block");
+
+:root {
+  --night: #050a1c;
+  --ink: #f4f7ff;
+  --ink2: #d2dcf2;
+  --ink3: #aebbdb;
+  --line: rgba(190, 212, 255, 0.16);
+  --line2: rgba(190, 212, 255, 0.3);
+  --ice: #a9c8ff;
+  --glass: rgba(10, 15, 48, 0.58);
+  --deep: rgba(8, 12, 40, 0.82);
+  --raise: rgba(190, 212, 255, 0.08);
+  --paper: #f4f7ff;
+  --paper-ink: #0a1230;
+  --critical: #ff8f82;
+  --high: #ffab66;
+  --watch: #f3d06a;
+  --low: #86e3c6;
+  --violet: #cdb8ff;
+  --creem: #ffab66;
+  --keen: #86e3c6;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  position: relative;
+  color: var(--ink);
+  font: 500 20px/1.4 "IBM Plex Sans", system-ui, sans-serif;
+  background: var(--night);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- the scene: polar sky, aurora, stars, the painted village, the ultramarine veil ---- */
+.scene { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+.sky { position: absolute; inset: 0; background: linear-gradient(180deg, #040818 0%, #0a1240 45%, #18247a 100%); }
+.sky.dawn { background: linear-gradient(180deg, #0b1440 0%, #24308a 50%, #5a5fb4 85%, #c9a0c8 100%); }
+.sky.dusk { background: linear-gradient(180deg, #060b26 0%, #1a2470 55%, #4a3f9a 90%, #8a5a9e 100%); }
+.aurora { position: absolute; border-radius: 50%; filter: blur(60px); opacity: 0.55; mix-blend-mode: screen; }
+.aurora.a1 { background: #2fe6b0; width: 34%; height: 140%; left: 2%; top: -40%; transform: rotate(12deg); }
+.aurora.a2 { background: #3a7bff; width: 26%; height: 120%; left: 24%; top: -50%; transform: rotate(-8deg); opacity: 0.4; }
+.aurora.a3 { background: #8a5cff; width: 24%; height: 110%; right: 18%; top: -45%; transform: rotate(10deg); opacity: 0.35; }
+.aurora.a4 { background: #2ad1e0; width: 30%; height: 130%; right: -4%; top: -40%; transform: rotate(-14deg); opacity: 0.5; }
+.stars { position: absolute; inset: 0; background-image:
+  radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 27% 8%, #fff 50%, transparent 51%),
+  radial-gradient(1.5px 1.5px at 41% 23%, #dfe8ff 50%, transparent 51%), radial-gradient(1px 1px at 55% 12%, #fff 50%, transparent 51%),
+  radial-gradient(1.5px 1.5px at 68% 30%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 79% 9%, #dfe8ff 50%, transparent 51%),
+  radial-gradient(1.5px 1.5px at 90% 21%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 6% 36%, #fff 50%, transparent 51%),
+  radial-gradient(1px 1px at 34% 38%, #fff 50%, transparent 51%), radial-gradient(1.5px 1.5px at 61% 5%, #fff 50%, transparent 51%),
+  radial-gradient(1px 1px at 86% 40%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 18% 4%, #fff 50%, transparent 51%);
+  opacity: 0.8; }
+.land { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: auto; display: block; }
+.veil { position: absolute; inset: 0; background: rgba(20, 30, 110, 0.28); mix-blend-mode: multiply; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5, 10, 28, 0) 0%, rgba(5, 10, 28, 0.35) 100%); }
+
+/* ---- content ---- */
+.stage { position: absolute; inset: 0; z-index: 1; padding: 48px 56px; }
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(22px) saturate(1.35);
+  backdrop-filter: blur(22px) saturate(1.35);
+  border-radius: 20px;
+  box-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 24px 48px -32px rgba(2, 4, 14, 0.9);
+}
+.glass.deep { background: var(--deep); }
+.pill {
+  display: inline-flex; align-items: center; gap: 10px; padding: 10px 22px; border-radius: 999px;
+  background: rgba(10, 15, 48, 0.5); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4);
+  box-shadow: inset 0 0 0 1px var(--line2), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+.display { font-family: "Big Shoulders", "Arial Narrow", sans-serif; font-weight: 800; text-transform: uppercase; line-height: 0.92; letter-spacing: 0.005em; margin: 0; }
+.figure { font-family: "Big Shoulders", "Arial Narrow", sans-serif; font-weight: 700; line-height: 0.9; font-variant-numeric: tabular-nums; }
+.cap { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ice); margin: 0; }
+.mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+.muted { color: var(--ink3); }
+.ink2 { color: var(--ink2); }
+.src { font: 400 13px/1.35 "IBM Plex Mono", monospace; color: var(--ink3); }
+.tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font: 500 12.5px/1.5 "IBM Plex Mono", monospace; letter-spacing: 0.04em; text-transform: uppercase; }
+.tag.keen { color: var(--keen); box-shadow: inset 0 0 0 1px rgba(134, 227, 198, 0.5); background: rgba(134, 227, 198, 0.1); }
+.tag.creem { color: var(--creem); box-shadow: inset 0 0 0 1px rgba(255, 171, 102, 0.5); background: rgba(255, 171, 102, 0.1); }
+.tag.claude { color: var(--violet); box-shadow: inset 0 0 0 1px rgba(205, 184, 255, 0.5); background: rgba(205, 184, 255, 0.1); }
+.tag.rule { color: var(--watch); box-shadow: inset 0 0 0 1px rgba(243, 208, 106, 0.5); background: rgba(243, 208, 106, 0.1); }
+.tag.open { color: var(--ice); box-shadow: inset 0 0 0 1px rgba(169, 200, 255, 0.45); background: rgba(169, 200, 255, 0.08); }

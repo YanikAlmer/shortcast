@@ -1,0 +1,10 @@
+# Swiss rules assistant (rag/). Install on top of pipeline/requirements.txt, or alone.
+# Pinned to the versions in the main checkout's .venv on 9 Dec 2026 (Python 3.13.15, `pip freeze`).
+# torch: the CPU wheel is enough (pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu).
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+numpy==2.5.5
+beautifulsoup4==4.15.0
+pypdf==7.3.0
+torch==2.15.0
+sentence-transformers==6.3.0

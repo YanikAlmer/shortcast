@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Money flow</title><link rel="stylesheet" href="base.css">
+<style>
+  .land { bottom: -300px; opacity: 0.9; }
+  .stage { padding: 44px 48px 44px; display: flex; flex-direction: column; gap: 24px; }
+  h2 { font-size: 64px; }
+  h2 em { font-style: normal; color: var(--creem); }
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 34px; position: relative; }
+  .step { padding: 20px 20px 18px; position: relative; display: flex; flex-direction: column; gap: 8px; min-height: 250px; }
+  .step:not(:last-child)::after { content: "→"; position: absolute; right: -28px; top: 46%; font: 700 26px/1 "IBM Plex Sans", sans-serif; color: var(--ink2); }
+  .n { font: 700 46px/1 "Big Shoulders", sans-serif; color: var(--ice); }
+  .t { font-size: 21px; font-weight: 600; line-height: 1.2; }
+  .d { font-size: 15.5px; color: var(--ink2); line-height: 1.38; }
+  .step .tags { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px; }
+  .step.pay { box-shadow: inset 0 0 0 1.5px rgba(255, 171, 102, 0.55), 0 24px 48px -32px rgba(2, 4, 14, 0.9); }
+  .step.pay .n, .step.hook .n { color: var(--creem); }
+  .prices { display: grid; grid-template-columns: 1fr 1.25fr 1fr 1fr; gap: 20px; }
+  .price { padding: 20px 22px; display: flex; flex-direction: column; gap: 6px; }
+  .price .amt { font: 700 54px/1 "Big Shoulders", sans-serif; }
+  .price .amt small { font: 500 17px/1 "IBM Plex Sans", sans-serif; color: var(--ink3); margin-left: 6px; }
+  .price ul { margin: 6px 0 0; padding-left: 18px; font-size: 15.5px; color: var(--ink2); line-height: 1.45; }
+  .price.main { box-shadow: inset 0 0 0 1.5px rgba(255, 171, 102, 0.55); }
+  .note { font-size: 16px; color: var(--ink2); text-align: center; }
+</style></head>
+<body style="--w: 1600px; --h: 860px">
+  <div class="scene"><div class="sky dusk"></div><div class="aurora a1" style="opacity:.25"></div><div class="aurora a3" style="opacity:.3"></div><div class="stars"></div>
+    <img class="land" src="../../../web/public/art/land-night.webp" alt=""><div class="shade"></div></div>
+  <div class="stage">
+    <h2 class="display">Keenable finds it, <em>CREEM unlocks it</em></h2>
+    <div class="flow">
+      <div class="glass step"><span class="n">1</span><span class="t">Look it up</span><span class="d">A medicine or pack number. Keenable reads its product page live and the last 30 days of shortage news.</span><div class="tags"><span class="tag keen">Keenable fetch</span><span class="tag keen">realtime search</span></div></div>
+      <div class="glass step"><span class="n">2</span><span class="t">See the forecast</span><span class="d">Will it go short, will the return date slip: free for 10 watched medicines.</span><div class="tags"><span class="tag open">models</span></div></div>
+      <div class="glass step"><span class="n">3</span><span class="t">Hit the limit</span><span class="d">More medicines, the sell-out date in an illness wave, a draft order, a check of what may be given instead.</span><div class="tags"><span class="tag rule">paywall in one file</span></div></div>
+      <div class="glass deep step pay"><span class="n">4</span><span class="t">Pay through CREEM</span><span class="d">Hosted checkout in test mode: subscription per location or a credit pack. Promo codes, referrals, trials.</span><div class="tags"><span class="tag creem">CREEM checkout</span></div></div>
+      <div class="glass deep step pay hook"><span class="n">5</span><span class="t">Webhook unlocks</span><span class="d">Signed, deduplicated webhook writes credits to an append-only ledger. Refunds and disputes take them back.</span><div class="tags"><span class="tag creem">CREEM webhook</span><span class="tag creem">portal</span></div></div>
+    </div>
+    <div class="prices">
+      <div class="glass price"><p class="cap">Free</p><span class="amt">€0</span><ul><li>10 watched medicines</li><li>Shortage and slip forecasts for them</li><li>Bulletin and public lookup</li></ul></div>
+      <div class="glass deep price main"><p class="cap" style="color:var(--creem)">Pharmacy plan</p><span class="amt">€49<small>per location / month, + VAT</small></span><ul><li>500 watched medicines, every forecast</li><li>Sell-out date, order-by date, draft order, Claude's explanation</li><li>100 credits every paid month</li></ul></div>
+      <div class="glass price"><p class="cap">Credit pack</p><span class="amt">€19<small>50 credits</small></span><ul><li>1 credit = one check of what may be given instead, or one patient contact</li><li>No usable answer, no charge</li></ul></div>
+      <div class="glass price"><p class="cap">API pack, agentic marketplace</p><span class="amt">€19<small>50 lookups</small></span><ul><li>Shortage signals by Finnish VNR for other agents</li><li>Bearer key granted and revoked by the webhook</li></ul></div>
+    </div>
+  </div>
+</body>
+</html>

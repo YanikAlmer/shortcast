@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+data/*
+!data/labels.jsonl
+!data/snapshots.jsonl
+!data/alternatives_t0.jsonl
+!data/ch/
+data/ch/*
+!data/ch/early_warning/
+data/ch/early_warning/*
+!data/ch/early_warning/scout_cases.jsonl
+!data/ch/early_warning/explain_cases.jsonl
+.next/
+.test-account.json
+
+# CREEM dev tools (product ids saved by billing.catalog --sync)
+var/
+
+# Supabase CLI scratch
+supabase/.temp/

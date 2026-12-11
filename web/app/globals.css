@@ -1,0 +1,1637 @@
+@import "tailwindcss";
+
+/* The vendored liquid-glass card styles its CSS fallback with dark: classes. Our public pages are always night,
+   whatever the system says, so "dark" is a class we set (on <html>), not a media query. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Shortcast has two rooms.
+  The public pages (landing, sign-in, track record) stand on the painting: a snowy village under a live polar sky
+  (components/scene/painting.tsx), glass in front. The app (.app, everything under /app) is the counter: a still, plain backdrop and solid surfaces,
+  in a dark and a light theme, because that is where medicines are looked up under bright light.
+  Both rooms are built on the same tokens below; .app only gives them other values.
+
+  Type: Big Shoulders for titles and big numbers only, IBM Plex Sans for everything that is read or pressed,
+  IBM Plex Mono for the small instrument labels.
+*/
+
+:root {
+  color-scheme: dark;
+  --night: #050a1c;
+  --ink: #f4f7ff;
+  --ink-2: #d2dcf2;
+  --ink-3: #aebbdb;
+  --line: rgba(190, 212, 255, 0.16);
+  --line-2: rgba(190, 212, 255, 0.3);
+  --ice: #a9c8ff;
+  /* Glass and panels of the public pages: the ultramarine of the painting's night sky. */
+  --glass: rgba(10, 15, 48, 0.58);
+  --deep: rgba(8, 12, 40, 0.82);
+  --raise: rgba(190, 212, 255, 0.08);
+  --raise-2: rgba(190, 212, 255, 0.14);
+  --blur: blur(22px) saturate(1.35);
+  --panel-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 24px 48px -32px rgba(2, 4, 14, 0.9);
+  --paper: #f4f7ff;
+  --paper-hover: #ffffff;
+  --paper-ink: #0a1230;
+  --field: rgba(4, 7, 20, 0.55);
+  --field-on: rgba(4, 7, 20, 0.7);
+  --focus: #cfe1ff;
+  --note-bg: rgba(6, 10, 26, 0.8);
+  --note-ok-ink: #c8f4e5;
+  --note-warn-ink: #f8e4a6;
+  --note-bad-ink: #ffc4bc;
+  /* Risk and state colours, tuned to pass 4.5:1 as text on the surface they sit on. Never used without an icon or a word. */
+  --c-critical: #ff8f82;
+  --c-high: #ffab66;
+  --c-watch: #f3d06a;
+  --c-low: #86e3c6;
+  --c-violet: #cdb8ff;
+  --t-critical: rgba(255, 143, 130, 0.15);
+  --t-high: rgba(255, 171, 102, 0.14);
+  --t-watch: rgba(243, 208, 106, 0.13);
+  --t-low: rgba(134, 227, 198, 0.12);
+  --t-violet: rgba(205, 184, 255, 0.13);
+  --b-critical: rgba(255, 143, 130, 0.45);
+  --b-watch: rgba(243, 208, 106, 0.42);
+  --b-low: rgba(134, 227, 198, 0.4);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23d2dcf2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* A spring that overshoots a little and settles: how the glass nav draws itself together. */
+  --spring: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1.004 83.8%, 1);
+  --r-panel: 20px;
+  --r-card: 14px;
+  --r-ctl: 12px;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-disp);
+  --font-mono: var(--font-code);
+  --color-night: var(--night);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-ice: var(--ice);
+  --color-glass: var(--glass);
+  --color-deep: var(--deep);
+  --color-raise: var(--raise);
+  --color-raise-2: var(--raise-2);
+  --color-paper: var(--paper);
+  --color-paper-ink: var(--paper-ink);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-risk-critical: var(--c-critical);
+  --color-risk-high: var(--c-high);
+  --color-risk-watch: var(--c-watch);
+  --color-risk-low: var(--c-low);
+  --color-ok: var(--c-low);
+  --color-violet: var(--c-violet);
+}
+
+/* ---------- The app: the counter. Solid surfaces, no blur, nothing moving behind the data. ---------- */
+.app {
+  color-scheme: dark;
+  --bg: #080d20;
+  --bg-glow: rgba(46, 84, 200, 0.2);
+  --surface: #101833;
+  --surface-2: #18223f;
+  --ink: #f4f7ff;
+  --ink-2: #cdd7ee;
+  --ink-3: #a5b2d2;
+  --line: rgba(190, 212, 255, 0.14);
+  --line-2: rgba(190, 212, 255, 0.32);
+  --ice: #a9c8ff;
+  --glass: var(--surface);
+  --deep: var(--surface);
+  --raise: rgba(190, 212, 255, 0.07);
+  --raise-2: rgba(190, 212, 255, 0.13);
+  --blur: none;
+  --panel-shadow: inset 0 0 0 1px var(--line);
+  --field: #0a1024;
+  --field-on: #0a1024;
+  --note-bg: var(--surface);
+  background: radial-gradient(1100px 360px at 18% -140px, var(--bg-glow), transparent 70%), var(--bg);
+  color: var(--ink);
+}
+/* Light theme: the system's choice unless the pharmacist picked one in the account menu (components/theme.tsx). */
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]) .app {
+    color-scheme: light;
+    --bg: #eef1f8;
+    --bg-glow: rgba(31, 79, 214, 0.1);
+    --surface: #ffffff;
+    --surface-2: #f3f5fa;
+    --ink: #0b1330;
+    --ink-2: #36415f;
+    --ink-3: #55607e;
+    --line: rgba(11, 19, 48, 0.13);
+    --line-2: rgba(11, 19, 48, 0.34);
+    --ice: #1a48c4;
+    --glass: var(--surface);
+    --deep: var(--surface);
+    --raise: rgba(11, 19, 48, 0.045);
+    --raise-2: rgba(11, 19, 48, 0.09);
+    --blur: none;
+    --panel-shadow: inset 0 0 0 1px var(--line), 0 1px 2px rgba(11, 19, 48, 0.06);
+    --paper: #0e1c4f;
+    --paper-hover: #16297a;
+    --paper-ink: #ffffff;
+    --field: #ffffff;
+    --field-on: #ffffff;
+    --focus: #1a48c4;
+    --note-bg: var(--surface);
+    --note-ok-ink: #0a5a43;
+    --note-warn-ink: #5c4500;
+    --note-bad-ink: #8f1c13;
+    --c-critical: #b42318;
+    --c-high: #a04600;
+    --c-watch: #735700;
+    --c-low: #0a6a4e;
+    --c-violet: #5a3cc0;
+    --t-critical: rgba(180, 35, 24, 0.09);
+    --t-high: rgba(160, 70, 0, 0.1);
+    --t-watch: rgba(115, 87, 0, 0.1);
+    --t-low: rgba(10, 106, 78, 0.09);
+    --t-violet: rgba(90, 60, 192, 0.09);
+    --b-critical: rgba(180, 35, 24, 0.5);
+    --b-watch: rgba(115, 87, 0, 0.5);
+    --b-low: rgba(10, 106, 78, 0.5);
+    --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2336415f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  }
+}
+html[data-theme="light"] .app {
+  color-scheme: light;
+  --bg: #eef1f8;
+  --bg-glow: rgba(31, 79, 214, 0.1);
+  --surface: #ffffff;
+  --surface-2: #f3f5fa;
+  --ink: #0b1330;
+  --ink-2: #36415f;
+  --ink-3: #55607e;
+  --line: rgba(11, 19, 48, 0.13);
+  --line-2: rgba(11, 19, 48, 0.34);
+  --ice: #1a48c4;
+  --glass: var(--surface);
+  --deep: var(--surface);
+  --raise: rgba(11, 19, 48, 0.045);
+  --raise-2: rgba(11, 19, 48, 0.09);
+  --blur: none;
+  --panel-shadow: inset 0 0 0 1px var(--line), 0 1px 2px rgba(11, 19, 48, 0.06);
+  --paper: #0e1c4f;
+  --paper-hover: #16297a;
+  --paper-ink: #ffffff;
+  --field: #ffffff;
+  --field-on: #ffffff;
+  --focus: #1a48c4;
+  --note-bg: var(--surface);
+  --note-ok-ink: #0a5a43;
+  --note-warn-ink: #5c4500;
+  --note-bad-ink: #8f1c13;
+  --c-critical: #b42318;
+  --c-high: #a04600;
+  --c-watch: #735700;
+  --c-low: #0a6a4e;
+  --c-violet: #5a3cc0;
+  --t-critical: rgba(180, 35, 24, 0.09);
+  --t-high: rgba(160, 70, 0, 0.1);
+  --t-watch: rgba(115, 87, 0, 0.1);
+  --t-low: rgba(10, 106, 78, 0.09);
+  --t-violet: rgba(90, 60, 192, 0.09);
+  --b-critical: rgba(180, 35, 24, 0.5);
+  --b-watch: rgba(115, 87, 0, 0.5);
+  --b-low: rgba(10, 106, 78, 0.5);
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2336415f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+/* In the app the display face is for the page title and the big figures only; these are plain and readable. */
+.app :is(h2, h3, h4).display {
+  font-family: var(--font-body), sans-serif;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  text-transform: none;
+}
+.app .cap {
+  font-family: var(--font-body), sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.app .on-sky {
+  text-shadow: none;
+}
+.app .tbl thead th {
+  background: var(--surface-2);
+}
+.app .tbl td {
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+.app .panel {
+  border-radius: 14px;
+}
+/* A long list folded after its first rows (components/show-more.tsx). */
+.fold:not([data-open]) [data-fold] {
+  display: none;
+}
+/* The table head stays in view, under the top bar, while a long table scrolls (wide screens, where the table does not scroll sideways). */
+@media (min-width: 1024px) {
+  .app .tbl-sticky thead th {
+    position: sticky;
+    top: 56px;
+    z-index: 2;
+    box-shadow: inset 0 -1px 0 var(--line);
+  }
+}
+/* A column head that sorts: the whole head is the button. */
+.app .th-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  margin: 0 -6px;
+  padding: 0 6px;
+  border-radius: 8px;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.app .th-sort:hover,
+.app th[aria-sort]:not([aria-sort="none"]) .th-sort {
+  color: var(--ink);
+  background: var(--raise);
+}
+
+/* Under a finger, every link, fold and sortable head that stands on its own is at least 44 px tall. */
+@media (pointer: coarse) {
+  .link.inline-flex,
+  summary.link,
+  .tap,
+  .app .th-sort {
+    min-height: 44px;
+  }
+  .tap {
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* The finder: the field in the top bar that answers "do we have it, and what instead?" from any page. */
+.finder {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 40px;
+  padding: 0 8px 0 12px;
+  border-radius: 12px;
+  background: var(--field);
+  box-shadow: inset 0 0 0 1px var(--line-2);
+  cursor: text;
+  transition: box-shadow 0.15s ease;
+}
+.finder:hover {
+  box-shadow: inset 0 0 0 1px var(--ink-3);
+}
+.finder:focus-within {
+  box-shadow: inset 0 0 0 2px var(--focus);
+}
+.finder input::-webkit-search-cancel-button {
+  display: none;
+}
+/* The capsule around the field shows the focus; the field inside does not draw a second ring. */
+.finder input:focus-visible,
+.lookup-input:focus-visible {
+  outline: none;
+}
+.finder-lg {
+  height: 56px;
+  padding: 0 12px 0 16px;
+  border-radius: 16px;
+  gap: 12px;
+}
+.finder-lg input {
+  font-size: 17px;
+}
+@media (pointer: coarse) {
+  .finder {
+    height: 44px;
+  }
+  .finder-lg {
+    height: 56px;
+  }
+}
+.finder-pop {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  max-height: min(70vh, 520px);
+  overflow-y: auto;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line-2), 0 18px 40px -16px rgba(3, 6, 20, 0.55);
+}
+.kbd {
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 6px;
+  font-family: var(--font-code), ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--raise-2);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+/* A coloured square with an icon: says what kind of thing a row is, together with the words next to it. */
+.tile {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--raise-2);
+  color: var(--ink-2);
+}
+/* Section tabs inside a page (Order, the medicine page): links, so each view has an address. */
+.seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.seg-row {
+  flex-wrap: nowrap;
+}
+.seg > :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 9px;
+  font-size: 13.5px;
+  font-weight: 550;
+  color: var(--ink-2);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.seg > :is(a, button):hover {
+  background: var(--raise);
+  color: var(--ink);
+}
+.seg > :is([aria-current="page"], [aria-current="true"], [aria-pressed="true"]) {
+  background: var(--paper);
+  color: var(--paper-ink);
+}
+.seg > :is([aria-current="page"], [aria-current="true"], [aria-pressed="true"]):hover {
+  background: var(--paper-hover);
+  color: var(--paper-ink);
+}
+@media (pointer: coarse) {
+  .seg > :is(a, button) {
+    min-height: 44px;
+  }
+}
+
+/* Stand-in for Big Shoulders while it loads: Arial Bold squeezed to the same line length, so headlines do not re-wrap. */
+@font-face {
+  font-family: "Shoulders Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Arial");
+  font-weight: 700 800;
+  size-adjust: 64.6%;
+}
+
+html {
+  background: var(--night);
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: rgba(190, 212, 255, 0.35) transparent;
+}
+
+/* The landing's menu (How it works, Prices) glides down the page, and the painting walks through the day with it.
+   Not with reduced motion or the page's pause switch, and never in the app, where a jump is what people want. */
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-still]):not(:has(.app)) {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Signed in, the sticky top bar must not cover what is focused or jumped to. */
+html:has(.app) {
+  scroll-padding-top: 76px;
+}
+/* In the app's light theme the page behind it (overscroll, scrollbar, form controls) is light too. */
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]):has(.app) {
+    background: #eef1f8;
+    color-scheme: light;
+    scrollbar-color: rgba(11, 19, 48, 0.35) transparent;
+  }
+}
+html[data-theme="light"]:has(.app) {
+  background: #eef1f8;
+  color-scheme: light;
+  scrollbar-color: rgba(11, 19, 48, 0.35) transparent;
+}
+
+body {
+  /* No background here: the painting (a fixed layer at z-index -1) has to show through; html carries the night colour. */
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.5;
+  font-feature-settings: "tnum" 0;
+}
+
+::selection {
+  background: #a9c8ff;
+  color: #071033;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* "How it works": the step number carries the focus ring (on a phone the tab is the number and the line after it),
+   and the scene draws its ring inside the pane that clips it. Out here, beside the rule above, so they can override it. */
+.flow-tab:focus-visible {
+  outline: none;
+}
+.flow-tab:focus-visible .flow-disc {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.flow-scene:focus-visible {
+  outline-offset: -5px;
+  border-radius: 16px;
+}
+
+a,
+button,
+summary,
+label,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* The phone tab bar is fixed to the bottom: keep whatever is focused or jumped to clear of it. */
+@media (max-width: 1023px) {
+  html {
+    scroll-padding-bottom: 104px;
+  }
+}
+
+/* "Pause background motion" (components/motion.tsx): the painting stops itself, this stops the forecaster. */
+html[data-still] .alive {
+  animation: none !important;
+}
+
+::placeholder {
+  color: var(--ink-3);
+  opacity: 1;
+}
+
+@layer components {
+  /* ---------- The painting behind the public pages (components/scene/painting.tsx) ---------- */
+  .scene {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100lvh;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+    background-color: #0b133d;
+  }
+  .scene-sky,
+  .scene-snow,
+  .scene-sheet,
+  .scene-veil {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  /* The live sky fades in over the plain one in the same colours. */
+  .scene-sky {
+    opacity: 0;
+    transition: opacity 0.8s ease;
+  }
+  .scene-sky[data-on] {
+    opacity: 1;
+  }
+  .scene-sheet {
+    will-change: transform;
+  }
+  /* Villagers and animals on the snow (components/scene/life.tsx), inside the land layer so they move with it. */
+  .scene-life {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  /* One landscape's land (lib/scenery.ts). Switching cross-fades them; one shown for the first time fades in. */
+  .scene-land {
+    position: absolute;
+    inset: 0;
+    transition: opacity 1.4s ease;
+  }
+  .scene-land[data-fresh] {
+    animation: scene-land-in 1.4s ease;
+  }
+  @keyframes scene-land-in {
+    from { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .scene-land { transition: none; }
+    .scene-land[data-fresh] { animation: none; }
+  }
+  /* Alpenglow on the Swiss peaks at sunrise and sunset (alpenOf in components/scene/sky-shader.ts): a pink wash
+     multiplied over the land, masked to the painted land's own shape and held to the mountains' height. */
+  .scene-alpen {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgb(255 168 176) 20%, rgb(255 186 160) 44%, rgb(255 220 200 / 0) 64%);
+    mix-blend-mode: multiply;
+    mask: url(/art/ch/land-day.webp) 68% 50% / cover no-repeat;
+  }
+  /* Kept in step with SHEET.at in components/scene/state.ts: the pharmacy stays in view on a phone. */
+  .scene-art {
+    object-fit: cover;
+    object-position: 68% 50%;
+  }
+  /* The warm hour: pink light lies over the snow at dusk and again at dawn. The glass repeats these stops (glass-pills.tsx). */
+  .scene-warm {
+    position: absolute;
+    inset: 38% 0 0 0;
+    background: linear-gradient(180deg, rgba(255, 150, 120, 0) 0%, rgba(255, 140, 120, 0.55) 30%, rgba(214, 120, 170, 0.4) 100%);
+    mix-blend-mode: soft-light;
+  }
+  /* The polar dusk (VEIL_RGB in components/scene/sky-shader.ts): the sheet is multiplied by it, as far as its opacity says. */
+  .scene-veil {
+    background: rgb(56 70 150);
+    mix-blend-mode: multiply;
+  }
+
+  /* Type on the open painting stands on a soft plate of night, the shape of its block: nothing to see over a dark
+     sky, and enough to keep white type at 4.5:1 where the northern light or the snow passes behind it.
+     (The shadow spreads as far as it blurs, so it is as dense as the plate where the two meet and no edge shows.) */
+  .sky-scrim {
+    position: absolute;
+    inset: 34px 26px;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 40px;
+    background: rgba(5, 8, 30, 0.5);
+    box-shadow: 0 0 80px 80px rgba(5, 8, 30, 0.5);
+  }
+  /* Under one line of small type. */
+  .sky-scrim-sm {
+    inset: 4px;
+    border-radius: 12px;
+    box-shadow: 0 0 26px 26px rgba(5, 8, 30, 0.5);
+  }
+
+  /* ---------- Landing: liquid glass hosts (the glass itself is drawn by components/liquid-glass) ---------- */
+  /* The nav: a capsule pinned to the top. Scrolled, it draws itself together. */
+  .nav-dock {
+    position: fixed;
+    top: 12px;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    display: flex;
+    justify-content: center;
+    padding: 0 12px;
+    pointer-events: none;
+  }
+  .nav-cap {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: min(1216px, 100%);
+    height: 60px;
+    padding: 0 8px 0 18px;
+    border-radius: 999px;
+    transition: width 0.7s var(--spring), height 0.7s var(--spring), padding 0.7s var(--spring);
+  }
+  /* 920px, not 740: the landing's bar also carries the scenery switch, the Switzerland and track-record links and the
+     language switch, and the longest row (Finnish) needs about 911px on one line. */
+  html[data-scrolled] .nav-cap {
+    width: min(920px, 100%);
+    height: 54px;
+    padding: 0 6px 0 14px;
+  }
+  /* The lookup field in the hero: one capsule, the field and its button inside it. */
+  .lookup {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 58px;
+    border-radius: 999px;
+  }
+  .lookup:focus-within {
+    outline: 2px solid #cfe1ff;
+    outline-offset: 3px;
+  }
+  .lookup-input {
+    min-width: 0;
+    flex: 1;
+    align-self: stretch;
+    background: transparent;
+    color: var(--ink);
+    font-size: 16px;
+    outline: none;
+  }
+  .lookup-input::-webkit-search-cancel-button {
+    display: none;
+  }
+  /* The glass forecasters of the landing hero (components/glass-pills.tsx). One canvas as wide as the window, behind
+     the hero's text; above the text an empty layer holds a grab handle per pill. Until the glass has drawn, and
+     without WebGL 2, each handle shows the drawn Pilvi. */
+  .pills {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    z-index: -1;
+    pointer-events: none;
+  }
+  .pills canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+  }
+  .pills canvas[data-on] {
+    opacity: 1;
+  }
+  .pills-handles {
+    z-index: 5;
+  }
+  .pill-handle {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    pointer-events: auto;
+    touch-action: none;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    will-change: transform;
+  }
+  .pill-handle[data-drag] {
+    cursor: grabbing;
+  }
+  .pill-handle svg {
+    flex: none;
+    transform: rotate(14deg);
+    transition: opacity 0.4s ease;
+  }
+  .pills-handles[data-gl] svg {
+    opacity: 0;
+  }
+  .pills-handles[data-still] .pill-handle {
+    pointer-events: none;
+  }
+  /* Where they stand before the script has placed them. */
+  .pill-a {
+    left: calc(50% - 75px);
+    top: 84px;
+  }
+  .pill-b {
+    display: none;
+  }
+  @media (min-width: 1024px) {
+    .pill-a {
+      left: calc(50% + 400px);
+      top: 30%;
+    }
+    .pill-b {
+      display: grid;
+      left: calc(50% - 560px);
+      top: 52%;
+    }
+  }
+  .pills-handles[data-live] .pill-handle {
+    transform-origin: 50% 50%;
+  }
+
+  /* ---------- Landing: "How it works", five steps as tabs with a scene each (components/how-it-works.tsx) ----------
+     Everything here is drawn in its finished state. Motion is added only under .flow[data-anim], which the component
+     sets while the section is on screen and neither reduced motion nor the page's pause switch asks for stillness. */
+  .flow-tab {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 14px;
+  }
+  .flow-mark {
+    display: flex;
+    flex: 1;
+    align-items: center;
+  }
+  .flow-disc {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    font-size: 22px;
+    background: var(--raise-2);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--line-2);
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  }
+  .flow-tab:hover .flow-disc {
+    box-shadow: inset 0 0 0 1px var(--ink-3);
+  }
+  .flow-tab[aria-selected="true"] .flow-disc {
+    background: var(--paper);
+    color: var(--paper-ink);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--paper) 16%, transparent);
+  }
+  /* The line from one step to the next: full once that step is behind you. Across on a phone, down on a wide screen. */
+  .flow-seg {
+    flex: 1;
+    height: 3px;
+    margin: 0 7px;
+    border-radius: 999px;
+    background: var(--raise-2);
+    overflow: hidden;
+  }
+  .flow-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--ice);
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  .flow-fill[data-done] {
+    transform: none;
+  }
+  .flow[data-anim] .flow-fill {
+    transition: transform 0.5s var(--ease);
+  }
+  .flow-title {
+    display: block;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink-2);
+    transition: color 0.25s ease;
+  }
+  .flow-text {
+    display: block;
+    margin-top: 4px;
+    font-size: 15px;
+    color: var(--ink-3);
+    transition: color 0.25s ease;
+  }
+  .flow-tab:hover .flow-title,
+  .flow-tab[aria-selected="true"] .flow-title {
+    color: var(--ink);
+  }
+  .flow-tab[aria-selected="true"] .flow-text {
+    color: var(--ink-2);
+  }
+  @media (min-width: 1024px) {
+    .flow-tab {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      column-gap: 18px;
+      align-items: stretch;
+    }
+    .flow-mark {
+      flex-direction: column;
+    }
+    .flow-seg {
+      width: 3px;
+      height: auto;
+      min-height: 14px;
+      margin: 7px 0;
+    }
+    .flow-fill {
+      transform: scaleY(0);
+      transform-origin: center top;
+    }
+    .flow-fill[data-done] {
+      transform: none;
+    }
+  }
+  /* The scene: a darker pane set into the glass card, with the line that counts down to the next step along its top. */
+  .flow-frame {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    background: rgba(4, 7, 22, 0.5);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  /* On a wide screen the scene has room: everything in it is drawn an eighth larger. */
+  @media (min-width: 1024px) {
+    .flow-scene > * {
+      zoom: 1.12;
+    }
+  }
+  .flow-dwell {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--ice);
+    transform-origin: left center;
+    animation: flow-grow 6.5s linear both;
+  }
+  .flow[data-hold] .flow-dwell {
+    animation-play-state: paused;
+  }
+  .flow[data-anim] .flow-in {
+    animation: rise 0.6s var(--ease) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .flow-capsule {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 54px;
+    border-radius: 999px;
+    background: var(--deep);
+    box-shadow: inset 0 0 0 1px var(--line-2), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  .flow-caret {
+    display: inline-block;
+    width: 2px;
+    height: 1.1em;
+    margin-left: 2px;
+    vertical-align: -0.18em;
+    background: var(--ice);
+    animation: flow-caret 1s steps(1) infinite;
+  }
+  .flow-meter {
+    height: 10px;
+    border-radius: 999px;
+    background: var(--raise-2);
+    overflow: hidden;
+  }
+  .flow-meter > span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--ice);
+    transform-origin: left center;
+  }
+  .flow[data-anim] .flow-meter > span {
+    animation: flow-grow 0.9s var(--ease) 0.55s both;
+  }
+  /* CREEM's signed webhook on its way to Shortcast: a dot along a wire, then the lock opens. */
+  .flow-wire {
+    position: relative;
+    display: block;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--line-2);
+  }
+  .flow-dot {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: 10px;
+    height: 10px;
+    margin: -5px 0 0 -5px;
+    border-radius: 999px;
+    background: var(--c-low);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--c-low) 25%, transparent);
+  }
+  .flow[data-anim] .flow-dot {
+    animation: flow-dot 0.9s var(--ease) 0.4s both;
+  }
+  .flow-lock {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--paper-ink);
+  }
+  .flow-lock > * {
+    grid-area: 1 / 1;
+  }
+  .flow-lock-a {
+    opacity: 0;
+  }
+  .flow[data-anim] .flow-lock-a {
+    animation: flow-out 0.25s ease 1.55s both;
+  }
+  .flow[data-anim] .flow-lock-b {
+    animation: fade 0.25s ease 1.55s both;
+  }
+
+  /* ---------- Glass ---------- */
+  .glass {
+    background: var(--glass);
+    -webkit-backdrop-filter: var(--blur);
+    backdrop-filter: var(--blur);
+    box-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+  .glass-deep {
+    background: var(--deep);
+    -webkit-backdrop-filter: var(--blur);
+    backdrop-filter: var(--blur);
+    box-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  }
+  .panel {
+    border-radius: var(--r-panel);
+    background: var(--deep);
+    -webkit-backdrop-filter: var(--blur);
+    backdrop-filter: var(--blur);
+    box-shadow: var(--panel-shadow);
+  }
+  .inset {
+    border-radius: var(--r-card);
+    background: var(--raise);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+
+  /* ---------- Type ---------- */
+  .display {
+    font-family: var(--font-display), "Shoulders Fallback", sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.9;
+    letter-spacing: 0.005em;
+    text-wrap: balance;
+  }
+  /* A big figure: same face, tabular so columns of numbers line up. */
+  .figure {
+    font-family: var(--font-display), "Shoulders Fallback", sans-serif;
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.01em;
+  }
+  /* Instrument label: small uppercase mono. On the open sky it gets a dark halo so it stays readable. */
+  .cap {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.35;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+  }
+  .on-sky {
+    color: var(--ink);
+    text-shadow: 0 1px 2px rgba(4, 8, 22, 0.95), 0 0 12px rgba(4, 8, 22, 0.8), 0 0 28px rgba(4, 8, 22, 0.55);
+  }
+  .tnum {
+    font-variant-numeric: tabular-nums;
+  }
+  .link {
+    color: var(--ice);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  .link:hover {
+    text-decoration-color: currentColor;
+  }
+
+  /* ---------- Controls ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    background: var(--paper);
+    color: var(--paper-ink);
+    transition: background-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s var(--ease), opacity 0.18s ease;
+  }
+  .btn:hover {
+    background: var(--paper-hover);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--paper) 16%, transparent);
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .btn:disabled,
+  .btn[aria-disabled="true"] {
+    cursor: not-allowed;
+    background: var(--raise-2);
+    color: var(--ink-3);
+    box-shadow: inset 0 0 0 1px var(--line);
+    transform: none;
+  }
+  .btn-ghost {
+    background: var(--raise);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--line-2);
+  }
+  .btn-ghost:hover {
+    background: var(--raise-2);
+    box-shadow: inset 0 0 0 1px var(--ink-3);
+  }
+  .btn-sm {
+    min-height: 36px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+  .btn-wrap {
+    white-space: normal;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 12px;
+    color: var(--ink-2);
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .icon-btn:hover {
+    background: var(--raise-2);
+    color: var(--ink);
+  }
+  @media (pointer: coarse) {
+    .btn-sm {
+      min-height: 44px;
+    }
+    .icon-btn {
+      min-width: 44px;
+      min-height: 44px;
+    }
+  }
+
+  .field {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    border-radius: var(--r-ctl);
+    background: var(--field);
+    color: var(--ink);
+    font-size: 15px;
+    box-shadow: inset 0 0 0 1px var(--line-2);
+    outline: none;
+    transition: box-shadow 0.15s ease, background-color 0.15s ease;
+  }
+  .field:hover {
+    box-shadow: inset 0 0 0 1px var(--ink-3);
+  }
+  .field:focus-visible {
+    box-shadow: inset 0 0 0 2px var(--focus);
+    background: var(--field-on);
+    outline: none;
+  }
+  select.field {
+    appearance: none;
+    padding-right: 38px;
+    background-image: var(--chevron);
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+  }
+  select.field option {
+    background: var(--surface, #0b1330);
+    color: var(--ink);
+  }
+  .label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-2);
+  }
+  input[type="radio"],
+  input[type="checkbox"] {
+    accent-color: var(--ice);
+    width: 18px;
+    height: 18px;
+    flex: none;
+  }
+
+  /* ---------- Small parts ---------- */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 24px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+    white-space: nowrap;
+    background: var(--raise);
+    color: var(--ink-2);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .note {
+    border-radius: var(--r-card);
+    padding: 12px 14px;
+    font-size: 14px;
+    /* A note can sit straight on the sky (status messages above a page), so it carries its own dark base under the tint. */
+    background-color: var(--note-bg);
+    background-image: linear-gradient(var(--raise), var(--raise));
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .note-ok {
+    background-image: linear-gradient(var(--t-low), var(--t-low));
+    box-shadow: inset 0 0 0 1px var(--b-low);
+    color: var(--note-ok-ink);
+  }
+  .note-warn {
+    background-image: linear-gradient(var(--t-watch), var(--t-watch));
+    box-shadow: inset 0 0 0 1px var(--b-watch);
+    color: var(--note-warn-ink);
+  }
+  .note-bad {
+    background-image: linear-gradient(var(--t-critical), var(--t-critical));
+    box-shadow: inset 0 0 0 1px var(--b-critical);
+    color: var(--note-bad-ink);
+  }
+  .empty {
+    border-radius: var(--r-card);
+    padding: 16px;
+    font-size: 14px;
+    color: var(--ink-2);
+    border: 1px dashed var(--line-2);
+  }
+  .rule {
+    border-top: 1px solid var(--line);
+  }
+
+  /* ---------- Tables: dense, readable, never striped by the sky ---------- */
+  .tbl {
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    border-collapse: collapse;
+  }
+  .tbl thead th {
+    padding: 9px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .tbl tbody tr {
+    border-top: 1px solid var(--line);
+  }
+  .tbl td {
+    padding: 12px;
+    vertical-align: top;
+  }
+  .tbl th:first-child,
+  .tbl td:first-child {
+    padding-left: 20px;
+  }
+  .tbl th:last-child,
+  .tbl td:last-child {
+    padding-right: 20px;
+  }
+  .row-hover:hover {
+    background: var(--raise);
+  }
+
+  details > summary {
+    cursor: pointer;
+  }
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+  details > summary {
+    list-style: none;
+  }
+}
+
+/* The character's idle life: a slow bob and a blink. */
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(var(--tilt, -14deg)); }
+  50% { transform: translateY(-5px) rotate(calc(var(--tilt, -14deg) + 2deg)); }
+}
+@keyframes blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+/* "How it works": a line that fills, a dot that crosses a wire, a caret, a lock that changes. */
+@keyframes flow-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes flow-dot {
+  from { left: 0; opacity: 0; }
+  20% { opacity: 1; }
+  to { left: 100%; opacity: 1; }
+}
+@keyframes flow-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes flow-caret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(134, 227, 198, 0.5); }
+  100% { box-shadow: 0 0 0 18px rgba(134, 227, 198, 0); }
+}
+
+.rise {
+  animation: rise 0.7s var(--ease) both;
+  animation-delay: var(--d, 0ms);
+}
+.skeleton {
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--raise) 25%, var(--raise-2) 50%, var(--raise) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Where the browser cannot blur what is behind the glass, make the glass nearly solid instead. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass,
+  .glass-deep,
+  .panel {
+    background: rgba(7, 11, 28, 0.95);
+  }
+}
+@media (prefers-contrast: more) {
+  :root {
+    --glass: rgba(5, 8, 20, 0.94);
+    --deep: rgba(5, 8, 20, 0.96);
+    --line: rgba(220, 232, 255, 0.4);
+    --ink-2: #eef2ff;
+    --ink-3: #dbe4fb;
+  }
+}
+
+/* ---------- Forecast overview (/app/insights): three designs on the painting ----------
+   A and B stand on the night (and the dawn) whatever the app theme is; C is frost, always light. Each sets the app's
+   tokens for its own subtree, so the shared pieces (chips, Locked, links) follow without knowing which design they are in. */
+.ins-night {
+  color-scheme: dark;
+  --surface: #101833;
+  --surface-2: #18223f;
+  --ink: #f4f7ff;
+  --ink-2: #d2dcf2;
+  --ink-3: #aebbdb;
+  --line: rgba(190, 212, 255, 0.18);
+  --line-2: rgba(190, 212, 255, 0.34);
+  --ice: #a9c8ff;
+  --raise: rgba(190, 212, 255, 0.08);
+  --raise-2: rgba(190, 212, 255, 0.14);
+  --paper: #f4f7ff;
+  --paper-hover: #ffffff;
+  --paper-ink: #0a1230;
+  --focus: #cfe1ff;
+  --c-critical: #ff8f82;
+  --c-high: #ffab66;
+  --c-watch: #f3d06a;
+  --c-low: #86e3c6;
+  --c-violet: #cdb8ff;
+  --t-critical: rgba(255, 143, 130, 0.15);
+  --t-high: rgba(255, 171, 102, 0.14);
+  --t-watch: rgba(243, 208, 106, 0.13);
+  --t-low: rgba(134, 227, 198, 0.12);
+  --aurora-1: #7cf5c4;
+  --aurora-2: #5fd0ff;
+  --aurora-3: #c59bff;
+  --ins-glass: rgba(10, 16, 54, 0.62);
+  color: var(--ink);
+}
+.ins-frost {
+  color-scheme: light;
+  --surface: #ffffff;
+  --surface-2: #f3f6fb;
+  --ink: #0b1330;
+  --ink-2: #36415f;
+  --ink-3: #55607e;
+  --line: rgba(11, 19, 48, 0.12);
+  --line-2: rgba(11, 19, 48, 0.3);
+  --ice: #1a48c4;
+  --raise: rgba(11, 19, 48, 0.045);
+  --raise-2: rgba(11, 19, 48, 0.09);
+  --paper: #0e1c4f;
+  --paper-hover: #16297a;
+  --paper-ink: #ffffff;
+  --focus: #1a48c4;
+  --c-critical: #b42318;
+  --c-high: #a04600;
+  --c-watch: #735700;
+  --c-low: #0a6a4e;
+  --c-violet: #5a3cc0;
+  --t-critical: rgba(180, 35, 24, 0.09);
+  --t-high: rgba(160, 70, 0, 0.1);
+  --t-watch: rgba(115, 87, 0, 0.1);
+  --t-low: rgba(10, 106, 78, 0.09);
+  --aurora-1: #0f8a67;
+  --aurora-2: #1a6fd1;
+  --aurora-3: #6a45d6;
+  --ins-glass: rgba(255, 255, 255, 0.72);
+  color: var(--ink);
+}
+/* A glass panel before the glass draws, and for good without WebGL 2: frosted CSS in the design's own tint. */
+.ins-glass {
+  position: relative;
+  isolation: isolate;
+  background: var(--ins-glass);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+  box-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 24px 48px -30px rgba(2, 4, 14, 0.7);
+}
+.ins-frost .ins-glass {
+  box-shadow: inset 0 0 0 1px var(--line), inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 18px 40px -28px rgba(20, 34, 80, 0.35);
+}
+.ins-glass[data-glass-ready] {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+/* The frost behind design C: the painting by day, under a wash of snow light. */
+.ins-frost-wash {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 500px at 12% 0%, rgba(167, 205, 255, 0.55), transparent 70%),
+    radial-gradient(700px 480px at 92% 18%, rgba(205, 186, 255, 0.45), transparent 70%),
+    linear-gradient(180deg, rgba(240, 245, 252, 0.84), rgba(236, 242, 250, 0.9));
+}
+/* Slow, once: the lines draw in and the figures rise. Base styles are the end state, so reduced motion and the
+   pause switch simply show the finished chart. */
+@keyframes ins-draw {
+  from { stroke-dashoffset: var(--len, 1200); }
+}
+@keyframes ins-fade {
+  from { opacity: 0; }
+}
+@keyframes ins-grow {
+  from { transform: scaleY(0); }
+}
+@keyframes ins-grow-x {
+  from { transform: scaleX(0); }
+}
+@keyframes ins-drift {
+  50% { transform: translateX(-14px); opacity: 0.75; }
+}
+@keyframes ins-breathe {
+  50% { opacity: 0.55; }
+}
+.ins-draw {
+  stroke-dasharray: var(--len, 1200);
+  animation: ins-draw 2.4s var(--ease) both;
+}
+.ins-fade {
+  animation: ins-fade 1.6s ease both;
+}
+.ins-grow {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: ins-grow 1.2s var(--ease) both;
+}
+.ins-grow-x {
+  transform-origin: left;
+  animation: ins-grow-x 1.8s var(--ease) both;
+}
+.ins-drift {
+  animation: ins-drift 18s ease-in-out infinite;
+}
+.ins-breathe {
+  animation: ins-breathe 9s ease-in-out infinite;
+}
+html[data-still] :is(.ins-draw, .ins-fade, .ins-grow, .ins-grow-x, .ins-drift, .ins-breathe) {
+  animation: none;
+}
+
+/* ---------- The landing's footer: a block of ice in the snow (components/ice-footer.tsx, ICE_GLASS) ---------- */
+/* Light glass, so the words on it are a dark ink and the button is night on ice. Unlayered: it must beat the glass
+   card's own dark fallback utilities. Before the glass draws, and for good without WebGL 2, the same pale ice in CSS. */
+.ice-slab {
+  --ink: #0a1636;
+  --ink-2: #14224a;
+  --ice: #0d2a7a;
+  --focus: #0d2a7a;
+  --paper: #0a1636;
+  --paper-hover: #172a63;
+  --paper-ink: #f4f7ff;
+  color: var(--ink-2);
+  background: rgba(220, 237, 255, 0.7);
+  -webkit-backdrop-filter: blur(10px) saturate(1.15);
+  backdrop-filter: blur(10px) saturate(1.15);
+}
+.ice-footer {
+  position: relative;
+  isolation: isolate;
+  border-radius: 28px;
+  box-shadow: 0 30px 70px -34px rgba(150, 196, 255, 0.6), 0 4px 26px -12px rgba(214, 232, 255, 0.4);
+}
+/* Cold light on the snow under the block. */
+.ice-footer::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 6%;
+  right: 6%;
+  bottom: -34px;
+  height: 70px;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(176, 210, 255, 0.5), rgba(176, 210, 255, 0) 70%);
+  filter: blur(10px);
+}
+/* Snow drifted on the left of the top, over the rim; the right of the top edge stays bare and catches the light. */
+.ice-snow {
+  position: absolute;
+  z-index: 1;
+  top: -26px;
+  left: -6px;
+  width: min(66%, 820px);
+  height: 65px;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 3px rgba(40, 70, 140, 0.28));
+}
+/* The block's thickness: lit on the top and left, cold blue in its right and foot; rime thickening towards the rim. */
+.ice-rime {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    linear-gradient(112deg, transparent 14%, rgba(255, 255, 255, 0.18) 20%, transparent 27%, transparent 66%, rgba(255, 255, 255, 0.1) 70%, transparent 75%),
+    radial-gradient(ellipse 72% 90% at 45% 38%, transparent 58%, rgba(238, 246, 255, 0.2) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 3px 14px -8px rgba(255, 255, 255, 0.9),
+    inset 14px 0 26px -20px rgba(255, 255, 255, 0.7),
+    inset -18px 0 34px -24px rgba(60, 110, 210, 0.5),
+    inset 0 -22px 40px -26px rgba(60, 110, 210, 0.55);
+}
+/* The grain of frost: fine noise, barely there. */
+.ice-rime::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+/* A glint: once in a while a soft band of light crosses the block. Still for reduced motion and the pause switch. */
+.ice-rime::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 22%;
+  opacity: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.22) 50%, rgba(255, 255, 255, 0));
+}
+@keyframes ice-glint {
+  0% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+  4% { opacity: 1; }
+  30% { opacity: 1; }
+  34%, 100% { transform: translateX(560%) skewX(-18deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-still]) .ice-rime::before {
+    animation: ice-glint 14s cubic-bezier(0.45, 0, 0.35, 1) 2s infinite;
+  }
+}
+/* The crack and the trapped air, in the clear core on the right where no words are. */
+.ice-flaw {
+  position: absolute;
+  top: 44%;
+  right: 0;
+  width: min(34%, 300px);
+  height: auto;
+  pointer-events: none;
+}
+@media (max-width: 639px) {
+  .ice-snow {
+    width: 86%;
+  }
+}
+@media (max-width: 1023px) {
+  .ice-flaw {
+    top: 38%;
+    width: 140px;
+    opacity: 0.8;
+  }
+}
+@media (max-width: 639px) {
+  .ice-flaw {
+    display: none;
+  }
+}
+/* Someone ice fishing on the bare right end of the top; the block's edge is y = 60 of the figure's 150. */
+.ice-fisher {
+  position: absolute;
+  z-index: 2;
+  top: -80px;
+  right: 8%;
+  width: 160px;
+  height: 200px;
+  pointer-events: none;
+}
+@media (max-width: 639px) {
+  .ice-fisher {
+    top: -52px;
+    right: 4%;
+    width: 104px;
+    height: 130px;
+  }
+}
+/* On a wide screen the block is wide and mostly bare, so the fisher is larger and the catch reads from the back of a room. */
+@media (min-width: 1024px) {
+  .ice-fisher {
+    top: -110px;
+    width: 220px;
+    height: 275px;
+  }
+}
+@media (min-width: 1280px) {
+  .ice-fisher {
+    top: -140px;
+    width: 280px;
+    height: 350px;
+  }
+}
+/* The foot of the block, where the frost has gathered: the small print stands on it. */
+.ice-sill {
+  background: linear-gradient(180deg, rgba(236, 244, 255, 0.34), rgba(236, 244, 255, 0.62));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 -1px 0 rgba(40, 80, 160, 0.14);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ice-slab {
+    background: rgba(220, 237, 255, 0.96);
+  }
+}

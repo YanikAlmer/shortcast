@@ -1,0 +1,22 @@
+{
+  "//": "Edit by hand; `npm run scan` reads it. Times are seconds. A segment's cues count from its trimmed start. `skip` lists segment ids to leave out (the plan's cut list: 09-yannik-market, two of the credit rows 20 to 23, 11-benni-ask).",
+  "pad": {
+    "lead": 0.1,
+    "tail": 0.15
+  },
+  "music": {
+    "volume": 0.12,
+    "ducked": 0.045
+  },
+  "skip": [],
+  "segments": {
+    "example-segment-id": {
+      "trimStart": null,
+      "trimEnd": null,
+      "volume": 1,
+      "cues": {
+        "exampleCue": null
+      }
+    }
+  }
+}

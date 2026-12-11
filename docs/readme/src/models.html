@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Forecast models</title><link rel="stylesheet" href="base.css">
+<style>
+  .land { bottom: -360px; opacity: 0.85; }
+  .stage { display: grid; grid-template-columns: 1fr 380px; grid-template-rows: auto 1fr; gap: 22px; padding: 44px 48px 48px; }
+  h2 { grid-column: 1 / -1; font-size: 64px; }
+  h2 em { font-style: normal; color: var(--ice); }
+  .table { padding: 10px 28px 18px; }
+  .row { display: grid; grid-template-columns: 330px 1fr; gap: 26px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: center; }
+  .row:last-child { border-bottom: 0; }
+  .name { font-size: 21px; font-weight: 600; line-height: 1.2; }
+  .sub { font-size: 15px; color: var(--ink3); margin-top: 4px; line-height: 1.3; }
+  .test { margin-top: 8px; }
+  .bars { display: grid; grid-template-columns: 1fr; gap: 7px; }
+  .bar { display: grid; grid-template-columns: 215px 1fr 76px; align-items: center; gap: 12px; font-size: 15px; }
+  .bar .who { color: var(--ink2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .track { height: 16px; border-radius: 999px; background: rgba(190, 212, 255, 0.08); overflow: hidden; }
+  .fill { height: 100%; border-radius: 999px; }
+  .m .fill { background: linear-gradient(90deg, #6fd3b4, #86e3c6); }
+  .b .fill { background: rgba(190, 212, 255, 0.35); }
+  .val { font: 700 26px/1 "Big Shoulders", sans-serif; text-align: right; }
+  .m .val { color: var(--low); }
+  .b .val { color: var(--ink3); }
+  .metric { font: 500 12.5px/1.2 "IBM Plex Mono", monospace; color: var(--ice); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+  .side { display: flex; flex-direction: column; gap: 22px; }
+  .card { padding: 24px 26px; }
+  .marks { display: flex; flex-wrap: wrap; gap: 5px; margin: 16px 0 6px; }
+  .marks i { width: 13px; height: 22px; border-radius: 4px; box-shadow: inset 0 0 0 1.5px var(--line2); }
+  .marks i.on { background: var(--watch); box-shadow: none; }
+  .never { font-size: 22px; font-weight: 600; line-height: 1.3; }
+</style></head>
+<body style="--w: 1600px; --h: 910px">
+  <div class="scene"><div class="sky dusk"></div><div class="aurora a2" style="opacity:.3"></div><div class="aurora a3" style="opacity:.3"></div><div class="stars"></div>
+    <img class="land" src="../../../web/public/art/land-night.webp" alt=""><div class="shade"></div></div>
+  <div class="stage">
+    <h2 class="display">Four small models <em>against the simplest baseline</em></h2>
+    <div class="glass table" id="rows"></div>
+    <div class="side">
+      <div class="glass deep card">
+        <p class="cap">Nightly scoreboard, first live week</p>
+        <div style="display:flex; align-items:baseline; gap:12px; margin-top:10px">
+          <span class="figure" style="font-size:96px">16</span><span class="figure" style="font-size:44px; color:var(--ink3)">of 43</span>
+        </div>
+        <div class="marks" id="marks"></div>
+        <p style="margin:8px 0 0; font-size:18px; font-weight:600; line-height:1.3">new shortages in Fimea's file were already on our <span style="color:var(--watch)">High</span> list, a list that holds <span style="color:var(--watch)">1 pack in 10</span></p>
+        <p class="src" style="margin-top:12px">Fimea file of 8 Dec 2026, forecast as of 2 Dec</p>
+      </div>
+      <div class="glass card">
+        <p class="cap">And the language models?</p>
+        <p class="never" style="margin:10px 0 0">They never make a forecast. Claude reads, extracts and explains; the numbers come from these models.</p>
+      </div>
+    </div>
+  </div>
+<script>
+  // value, baseline, max for the bar scale; "lower" = lower is better.
+  const M = [
+    { name: "Shortage radar, Finland", sub: "Which medicines go short in the next 6 weeks. Gradient boosting on register and contagion features.", test: "Rolling-origin backtest, 13 test weeks", metric: "AUC, higher is better", m: 0.71, b: 0.66, base: "Rule: same substance short", max: 1, fmt: (v) => v.toFixed(2) },
+    { name: "Return-date slip", sub: "Will the announced return date hold? Logistic regression on 431 dates read through Keenable.", test: "Cross-validation grouped by substance", metric: "Brier score, lower is better", m: 0.157, b: 0.188, base: "Base rate", max: 0.25, fmt: (v) => v.toFixed(3) },
+    { name: "Illness wave, Finland", sub: "Flu, RSV and COVID cases in the next 2 weeks, from THL's weekly counts.", test: "Walk-forward by season, 2019–2026", metric: "Error of the log ratio, lower is better", m: 0.298, b: 0.451, base: "“No change”", max: 0.6, fmt: (v) => v.toFixed(3) },
+    { name: "Illness wave, Switzerland", sub: "The same model on BAG's flu and COVID counts.", test: "Walk-forward by season, 2019–2026", metric: "Error of the log ratio, lower is better", m: 0.324, b: 0.504, base: "“No change”", max: 0.6, fmt: (v) => v.toFixed(3) },
+    { name: "Early warning, Switzerland", sub: "Weekly top 30 substances likely to get a new BWL shortage report.", test: "Walk-forward", metric: "New report within 6 weeks, higher is better", m: 0.14, b: 0.04, base: "All substances", max: 0.2, fmt: (v) => Math.round(v * 100) + "%" },
+  ];
+  document.getElementById("rows").innerHTML = M.map((x) => `
+    <div class="row">
+      <div><div class="name">${x.name}</div><div class="sub">${x.sub}</div><div class="test"><span class="tag open">${x.test}</span></div></div>
+      <div class="bars"><div class="metric">${x.metric}</div>
+        <div class="bar m"><span class="who">Shortcast</span><span class="track"><span class="fill" style="display:block; width:${(x.m / x.max) * 100}%"></span></span><span class="val">${x.fmt(x.m)}</span></div>
+        <div class="bar b"><span class="who">${x.base}</span><span class="track"><span class="fill" style="display:block; width:${(x.b / x.max) * 100}%"></span></span><span class="val">${x.fmt(x.b)}</span></div>
+      </div>
+    </div>`).join("");
+  document.getElementById("marks").innerHTML = Array.from({ length: 43 }, (_, i) => `<i class="${i < 16 ? "on" : ""}"></i>`).join("");
+</script>
+</body>
+</html>

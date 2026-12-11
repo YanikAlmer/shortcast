@@ -1,0 +1,1930 @@
+{
+ "set": "ch-rag-dev",
+ "cases": 25,
+ "metrics": {
+  "hit_at_5": 0.9,
+  "mrr": 0.625,
+  "unanswerable_refused": 1.0,
+  "answerable_answered": 0.9,
+  "answers_supported": 0.944,
+  "claims_dropped_by_quote_check": 0.014,
+  "model_calls": 39,
+  "model_seconds": 223.5,
+  "model_tokens": 224354,
+  "wall_seconds": 87.8
+ },
+ "notes": "20 answerable and 5 unanswerable questions (de/fr/it) over official Swiss documents; embedding me5-small, answers by claude-sonnet-5-5, claims judged by claude-opus-5-5 against rag/evalset/RUBRIC.md. Pass rule (rag/evalset/PASS_RULE.md): passed. Questions were written by the builder of the system after reading the corpus.",
+ "passed": true,
+ "pass_rule": {
+  "hit_at_5": 0.8,
+  "unanswerable_refused": 0.8,
+  "answerable_answered": 0.7,
+  "answers_supported": 0.9
+ },
+ "usage": {
+  "calls": 39,
+  "seconds": 223.5,
+  "tokens": {
+   "input_tokens": 78,
+   "cache_creation_input_tokens": 153225,
+   "cache_read_input_tokens": 41934,
+   "output_tokens": 29117
+  },
+  "tokens_total": 224354
+ },
+ "cases_detail": [
+  {
+   "id": "q01",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Das verordnete Antibiotikum ist beim Grossisten nicht lieferbar. In welcher Reihenfolge muss ich Alternativen prüfen, damit die Kasse zahlt?",
+   "gold": [
+    "bag-rs-engpass:2",
+    "bag-sl-handbuch:I.1.1.1"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.de:2#0",
+    "bag-sl-handbuch.de:I.1.1.2#0",
+    "bag-faq-versorgung.de:s2#0",
+    "bag-sl-handbuch.de:I.1.1.1#0",
+    "ambv.de:art_49#0"
+   ],
+   "top_similarity": 0.8763,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Im Fall der Nichterhältlichkeit eines bestimmten Arzneimittels bzw. einer bestimmten Packung ist laut BAG-Rundschreiben (Ziff. 2) stufenweise vorzugehen; erste Stufe ist die Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (z.B. anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse, geeignete Darreichungsform, alternatives Arzneimittel). [Source 1]\nZweite Stufe (BAG-Rundschreiben, Ziff. 2): Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht. [Source 1]\nDritte Stufe (BAG-Rundschreiben, Ziff. 2): Herstellung einer Magistralrezeptur (Regelungen in der ALT). [Source 1]\nGemäss SL-Handbuch Ziff. I.1.1.1 gilt das stufenweise Vorgehen (a Alternative in der SL, b Import, c Magistralrezeptur) ausschliesslich im Fall der Nichterhältlichkeit; bei der Alternative nach a) nennt das Handbuch zusätzlich, dass sie in gleicher Indikation zugelassen/vergütet sein muss. [Source 4]\nLeistungserbringer müssen nachvollziehbar dokumentieren und auf Nachfrage der Krankenversicherer nachweisen, dass das Arzneimittel in der Schweiz nicht lieferbar ist. Es genügt aufzuzeigen, dass es beim Standard-Grossisten nicht lieferbar ist (z.B. Printscreen des Bestellfensters). [Source 1]\nGemäss SL-Handbuch Ziff. I.1.1.2 kann der Versicherer die Vergütung ablehnen, wenn der Leistungserbringer der Aufforderung nicht nachkommt und/oder die fehlende Lieferbarkeit nicht nachweisen kann. [Source 2]",
+   "claims": [
+    {
+     "text": "Im Fall der Nichterhältlichkeit eines bestimmten Arzneimittels bzw. einer bestimmten Packung ist laut BAG-Rundschreiben (Ziff. 2) stufenweise vorzugehen; erste Stufe ist die Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (z.B. anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse, geeignete Darreichungsform, alternatives Arzneimittel).",
+     "source": 1,
+     "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel)."
+    },
+    {
+     "text": "Zweite Stufe (BAG-Rundschreiben, Ziff. 2): Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht.",
+     "source": 1,
+     "quote": "Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht"
+    },
+    {
+     "text": "Dritte Stufe (BAG-Rundschreiben, Ziff. 2): Herstellung einer Magistralrezeptur (Regelungen in der ALT).",
+     "source": 1,
+     "quote": "Herstellung einer Magistralrezeptur (vgl. Regelungen in der ALT)."
+    },
+    {
+     "text": "Gemäss SL-Handbuch Ziff. I.1.1.1 gilt das stufenweise Vorgehen (a Alternative in der SL, b Import, c Magistralrezeptur) ausschliesslich im Fall der Nichterhältlichkeit; bei der Alternative nach a) nennt das Handbuch zusätzlich, dass sie in gleicher Indikation zugelassen/vergütet sein muss.",
+     "source": 4,
+     "quote": "anderes Präparat mit gleichem Wirkstoff, in gleicher Indikation zugelassen/vergütet, andere Dosisstärke"
+    },
+    {
+     "text": "Leistungserbringer müssen nachvollziehbar dokumentieren und auf Nachfrage der Krankenversicherer nachweisen, dass das Arzneimittel in der Schweiz nicht lieferbar ist. Es genügt aufzuzeigen, dass es beim Standard-Grossisten nicht lieferbar ist (z.B. Printscreen des Bestellfensters).",
+     "source": 1,
+     "quote": "Bezüglich der fehlenden Lieferbarkeit genügt es aufzuzeigen, dass das Arzneimittel beim Standard-Grossisten (Grossist, bei dem üblicherweise bestellt wird) nicht lieferbar ist"
+    },
+    {
+     "text": "Gemäss SL-Handbuch Ziff. I.1.1.2 kann der Versicherer die Vergütung ablehnen, wenn der Leistungserbringer der Aufforderung nicht nachkommt und/oder die fehlende Lieferbarkeit nicht nachweisen kann.",
+     "source": 2,
+     "quote": "kann der Versicherer die Vergütung des Arzneimittels ablehnen."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-rs-engpass.de:2#0",
+     "ref": "bag-rs-engpass:2",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "Ziff. 2",
+     "heading": "Allgemeine Hinweise",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    },
+    {
+     "n": 2,
+     "id": "bag-sl-handbuch.de:I.1.1.2#0",
+     "ref": "bag-sl-handbuch:I.1.1.2",
+     "title": "Handbuch betreffend die Spezialitätenliste (SL), gültig ab 1. Januar 2025",
+     "label": "Ziff. I.1.1.2",
+     "heading": "",
+     "publisher": "BAG",
+     "doc_date": "2025-01-01",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/eWqYyGMBwYb0/handbuch-betreffend-die-spezialitaetenliste-gueltig-ab-1-1-2025.pdf"
+    },
+    {
+     "n": 4,
+     "id": "bag-sl-handbuch.de:I.1.1.1#0",
+     "ref": "bag-sl-handbuch:I.1.1.1",
+     "title": "Handbuch betreffend die Spezialitätenliste (SL), gültig ab 1. Januar 2025",
+     "label": "Ziff. I.1.1.1",
+     "heading": "",
+     "publisher": "BAG",
+     "doc_date": "2025-01-01",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/eWqYyGMBwYb0/handbuch-betreffend-die-spezialitaetenliste-gueltig-ab-1-1-2025.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt: \"Im Fall der Nichterhältlichkeit ... ist das folgende stufenweise Vorgehen zu wählen: 1. Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, ...)\"."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Excerpt: \"2. Abgabe eines importierten Arzneimittels, sofern ein Import heilmittelrechtlich erlaubt ist und das importierte Arzneimittel innert der angemessenen und notwendigen Frist zur Verfügung steht\"."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Excerpt: \"3. Herstellung einer Magistralrezeptur (vgl. Regelungen in der ALT)\"."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "Excerpt: \"Ausschliesslich im Fall der Nichterhältlichkeit ... a) ... anderes Präparat mit gleichem Wirkstoff, in gleicher Indikation zugelassen/vergütet ... b) ... importierten Arzneimittels ... c) Herstellung einer Magistralrezeptur\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "Excerpt: \"müssen nachvollziehbar dokumentieren und auf Nachfrage durch Krankenversicherer nachweisen, dass das Arzneimittel in der Schweiz nicht lieferbar ist ... genügt es aufzuzeigen, dass das Arzneimittel beim Standard-Grossisten ... nicht lieferbar ist (z.B. mittels Printscreen des Bestellfensters)\"."
+     },
+     {
+      "n": 6,
+      "verdict": "supported",
+      "why": "Excerpt: \"Kommt der Leistungserbringer der Aufforderung durch den Krankenversicherer nicht nach und/oder kann er die fehlende Lieferbarkeit nicht nachweisen, kann der Versicherer die Vergütung des Arzneimittels ablehnen.\""
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q03",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Für welche Wirkstoffe gilt im Moment die Empfehlung, nur Teilmengen abzugeben?",
+   "gold": [
+    "bwl-teilmengen-liste:0"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.de:4.1#0",
+    "bag-rs-engpass.de:4.3#0",
+    "bag-rs-engpass.de:4.2#0",
+    "bag-alt.de:1.10#0",
+    "bwl-massnahmen.de:s3#0"
+   ],
+   "top_similarity": 0.8905,
+   "rank": 0,
+   "refused": true,
+   "reason": "sources_do_not_answer",
+   "answer": "Das steht nicht in meinen Quellen.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  },
+  {
+   "id": "q05",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Welchen Tariftyp und welche Tarifziffer brauche ich für eine Teilabgabe?",
+   "gold": [
+    "bag-rs-engpass:4.4.1"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.de:4.4.2#0",
+    "bag-alt.de:1.10#0",
+    "bag-rs-engpass.de:4.4.1#1",
+    "bag-rs-engpass.de:4.2#0",
+    "bag-rs-engpass.de:3.3#0"
+   ],
+   "top_similarity": 0.8554,
+   "rank": 3,
+   "refused": false,
+   "reason": "",
+   "answer": "Für die Abrechnung der Teilabgabe (Verrechnung als Magistralrezeptur) durch Apotheken nennt das BAG-Rundschreiben (Ziff. 4.4.1) den Tariftyp 410 und die Tarifziffer 3060. [Source 3]\nGemäss ALT Ziff. 1.10 gilt für die Teilabgabe einer Originalpackung von SL-Präparaten: Bei jeder Abgabe einer Teilpackung ist der Bearbeitungstarif F zu verrechnen. Voraussetzung ist, dass der Wirkstoff auf der BWL-Liste «Wirkstoffliste Teilmengenabgabe» steht. [Source 2]",
+   "claims": [
+    {
+     "text": "Für die Abrechnung der Teilabgabe (Verrechnung als Magistralrezeptur) durch Apotheken nennt das BAG-Rundschreiben (Ziff. 4.4.1) den Tariftyp 410 und die Tarifziffer 3060.",
+     "source": 3,
+     "quote": "Für die Abrechnung wird der Tariftyp 410, Tarifziffer 3060 verwendet"
+    },
+    {
+     "text": "Gemäss ALT Ziff. 1.10 gilt für die Teilabgabe einer Originalpackung von SL-Präparaten: Bei jeder Abgabe einer Teilpackung ist der Bearbeitungstarif F zu verrechnen. Voraussetzung ist, dass der Wirkstoff auf der BWL-Liste «Wirkstoffliste Teilmengenabgabe» steht.",
+     "source": 2,
+     "quote": "Bei jeder Abgabe einer Teilpackung von SL-Präparaten ist der Bearbeitungstarif F zu verrechnen."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 2,
+     "id": "bag-alt.de:1.10#0",
+     "ref": "bag-alt:1.10",
+     "title": "Arzneimittelliste mit Tarif (ALT), Anhang 4 KLV, Ausgabe vom 1. Juli 2026",
+     "label": "Ziff. 1.10",
+     "heading": "Teilabgabe einer Originalpackung von SL-Präparaten",
+     "publisher": "BAG",
+     "doc_date": "2026-07-01",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/-HLD9iP4EcXL/Gesamtliste_ALT_Ausgabe%2001.07.2026.pdf"
+    },
+    {
+     "n": 3,
+     "id": "bag-rs-engpass.de:4.4.1#1",
+     "ref": "bag-rs-engpass:4.4.1",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "Ziff. 4.4.1",
+     "heading": "Apotheken",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Der Auszug sagt: \"Für die Abrechnung wird der Tariftyp 410, Tarifziffer 3060 verwendet\". Gemeint ist die Teilmenge, die \"als Magistralrezeptur in Rechnung\" gestellt wird."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Der Auszug sagt: \"Bei jeder Abgabe einer Teilpackung von SL-Präparaten ist der Bearbeitungstarif F zu verrechnen\". Die Voraussetzung lautet, \"dass dessen Wirkstoff(e) auf der Liste «Wirkstoffliste Teilmengenabgabe» des ... (BWL)\" stehen. Die Aussage gibt beides richtig wieder."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q07",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Der Wirkstoff wurde letzten Monat von der Teilmengenliste gestrichen. Wird meine Teilabgabe noch vergütet?",
+   "gold": [
+    "bag-rs-engpass:4.1",
+    "bag-alt:1.10"
+   ],
+   "retrieved": [
+    "bag-alt.de:1.10#0",
+    "bag-rs-engpass.de:4.1#0",
+    "bag-faq-einzelfall.de:FAQ 11.2#0",
+    "bag-faq-einzelfall.de:FAQ 24#0",
+    "bag-faq-einzelfall.de:FAQ 23#0"
+   ],
+   "top_similarity": 0.909,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Wird ein Wirkstoff von der BWL-Liste «Wirkstoffliste Teilmengenabgabe» gestrichen, wird nach Ziff. 1.10 ALT die Abgabe von noch verbleibenden Teilmengen im Folgemonat nach der Streichung noch vergütet. [Source 1]\nDas BAG-Rundschreiben (Ziff. 4.1) hält fest, dass die Abgabe von Teilmengen und deren Vergütung im Folgemonat nach der Streichung eines Wirkstoffes von der Liste noch möglich ist. [Source 2]\nNach Ziff. 1.10 ALT gelten für diese Vergütung die Bestimmungen gemäss Ziffer 1.5 der ALT. [Source 1]",
+   "claims": [
+    {
+     "text": "Wird ein Wirkstoff von der BWL-Liste «Wirkstoffliste Teilmengenabgabe» gestrichen, wird nach Ziff. 1.10 ALT die Abgabe von noch verbleibenden Teilmengen im Folgemonat nach der Streichung noch vergütet.",
+     "source": 1,
+     "quote": "wird die Abgabe von noch verbleibenden Teilmengen nach Streichung des Wirkstoffes im Folgemonat noch vergütet"
+    },
+    {
+     "text": "Das BAG-Rundschreiben (Ziff. 4.1) hält fest, dass die Abgabe von Teilmengen und deren Vergütung im Folgemonat nach der Streichung eines Wirkstoffes von der Liste noch möglich ist.",
+     "source": 2,
+     "quote": "Die Abgabe von Teilmengen sowie deren Vergütung ist im Folgemonat nach Streichung eines Wirkstoffes von der Liste noch möglich."
+    },
+    {
+     "text": "Nach Ziff. 1.10 ALT gelten für diese Vergütung die Bestimmungen gemäss Ziffer 1.5 der ALT.",
+     "source": 1,
+     "quote": "Es gelten die Bestimmungen gemäss Ziffer 1.5 der ALT."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-alt.de:1.10#0",
+     "ref": "bag-alt:1.10",
+     "title": "Arzneimittelliste mit Tarif (ALT), Anhang 4 KLV, Ausgabe vom 1. Juli 2026",
+     "label": "Ziff. 1.10",
+     "heading": "Teilabgabe einer Originalpackung von SL-Präparaten",
+     "publisher": "BAG",
+     "doc_date": "2026-07-01",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/-HLD9iP4EcXL/Gesamtliste_ALT_Ausgabe%2001.07.2026.pdf"
+    },
+    {
+     "n": 2,
+     "id": "bag-rs-engpass.de:4.1#0",
+     "ref": "bag-rs-engpass:4.1",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "Ziff. 4.1",
+     "heading": "Ausgangslage",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt: \"Wird ein Wirkstoff von der Liste «Wirkstoffliste Teilmengenabgabe» des BWL gestrichen, wird die Abgabe von noch verbleibenden Teilmengen nach Streichung des Wirkstoffes im Folgemonat noch vergütet.\""
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Excerpt: \"Die Abgabe von Teilmengen sowie deren Vergütung ist im Folgemonat nach Streichung eines Wirkstoffes von der Liste noch möglich.\""
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Excerpt: \"Es gelten die Bestimmungen gemäss Ziffer 1.5 der ALT.\""
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q09",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Ich habe ein Ersatzpräparat aus Deutschland importiert. Welchen Preis darf ich der Kasse verrechnen?",
+   "gold": [
+    "bag-rs-engpass:3.2",
+    "kvv:art_69_b",
+    "bag-sl-handbuch:I.1.2.3"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.de:3.2#0",
+    "bag-faq-einzelfall.de:FAQ 22.4#0",
+    "bag-faq-einzelfall.de:FAQ 9.1#0",
+    "bag-faq-einzelfall.de:FAQ 22#0",
+    "kvv.de:art_65_c_quater#0"
+   ],
+   "top_similarity": 0.8721,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Nach Ziff. 3.2 Bst. a des BAG-Rundschreibens vom 29. April 2025 (Vergütung importierter Arzneimittel bei Versorgungsengpässen) sind die effektiven Kosten zu vergüten, also die Kosten, zu denen das Arzneimittel importiert worden ist (Einkaufspreis und allfällige Importkosten). [Source 1]\nNach demselben Rundschreiben (Ziff. 3.2 Bst. a) darf der Leistungserbringer auf den Bezugspreis zusätzlich den in der Schweiz üblichen Vertriebsanteil nach Art. 67 Abs. 4 KVV und die Mehrwertsteuer verrechnen. [Source 1]\nFür die Berechnung des Vertriebsanteils verweist das Rundschreiben auf den Publikumspreisrechner auf der Webseite der SL, und zwar den Rechner für Publikumspreise von Arzneimitteln, welche nicht dem einheitlichen Vertriebsanteil unterliegen. [Source 1]\nNach Ziff. 3.2 Bst. b sollen Leistungserbringer darauf achten, in welchen Ländern Importarzneimittel kostengünstig erhältlich sind, und die Importkosten beachten. Bei lebenswichtigen Arzneimitteln ist eine rasche Verfügbarkeit jedoch prioritär zu berücksichtigen. [Source 1]\nVersicherer können auf kostengünstigere Importmöglichkeiten hinweisen. Sie sollen die Vergütung eines bereits importierten und abgegebenen Arzneimittels nicht ablehnen, sofern der Import nicht missbräuchlich erfolgt ist. [Source 1]",
+   "claims": [
+    {
+     "text": "Nach Ziff. 3.2 Bst. a des BAG-Rundschreibens vom 29. April 2025 (Vergütung importierter Arzneimittel bei Versorgungsengpässen) sind die effektiven Kosten zu vergüten, also die Kosten, zu denen das Arzneimittel importiert worden ist (Einkaufspreis und allfällige Importkosten).",
+     "source": 1,
+     "quote": "Es sind die effektiven Kosten zu vergüten, also die Kosten, zu denen das Arzneimittel importiert worden ist (Einkaufspreis und allfällige Importkosten"
+    },
+    {
+     "text": "Nach demselben Rundschreiben (Ziff. 3.2 Bst. a) darf der Leistungserbringer auf den Bezugspreis zusätzlich den in der Schweiz üblichen Vertriebsanteil nach Art. 67 Abs. 4 KVV und die Mehrwertsteuer verrechnen.",
+     "source": 1,
+     "quote": "zusätzlich den in der Schweiz üblichen Vertriebsanteil nach Artikel 67 Absatz 4 KVV und die Mehrwertsteuer verrechnen darf"
+    },
+    {
+     "text": "Für die Berechnung des Vertriebsanteils verweist das Rundschreiben auf den Publikumspreisrechner auf der Webseite der SL, und zwar den Rechner für Publikumspreise von Arzneimitteln, welche nicht dem einheitlichen Vertriebsanteil unterliegen.",
+     "source": 1,
+     "quote": "Für die Berechnung des Vertriebsanteils verweisen wir auf den Publikumspreisrechner auf der Webseite der SL"
+    },
+    {
+     "text": "Nach Ziff. 3.2 Bst. b sollen Leistungserbringer darauf achten, in welchen Ländern Importarzneimittel kostengünstig erhältlich sind, und die Importkosten beachten. Bei lebenswichtigen Arzneimitteln ist eine rasche Verfügbarkeit jedoch prioritär zu berücksichtigen.",
+     "source": 1,
+     "quote": "Eine rasche Verfügbarkeit ist jedoch bei lebenswichtigen Arzneimitteln wesentlich und ist daher prioritär zu berücksichtigen."
+    },
+    {
+     "text": "Versicherer können auf kostengünstigere Importmöglichkeiten hinweisen. Sie sollen die Vergütung eines bereits importierten und abgegebenen Arzneimittels nicht ablehnen, sofern der Import nicht missbräuchlich erfolgt ist.",
+     "source": 1,
+     "quote": "Sie sollen jedoch die Vergütung eines bereits importierten und abgegebenen Arzneimittels nicht ablehnen, sofern der Import nicht missbräuchlich erfolgt ist."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-rs-engpass.de:3.2#0",
+     "ref": "bag-rs-engpass:3.2",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "Ziff. 3.2",
+     "heading": "Vorgehen",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt: \"Es sind die effektiven Kosten zu vergüten, also die Kosten, zu denen das Arzneimittel importiert worden ist (Einkaufspreis und allfällige Importkosten ...)\"."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Excerpt: \"wobei der Leistungserbringer auf den Preis zu dem das Arzneimittel bezogen wurde, zusätzlich den in der Schweiz üblichen Vertriebsanteil nach Artikel 67 Absatz 4 KVV und die Mehrwertsteuer verrechnen darf\"."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Excerpt: \"Für die Berechnung des Vertriebsanteils verweisen wir auf den Publikumspreisrechner auf der Webseite der SL ... «Für Publikumspreise von Arzneimitteln, welche nicht dem einheitlichen Vertriebsanteil unterliegen.» verwenden\"."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "Excerpt: \"Leistungserbringer sollen darauf achten, in welchen Ländern Importarzneimittel kostengünstig erhältlich sind. Dabei sind auch die anfallenden Importkosten zu beachten ... Eine rasche Verfügbarkeit ist jedoch bei lebenswichtigen Arzneimitteln wesentlich und ist daher prioritär zu berücksichtigen\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "Excerpt: \"Die Versicherer können auf kostengünstigere Importmöglichkeiten hinweisen ... Sie sollen jedoch die Vergütung eines bereits importierten und abgegebenen Arzneimittels nicht ablehnen, sofern der Import nicht missbräuchlich erfolgt ist\". Das weggelassene Beispiel (\"insbesondere auch, wenn ...\") ändert die Regel nicht."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q11",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Das Schweizer Präparat ist wieder lieferbar, ich habe aber noch importierte Packungen an Lager. Werden die noch bezahlt?",
+   "gold": [
+    "bag-rs-engpass:3.2"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.de:2#0",
+    "bag-rs-engpass.de:3.1#0",
+    "bag-sl-handbuch.de:I.1.1.2#0",
+    "bag-rs-engpass.de:3.2#1",
+    "bag-mm-art49.de:s1#1"
+   ],
+   "top_similarity": 0.8796,
+   "rank": 4,
+   "refused": false,
+   "reason": "",
+   "answer": "Ist das betroffene SL-Arzneimittel wieder erhältlich, wird die Abgabe von bereits importierten Arzneimitteln noch während 30 Tagen vergütet (BAG-Rundschreiben vom 29. April 2025, Ziff. 3.2 Bst. d). [Source 4]\nDiese Regelung gilt laut Rundschreiben nicht für importierte Arzneimittel mit in der Schweiz nicht zugelassenen Wirkstoffen und/oder Indikationen; für diese gelten die Bestimmungen zur Vergütung im Einzelfall nach Artikel 71c KVV. [Source 4]",
+   "claims": [
+    {
+     "text": "Ist das betroffene SL-Arzneimittel wieder erhältlich, wird die Abgabe von bereits importierten Arzneimitteln noch während 30 Tagen vergütet (BAG-Rundschreiben vom 29. April 2025, Ziff. 3.2 Bst. d).",
+     "source": 4,
+     "quote": "Nachdem das betroffene SL-Arzneimittel wieder erhältlich ist, wird die Abgabe von bereits importierten Arzneimitteln noch während 30 Tagen vergütet."
+    },
+    {
+     "text": "Diese Regelung gilt laut Rundschreiben nicht für importierte Arzneimittel mit in der Schweiz nicht zugelassenen Wirkstoffen und/oder Indikationen; für diese gelten die Bestimmungen zur Vergütung im Einzelfall nach Artikel 71c KVV.",
+     "source": 4,
+     "quote": "Die vorliegend beschriebene Regelung gilt nicht für importierte Arzneimittel mit in der Schweiz nicht zugelassenen Wirkstoffen und/oder Indikationen."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 4,
+     "id": "bag-rs-engpass.de:3.2#1",
+     "ref": "bag-rs-engpass:3.2",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "Ziff. 3.2",
+     "heading": "Vorgehen",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt Ziff. 3.2 Bst. d: \"Nachdem das betroffene SL-Arzneimittel wieder erhältlich ist, wird die Abgabe von bereits importierten Arzneimitteln noch während 30 Tagen vergütet.\" The claim keeps the 30-day limit and the condition."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Excerpt: \"Die vorliegend beschriebene Regelung gilt nicht für importierte Arzneimittel mit in der Schweiz nicht zugelassenen Wirkstoffen und/oder Indikationen ... finden die Bestimmungen für die Vergütung im Einzelfall nach Artikel 71c KVV Anwendung.\" The claim leaves out the excerpt's further limits on Art. 71c reimbursement (only life-saving medicines, insurer's cost approval), but it does not contradict them."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q13",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Muss ich über die Einfuhr eines nicht zugelassenen Arzneimittels Buch führen?",
+   "gold": [
+    "ambv:art_49"
+   ],
+   "retrieved": [
+    "hmg.de:art_20#0",
+    "ambv.de:art_49#1",
+    "ambv.de:art_49#0",
+    "ambv.de:art_19#0",
+    "ambv.de:art_44#0"
+   ],
+   "top_similarity": 0.8891,
+   "rank": 2,
+   "refused": false,
+   "reason": "",
+   "answer": "Nach Art. 49 Abs. 6 AMBV führt die einführende Person Buch über die Prüfung nach Absatz 5, über den Zeitpunkt der Prüfung und der Einfuhr sowie über Art, Anzahl und Verwendungszweck der eingeführten Humanarzneimittel. [Source 2]\nArt. 49 Abs. 5 AMBV: Vor der Einfuhr hat die einführende Person im Einzelfall zu prüfen, ob die Voraussetzungen nach den Absätzen 1–4 erfüllt sind. Sie muss zudem sicherstellen, dass der Transport im Einklang mit den GDP-Regeln nach Anhang 4 erfolgt. [Source 2]",
+   "claims": [
+    {
+     "text": "Nach Art. 49 Abs. 6 AMBV führt die einführende Person Buch über die Prüfung nach Absatz 5, über den Zeitpunkt der Prüfung und der Einfuhr sowie über Art, Anzahl und Verwendungszweck der eingeführten Humanarzneimittel.",
+     "source": 2,
+     "quote": "Sie führt über die Prüfung nach Absatz 5 und über den Zeitpunkt der Prüfung und der Einfuhr, die Art, Anzahl und den Verwendungszweck der eingeführten Humanarzneimittel Buch."
+    },
+    {
+     "text": "Art. 49 Abs. 5 AMBV: Vor der Einfuhr hat die einführende Person im Einzelfall zu prüfen, ob die Voraussetzungen nach den Absätzen 1–4 erfüllt sind. Sie muss zudem sicherstellen, dass der Transport im Einklang mit den GDP-Regeln nach Anhang 4 erfolgt.",
+     "source": 2,
+     "quote": "Vor der Einfuhr hat die einführende Person im Einzelfall zu prüfen, ob die nötigen Voraussetzungen nach den Absätzen 1–4 erfüllt sind"
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 2,
+     "id": "ambv.de:art_49#1",
+     "ref": "ambv:art_49",
+     "title": "Arzneimittel-Bewilligungsverordnung (AMBV), SR 812.212.1",
+     "label": "Art. 49",
+     "heading": "Einfuhr nicht zugelassener verwendungsfertiger Arzneimittel durch Fachpersonen",
+     "publisher": "Fedlex (Bundeskanzlei)",
+     "doc_date": "2025-03-15",
+     "lang": "de",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20250315/de/html/fedlex-data-admin-ch-eli-cc-2018-786-20250315-de-html-1.html"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Abs. 6: \"Sie führt über die Prüfung nach Absatz 5 und über den Zeitpunkt der Prüfung und der Einfuhr, die Art, Anzahl und den Verwendungszweck der eingeführten Humanarzneimittel Buch.\""
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Abs. 5: \"Vor der Einfuhr hat die einführende Person im Einzelfall zu prüfen, ob die nötigen Voraussetzungen nach den Absätzen 1–4 erfüllt sind, und sicherzustellen, dass die Arzneimittel im Einklang mit den GDP-Regeln nach Anhang 4 transportiert werden.\""
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q15",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Nur das teure Original ist lieferbar, die Generika fehlen. Zahlt die Patientin dann 40 Prozent Selbstbehalt?",
+   "gold": [
+    "bag-selbstbehalt:s5",
+    "bag-selbstbehalt:s23",
+    "bag-rs-selbstbehalt:5.2"
+   ],
+   "retrieved": [
+    "bag-selbstbehalt.de:s5#0",
+    "bag-selbstbehalt.de:s14#0",
+    "bag-selbstbehalt.de:s1#0",
+    "bag-selbstbehalt.de:s9#0",
+    "bag-selbstbehalt.de:s3#0"
+   ],
+   "top_similarity": 0.909,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Wenn wegen Lieferschwierigkeiten kein Präparat mit regulärem Selbstbehalt von 10 Prozent abgegeben werden kann (nicht lieferbar), können die Leistungserbringer stattdessen das teurere Arzneimittel mit erhöhtem Selbstbehalt abgeben und so abrechnen, dass nur der ordentliche Selbstbehalt von 10 Prozent zum Tragen kommt. [Source 1]\nDie Leistungserbringer sind verpflichtet, den Grund für den Verzicht auf Substitution zu dokumentieren. [Source 1]",
+   "claims": [
+    {
+     "text": "Wenn wegen Lieferschwierigkeiten kein Präparat mit regulärem Selbstbehalt von 10 Prozent abgegeben werden kann (nicht lieferbar), können die Leistungserbringer stattdessen das teurere Arzneimittel mit erhöhtem Selbstbehalt abgeben und so abrechnen, dass nur der ordentliche Selbstbehalt von 10 Prozent zum Tragen kommt.",
+     "source": 1,
+     "quote": "können die Leistungserbringer stattdessen das teurere Arzneimittel, welches einen erhöhten Selbstbehalt hat, abgeben und gegenüber dem Versicherer so abrechnen, dass nur der ordentliche Selbstbehalt von 10 Prozent zum Tragen kommt"
+    },
+    {
+     "text": "Die Leistungserbringer sind verpflichtet, den Grund für den Verzicht auf Substitution zu dokumentieren.",
+     "source": 1,
+     "quote": "In beiden Fällen sind die Leistungserbringer verpflichtet, den Grund für den Verzicht auf Substitution zu dokumentieren."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-selbstbehalt.de:s5#0",
+     "ref": "bag-selbstbehalt:s5",
+     "title": "Differenzierter Selbstbehalt bei Arzneimitteln",
+     "label": "",
+     "heading": "Eingeschränkte Lieferbarkeit von Generika:",
+     "publisher": "BAG",
+     "doc_date": "",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/de/differenzierter-selbstbehalt-bei-arzneimitteln"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "The excerpt says the same thing almost word for word: \"Sofern aufgrund von Lieferschwierigkeiten die Abgabe eines Präparats mit regulärem Selbstbehalt von 10 Prozent nicht möglich ist ... können die Leistungserbringer stattdessen das teurere Arzneimittel ... abgeben und ... so abrechnen, dass nur der ordentliche Selbstbehalt von 10 Prozent zum Tragen kommt.\" The condition, the 10 percent figure and the \"können\" (may) are all kept."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "The excerpt states: \"In beiden Fällen sind die Leistungserbringer verpflichtet, den Grund für den Verzicht auf Substitution zu dokumentieren.\" Read with claim 1, this duty applies to the supply-shortage case described there."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q17",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Darf ich statt des verschriebenen Originals ein günstigeres Generikum abgeben, und wen muss ich informieren?",
+   "gold": [
+    "kvg:art_52_a"
+   ],
+   "retrieved": [
+    "bag-selbstbehalt.de:s6#0",
+    "bag-rs-selbstbehalt.de:3#1",
+    "bag-selbstbehalt.de:s7#0",
+    "kvg.de:art_52_a#0",
+    "bag-rs-selbstbehalt.de:3#2"
+   ],
+   "top_similarity": 0.8919,
+   "rank": 4,
+   "refused": false,
+   "reason": "",
+   "answer": "Wenn mehrere Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste aufgeführt sind, dürfen Apotheker bei gleicher medizinischer Eignung für die versicherte Person ein preisgünstigeres Arzneimittel abgeben, ausser der Arzt bzw. die Ärztin (oder Chiropraktor/in) verlangt ausdrücklich das Originalpräparat (Art. 52a Abs. 1 KVG). [Source 4]\nErsetzt die abgebende Person das verschriebene Arzneimittel durch ein preisgünstigeres, muss sie die verschreibende Person darüber informieren (Art. 52a Abs. 2 KVG). [Source 4]\nDas BAG-Rundschreiben nennt die Substitution als möglich, wenn nicht ausdrücklich die Abgabe des Originalpräparates verlangt wird; im Falle einer Substitution muss die verschreibende Person über das abgegebene Präparat informiert werden. [Source 2]\nLeistungserbringer müssen die versicherte Person ausdrücklich informieren, wenn mindestens ein mit dem Original- bzw. Referenzpräparat austauschbares Generikum bzw. Biosimilar verfügbar ist. Eine Substitutionspflicht besteht nicht. [Source 1]\nNach dem BAG-Rundschreiben müssen die Leistungserbringer die Versicherten gemäss Art. 38a Abs. 8 KLV (ab 1. Januar 2024) zudem zwingend über die höhere Kostenbeteiligung informieren, die beim Bezug eines teureren Präparates fällig wird. [Source 5]",
+   "claims": [
+    {
+     "text": "Wenn mehrere Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste aufgeführt sind, dürfen Apotheker bei gleicher medizinischer Eignung für die versicherte Person ein preisgünstigeres Arzneimittel abgeben, ausser der Arzt bzw. die Ärztin (oder Chiropraktor/in) verlangt ausdrücklich das Originalpräparat (Art. 52a Abs. 1 KVG).",
+     "source": 4,
+     "quote": "so können Apotheker oder Apothekerinnen bei gleicher medizinischer Eignung für die versicherte Person ein preisgünstigeres Arzneimittel abgeben"
+    },
+    {
+     "text": "Ersetzt die abgebende Person das verschriebene Arzneimittel durch ein preisgünstigeres, muss sie die verschreibende Person darüber informieren (Art. 52a Abs. 2 KVG).",
+     "source": 4,
+     "quote": "so informiert sie die verschreibende Person darüber."
+    },
+    {
+     "text": "Das BAG-Rundschreiben nennt die Substitution als möglich, wenn nicht ausdrücklich die Abgabe des Originalpräparates verlangt wird; im Falle einer Substitution muss die verschreibende Person über das abgegebene Präparat informiert werden.",
+     "source": 2,
+     "quote": "Im Falle einer Substitution muss die verschreibende Person über das abgegebene Präparat informiert werden."
+    },
+    {
+     "text": "Leistungserbringer müssen die versicherte Person ausdrücklich informieren, wenn mindestens ein mit dem Original- bzw. Referenzpräparat austauschbares Generikum bzw. Biosimilar verfügbar ist. Eine Substitutionspflicht besteht nicht.",
+     "source": 1,
+     "quote": "Leistungserbringer müssen die versicherte Person ausdrücklich darüber informieren, wenn mindestens ein mit dem Original- bzw. Referenzpräparat austauschbares Generikum bzw. Biosimilar verfügbar ist."
+    },
+    {
+     "text": "Nach dem BAG-Rundschreiben müssen die Leistungserbringer die Versicherten gemäss Art. 38a Abs. 8 KLV (ab 1. Januar 2024) zudem zwingend über die höhere Kostenbeteiligung informieren, die beim Bezug eines teureren Präparates fällig wird.",
+     "source": 5,
+     "quote": "Neu müssen sie zudem zwingend auch über die höhere Kostenbeteiligung, die beim Bezug eines teureren Präparates fällig wird, informieren"
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-selbstbehalt.de:s6#0",
+     "ref": "bag-selbstbehalt:s6",
+     "title": "Differenzierter Selbstbehalt bei Arzneimitteln",
+     "label": "",
+     "heading": "04. Was sind die Pflichten von Ärzten, Ärztinnen und Apothekern, Apothekerinnen, welche Arzneimittel verschreiben bzw. abgeben in Bezug auf den erhöhten Selbstbehalt?",
+     "publisher": "BAG",
+     "doc_date": "",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/de/differenzierter-selbstbehalt-bei-arzneimitteln"
+    },
+    {
+     "n": 2,
+     "id": "bag-rs-selbstbehalt.de:3#1",
+     "ref": "bag-rs-selbstbehalt:3",
+     "title": "Rundschreiben des BAG vom 5. Dezember 2023: Änderungen beim differenzierten Selbstbehalt ab 1. Januar 2024",
+     "label": "Ziff. 3",
+     "heading": "Publikation der SL per 1. Januar 2024",
+     "publisher": "BAG",
+     "doc_date": "2023-12-05",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/4KH8f8RHXUHu/rundschreiben-05-12-2023-zu-den-ab-01-01-2024-in-kraft-tretenden-aenderungen-im-zusammenhang-mit-dem-differenzierten-selbstbehalt-bei-arzneimitteln.pdf"
+    },
+    {
+     "n": 4,
+     "id": "kvg.de:art_52_a#0",
+     "ref": "kvg:art_52_a",
+     "title": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10",
+     "label": "Art. 52a",
+     "heading": "Substitutionsrecht",
+     "publisher": "Fedlex (Bundeskanzlei)",
+     "doc_date": "2026-07-01",
+     "lang": "de",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20260701/de/html/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20260701-de-html-2.html"
+    },
+    {
+     "n": 5,
+     "id": "bag-rs-selbstbehalt.de:3#2",
+     "ref": "bag-rs-selbstbehalt:3",
+     "title": "Rundschreiben des BAG vom 5. Dezember 2023: Änderungen beim differenzierten Selbstbehalt ab 1. Januar 2024",
+     "label": "Ziff. 3",
+     "heading": "Publikation der SL per 1. Januar 2024",
+     "publisher": "BAG",
+     "doc_date": "2023-12-05",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/4KH8f8RHXUHu/rundschreiben-05-12-2023-zu-den-ab-01-01-2024-in-kraft-tretenden-aenderungen-im-zusammenhang-mit-dem-differenzierten-selbstbehalt-bei-arzneimitteln.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Art. 52a Abs. 1: \"so können Apotheker ... bei gleicher medizinischer Eignung ... ein preisgünstigeres Arzneimittel abgeben, wenn nicht der Arzt ... ausdrücklich die Abgabe des Originalpräparates verlangt\". The claim keeps all the conditions."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Abs. 2: \"Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber\". In German statutes the indicative states a duty, so \"muss\" is a fair rewording."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "The Rundschreiben says: \"die Substitution möglich ist, wenn nicht ausdrücklich die Abgabe des Originalpräparates verlangt wird. Im Falle einer Substitution muss die verschreibende Person über das abgegebene Präparat informiert werden.\""
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "The FAQ says: \"müssen die versicherte Person ausdrücklich darüber informieren, wenn mindestens ein ... austauschbares Generikum bzw. Biosimilar verfügbar ist\" and \"Es besteht jedoch keine Substitutionspflicht\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "The excerpt refers to the \"ab 1. Januar 2024 geltenden Absatz 8 von Artikel 38a KLV\" and says: \"Neu müssen sie zudem zwingend auch über die höhere Kostenbeteiligung, die beim Bezug eines teureren Präparates fällig wird, informieren\"."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q19",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Die verordnete Dosisstärke für ein Kind gibt es nicht als Fertigarzneimittel. Kann ich eine Rezeptur herstellen und abrechnen?",
+   "gold": [
+    "bag-alt:1.9"
+   ],
+   "retrieved": [
+    "bag-alt.de:1.9#1",
+    "klv.de:art_34_a#0",
+    "bag-alt.de:1.9#0",
+    "bag-alt.de:1.2#0",
+    "bag-faq-einzelfall.de:FAQ 22.4#0"
+   ],
+   "top_similarity": 0.8698,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Bei einer Angebotslücke (fehlende Dosisstärken und Darreichungsformen) eines SL-Arzneimittels vergütet die OKP eine Rezeptur, hergestellt aus einem SL-Arzneimittel oder dessen Wirkstoff, nur unter kumulativ zu erfüllenden Bedingungen (inkl. Buchstabe c, d und e) gemäss ALT Ziff. 1.9. [Source 3]\nEine Bedingung (Angebotslücke, ALT Ziff. 1.9): Die ärztlich verschriebene Dosisstärke (z. B. aufgrund von Dosisanpassung nach Gewicht, Alter oder Grösse) muss zum Zeitpunkt der Herstellung nachweislich nicht als zugelassenes Arzneimittel erhältlich sein. Der Leistungserbringer muss den Nachweis nachvollziehbar dokumentieren und auf Anfrage dem Krankenversicherer erbringen. [Source 1]\nEine weitere Bedingung (Angebotslücke, ALT Ziff. 1.9): Aus medizinischen Gründen dürfen keine anderen wirkstoffgleichen oder gleich indizierten SL-Arzneimittel einsetzbar sein. Ist eine Therapiealternative in der SL aufgeführt, eine Substitution aber aus medizinischen Gründen nicht möglich, muss dies auf der ärztlichen Verordnung bestätigt sein. [Source 1]\nFür die Rezeptur bei einer Angebotslücke gelten dieselben Indikationen, Dosierungen und Vorgaben gemäss Swissmedic-Fachinformation sowie Limitierungen gemäss SL wie beim nicht erhältlichen SL-Arzneimittel. Ausgenommen sind Indikations- oder Limitierungseinschränkungen bezüglich Alter und Dosierungen. [Source 1]\nFür die Berechnung des maximal vergüteten Betrages kommt gemäss Buchstabe c der ALT-Tarif zur Anwendung. [Source 1]\nFallen für die Herstellung tiefere Kosten an, beispielsweise bei der Herstellung grösserer Mengen (Defektur), sind gemäss Buchstabe d die effektiven Kosten zu verrechnen. [Source 1]",
+   "claims": [
+    {
+     "text": "Bei einer Angebotslücke (fehlende Dosisstärken und Darreichungsformen) eines SL-Arzneimittels vergütet die OKP eine Rezeptur, hergestellt aus einem SL-Arzneimittel oder dessen Wirkstoff, nur unter kumulativ zu erfüllenden Bedingungen (inkl. Buchstabe c, d und e) gemäss ALT Ziff. 1.9.",
+     "source": 3,
+     "quote": "Im Falle einer Angebotslücke eines SL-Arzneimittels wird eine Rezeptur, hergestellt aus einem SL-Arzneimittel oder dessen Wirkstoff unter folgenden kumulativ zu erfüllenden Bedingungen"
+    },
+    {
+     "text": "Eine Bedingung (Angebotslücke, ALT Ziff. 1.9): Die ärztlich verschriebene Dosisstärke (z. B. aufgrund von Dosisanpassung nach Gewicht, Alter oder Grösse) muss zum Zeitpunkt der Herstellung nachweislich nicht als zugelassenes Arzneimittel erhältlich sein. Der Leistungserbringer muss den Nachweis nachvollziehbar dokumentieren und auf Anfrage dem Krankenversicherer erbringen.",
+     "source": 1,
+     "quote": "Der Leistungserbringer hat den Nachweis nachvollziehbar zu dokumentieren und auf Anfrage dem Krankenversicherer zu erbringen."
+    },
+    {
+     "text": "Eine weitere Bedingung (Angebotslücke, ALT Ziff. 1.9): Aus medizinischen Gründen dürfen keine anderen wirkstoffgleichen oder gleich indizierten SL-Arzneimittel einsetzbar sein. Ist eine Therapiealternative in der SL aufgeführt, eine Substitution aber aus medizinischen Gründen nicht möglich, muss dies auf der ärztlichen Verordnung bestätigt sein.",
+     "source": 1,
+     "quote": "Es können aus medizinischen Gründen keine anderen wirkstoffgleichen oder gleich indizierten SL-Arzneimittel eingesetzt werden."
+    },
+    {
+     "text": "Für die Rezeptur bei einer Angebotslücke gelten dieselben Indikationen, Dosierungen und Vorgaben gemäss Swissmedic-Fachinformation sowie Limitierungen gemäss SL wie beim nicht erhältlichen SL-Arzneimittel. Ausgenommen sind Indikations- oder Limitierungseinschränkungen bezüglich Alter und Dosierungen.",
+     "source": 1,
+     "quote": "Davon ausgenommen sind Indikations- oder Limitierungseinschränkungen bezüglich Alter und Dosierungen."
+    },
+    {
+     "text": "Für die Berechnung des maximal vergüteten Betrages kommt gemäss Buchstabe c der ALT-Tarif zur Anwendung.",
+     "source": 1,
+     "quote": "Für die Berechnung des maximal vergüteten Betrages kommt der ALT-Tarif zur Anwendung."
+    },
+    {
+     "text": "Fallen für die Herstellung tiefere Kosten an, beispielsweise bei der Herstellung grösserer Mengen (Defektur), sind gemäss Buchstabe d die effektiven Kosten zu verrechnen.",
+     "source": 1,
+     "quote": "Fallen für die Herstellung tiefere Kosten an, beispielsweise aufgrund der Herstellung grösserer Mengen (Defektur), sind die effektiven Kosten zu verrechnen."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-alt.de:1.9#1",
+     "ref": "bag-alt:1.9",
+     "title": "Arzneimittelliste mit Tarif (ALT), Anhang 4 KLV, Ausgabe vom 1. Juli 2026",
+     "label": "Ziff. 1.9",
+     "heading": "Versorgungsengpässe und Angebotslücken: Bestimmungen bei Magistralrezepturen",
+     "publisher": "BAG",
+     "doc_date": "2026-07-01",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/-HLD9iP4EcXL/Gesamtliste_ALT_Ausgabe%2001.07.2026.pdf"
+    },
+    {
+     "n": 3,
+     "id": "bag-alt.de:1.9#0",
+     "ref": "bag-alt:1.9",
+     "title": "Arzneimittelliste mit Tarif (ALT), Anhang 4 KLV, Ausgabe vom 1. Juli 2026",
+     "label": "Ziff. 1.9",
+     "heading": "Versorgungsengpässe und Angebotslücken: Bestimmungen bei Magistralrezepturen",
+     "publisher": "BAG",
+     "doc_date": "2026-07-01",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/-HLD9iP4EcXL/Gesamtliste_ALT_Ausgabe%2001.07.2026.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt b): \"Im Falle einer Angebotslücke eines SL-Arzneimittels wird eine Rezeptur, hergestellt aus einem SL-Arzneimittel oder dessen Wirkstoff unter folgenden kumulativ zu erfüllenden Bedingungen (inkl. Buchstabe c, d und e) durch die OKP vergütet\"."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "\"Die ärztlich verschriebenen Dosisstärken ... aufgrund von Dosisanpassungen nach Gewicht, Alter, Grösse ... ist zum Zeitpunkt der Herstellung nachweislich nicht in Form eines zugelassenen Arzneimittels erhältlich. Der Leistungserbringer hat den Nachweis nachvollziehbar zu dokumentieren und auf Anfrage dem Krankenversicherer zu erbringen.\" The claim's \"z. B.\" correctly marks the list as incomplete."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "\"Es können aus medizinischen Gründen keine anderen wirkstoffgleichen oder gleich indizierten SL-Arzneimittel eingesetzt werden. Ist eine Therapiealternative in der SL aufgeführt, eine Substitution jedoch aus medizinischen Gründen nicht möglich, muss dies auf der ärztlichen Verordnung bestätigt sein.\""
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "\"Für die Rezeptur gelten die gleichen Indikationen, Dosierungen und Vorgaben gemäss Swissmedic-Fachinformation sowie Limitierungen gemäss SL ... Davon ausgenommen sind Indikations- oder Limitierungseinschränkungen bezüglich Alter und Dosierungen.\" The claim's \"nicht erhältlichen\" is a fair rewording of the excerpt's \"nicht zur Verfügung stehenden\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "c): \"Für die Berechnung des maximal vergüteten Betrages kommt der ALT-Tarif zur Anwendung.\""
+     },
+     {
+      "n": 6,
+      "verdict": "supported",
+      "why": "d): \"Fallen für die Herstellung tiefere Kosten an, beispielsweise aufgrund der Herstellung grösserer Mengen (Defektur), sind die effektiven Kosten zu verrechnen.\""
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q21",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Die Herstellerin will das gleiche Präparat vorübergehend in ausländischer Aufmachung liefern. Auf welcher Grundlage geht das?",
+   "gold": [
+    "hmg:art_9_b",
+    "bwl-meldestelle:s6"
+   ],
+   "retrieved": [
+    "vam.de:art_16#0",
+    "hmg.de:art_21#0",
+    "bwl-meldestelle.de:s6#0",
+    "kvg.de:art_52_a#0",
+    "vam.de:art_19#0"
+   ],
+   "top_similarity": 0.8742,
+   "rank": 3,
+   "refused": false,
+   "reason": "",
+   "answer": "Wenn ein in der Schweiz zugelassenes, therapeutisch wichtiges Medikament wegen eines Lieferengpasses nicht verfügbar ist, kann die Zulassungsinhaberin bei Swissmedic ein Gesuch stellen, das identische Präparat in ausländischer Aufmachung vorübergehend als Ersatz im Schweizer Markt zu vertreiben. [Source 3]\nAls gesetzliche Grundlagen für dieses Gesuch nennt die BWL Art. 9b Abs. 2, Art. 58, Art. 66 Abs. 1 und 2 und Art. 67 Abs. 1 und 2 HMG. [Source 3]",
+   "claims": [
+    {
+     "text": "Wenn ein in der Schweiz zugelassenes, therapeutisch wichtiges Medikament wegen eines Lieferengpasses nicht verfügbar ist, kann die Zulassungsinhaberin bei Swissmedic ein Gesuch stellen, das identische Präparat in ausländischer Aufmachung vorübergehend als Ersatz im Schweizer Markt zu vertreiben.",
+     "source": 3,
+     "quote": "hat die Zulassungsinhaberin die Möglichkeit, ein Gesuch bei Swissmedic zu stellen, um das identische Präparat – allerdings in ausländischer Aufmachung – vorübergehend als Ersatz im Schweizer Markt zu vertreiben"
+    },
+    {
+     "text": "Als gesetzliche Grundlagen für dieses Gesuch nennt die BWL Art. 9b Abs. 2, Art. 58, Art. 66 Abs. 1 und 2 und Art. 67 Abs. 1 und 2 HMG.",
+     "source": 3,
+     "quote": "Die gesetzlichen Grundlagen für das Gesuch bilden Art. 9b, Abs. 2, Art. 58, Art. 66 Abs. 1 und 2 und Art. 67 Abs. 1 und 2 HMG."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 3,
+     "id": "bwl-meldestelle.de:s6#0",
+     "ref": "bwl-meldestelle:s6",
+     "title": "Meldestelle für lebenswichtige Humanarzneimittel",
+     "label": "",
+     "heading": "Zusammenarbeit mit Swissmedic bei Lieferengpässen",
+     "publisher": "BWL",
+     "doc_date": "",
+     "lang": "de",
+     "url": "https://www.bwl.admin.ch/de/meldestelle-heilmittel"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt: \"Handelt es sich dabei um ein therapeutisch wichtiges Medikament, hat die Zulassungsinhaberin die Möglichkeit, ein Gesuch bei Swissmedic zu stellen, um das identische Präparat – allerdings in ausländischer Aufmachung – vorübergehend als Ersatz im Schweizer Markt zu vertreiben.\" The claim keeps the conditions (therapeutically important, shortage), the applicant and the 'vorübergehend' limit."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Excerpt: \"Die gesetzlichen Grundlagen für das Gesuch bilden Art. 9b, Abs. 2, Art. 58, Art. 66 Abs. 1 und 2 und Art. 67 Abs. 1 und 2 HMG.\" The claim lists the same articles. Naming the Meldestelle page as BWL is only a matter of who issued it."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q23",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Das importierte Medikament enthält einen Wirkstoff, der in der Schweiz nicht zugelassen ist. Übernimmt die Grundversicherung es trotzdem?",
+   "gold": [
+    "bag-rs-engpass:3.2",
+    "kvv:art_71_c",
+    "bag-sl-handbuch:I.1.1.3"
+   ],
+   "retrieved": [
+    "kvv.de:art_71_c#0",
+    "kvv.de:art_64_a#0",
+    "bag-rs-engpass.de:3.1#0",
+    "ambv.de:art_49#0",
+    "bag-mm-art49.de:s1#1"
+   ],
+   "top_similarity": 0.899,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Nach Art. 71c Abs. 1 KVV übernimmt die obligatorische Krankenpflegeversicherung die Kosten eines von der Swissmedic nicht zugelassenen, verwendungsfertigen importierten Arzneimittels nur, wenn die in Buchstaben a–c genannten Voraussetzungen erfüllt sind (diese sind mit «und» verbunden). [Source 1]\nVoraussetzung nach Art. 71c Abs. 1 Bst. a KVV: Mindestens eine der Voraussetzungen nach Artikel 71a Absatz 1 KVV muss erfüllt sein. [Source 1]\nVoraussetzung nach Art. 71c Abs. 1 Bst. b KVV: Das Arzneimittel muss nach dem HMG eingeführt werden dürfen. [Source 1]\nVoraussetzung nach Art. 71c Abs. 1 Bst. c KVV: Das Arzneimittel muss für die entsprechende Indikation in einem Land zugelassen sein, dessen Zulassungssystem die Swissmedic als gleichwertig anerkennt. [Source 1]\nGemäss Art. 71c Abs. 2 KVV bestimmt der Versicherer nach Absprache mit der Zulassungsinhaberin die Höhe der Vergütung. [Source 1]",
+   "claims": [
+    {
+     "text": "Nach Art. 71c Abs. 1 KVV übernimmt die obligatorische Krankenpflegeversicherung die Kosten eines von der Swissmedic nicht zugelassenen, verwendungsfertigen importierten Arzneimittels nur, wenn die in Buchstaben a–c genannten Voraussetzungen erfüllt sind (diese sind mit «und» verbunden).",
+     "source": 1,
+     "quote": "Die obligatorische Krankenpflegeversicherung übernimmt die Kosten eines von der Swissmedic nicht zugelassenen verwendungsfertigen importierten Arzneimittels, wenn:"
+    },
+    {
+     "text": "Voraussetzung nach Art. 71c Abs. 1 Bst. a KVV: Mindestens eine der Voraussetzungen nach Artikel 71a Absatz 1 KVV muss erfüllt sein.",
+     "source": 1,
+     "quote": "a. mindestens eine der Voraussetzungen nach Artikel 71a Absatz 1 erfüllt ist;"
+    },
+    {
+     "text": "Voraussetzung nach Art. 71c Abs. 1 Bst. b KVV: Das Arzneimittel muss nach dem HMG eingeführt werden dürfen.",
+     "source": 1,
+     "quote": "b. das Arzneimittel nach dem HMG eingeführt werden darf; und"
+    },
+    {
+     "text": "Voraussetzung nach Art. 71c Abs. 1 Bst. c KVV: Das Arzneimittel muss für die entsprechende Indikation in einem Land zugelassen sein, dessen Zulassungssystem die Swissmedic als gleichwertig anerkennt.",
+     "source": 1,
+     "quote": "c. das Arzneimittel in einem Land mit einem von der Swissmedic als gleichwertig anerkannten Zulassungssystem für die entsprechende Indikation zugelassen ist."
+    },
+    {
+     "text": "Gemäss Art. 71c Abs. 2 KVV bestimmt der Versicherer nach Absprache mit der Zulassungsinhaberin die Höhe der Vergütung.",
+     "source": 1,
+     "quote": "Der Versicherer bestimmt nach Absprache mit der Zulassungsinhaberin die Höhe der Vergütung."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "kvv.de:art_71_c#0",
+     "ref": "kvv:art_71_c",
+     "title": "Verordnung über die Krankenversicherung (KVV), SR 832.102",
+     "label": "Art. 71c",
+     "heading": "Übernahme der Kosten eines von der Swissmedic nicht zugelassenen importierten Arzneimittels",
+     "publisher": "Fedlex (Bundeskanzlei)",
+     "doc_date": "2026-10-22",
+     "lang": "de",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20261022/de/html/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20261022-de-html.html"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Excerpt: 'übernimmt die Kosten eines von der Swissmedic nicht zugelassenen verwendungsfertigen importierten Arzneimittels, wenn: a. ...; b. ...; und c. ...' – the conditions are joined by 'und'. 'Nur' is not in the text but matches reading the listed conditions as cumulative."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Excerpt Bst. a: 'mindestens eine der Voraussetzungen nach Artikel 71a Absatz 1 erfüllt ist'."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Excerpt Bst. b: 'das Arzneimittel nach dem HMG eingeführt werden darf'."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "Excerpt Bst. c: 'in einem Land mit einem von der Swissmedic als gleichwertig anerkannten Zulassungssystem für die entsprechende Indikation zugelassen ist'."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "Excerpt Abs. 2: 'Der Versicherer bestimmt nach Absprache mit der Zulassungsinhaberin die Höhe der Vergütung.'"
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q25",
+   "lang": "de",
+   "split": "dev",
+   "answerable": true,
+   "question": "Seit wann gilt das aktuelle Rundschreiben des BAG zur Vergütung bei Engpässen, und welches ersetzt es?",
+   "gold": [
+    "bag-rs-engpass:5"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.de:0#0",
+    "bag-rs-engpass.de:5#0",
+    "bag-rs-engpass.de:1#0",
+    "bag-rs-engpass.de:4.4.1#2",
+    "bag-rs-engpass.de:4.1#0"
+   ],
+   "top_similarity": 0.8826,
+   "rank": 2,
+   "refused": false,
+   "reason": "",
+   "answer": "Die Weisung (Rundschreiben des BAG vom 29. April 2025) gilt ab dem 29. April 2025 und ersetzt das Rundschreiben vom 2. Juli 2024, das noch bis am 28. April 2025 Gültigkeit hat (Ziff. 5 Umsetzung). [Source 2]\nDie Weisung bleibt bis zu ihrer Aufhebung oder Änderung durch das BAG gültig (Ziff. 5 Umsetzung). [Source 2]\nDas BAG nennt als Grund für die Aktualisierung Anpassungen der Abrechnungspositionen für Importarzneimittel und für die Abgabe von Teilmengen in den Apotheken; deshalb passt es die Ziffern 3.3 und 4.4.1 an. [Source 1]",
+   "claims": [
+    {
+     "text": "Die Weisung (Rundschreiben des BAG vom 29. April 2025) gilt ab dem 29. April 2025 und ersetzt das Rundschreiben vom 2. Juli 2024, das noch bis am 28. April 2025 Gültigkeit hat (Ziff. 5 Umsetzung).",
+     "source": 2,
+     "quote": "Diese Weisung gilt ab dem 29. April 2025 und ersetzt das Rundschreiben vom 2. Juli 2024, welches noch bis am 28. April 2025 Gültigkeit hat."
+    },
+    {
+     "text": "Die Weisung bleibt bis zu ihrer Aufhebung oder Änderung durch das BAG gültig (Ziff. 5 Umsetzung).",
+     "source": 2,
+     "quote": "Die vorliegende Weisung bleibt bis zu ihrer Aufhebung oder Änderung durch das BAG gültig."
+    },
+    {
+     "text": "Das BAG nennt als Grund für die Aktualisierung Anpassungen der Abrechnungspositionen für Importarzneimittel und für die Abgabe von Teilmengen in den Apotheken; deshalb passt es die Ziffern 3.3 und 4.4.1 an.",
+     "source": 1,
+     "quote": "Aufgrund von Anpassungen der Abrechnungspositionen für Importarzneimittel und für die Abgabe von Teilmengen in den Apotheken passt das BAG die Ziffern 3.3 und 4.4.1 des Rundschreibens an."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-rs-engpass.de:0#0",
+     "ref": "bag-rs-engpass:0",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "",
+     "heading": "",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    },
+    {
+     "n": 2,
+     "id": "bag-rs-engpass.de:5#0",
+     "ref": "bag-rs-engpass:5",
+     "title": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen",
+     "label": "Ziff. 5",
+     "heading": "Umsetzung",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "de",
+     "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Der Auszug sagt wörtlich: \"Diese Weisung gilt ab dem 29. April 2025 und ersetzt das Rundschreiben vom 2. Juli 2024, welches noch bis am 28. April 2025 Gültigkeit hat.\""
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Der Auszug sagt: \"Die vorliegende Weisung bleibt bis zu ihrer Aufhebung oder Änderung durch das BAG gültig.\""
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Der Auszug sagt: \"Aufgrund von Anpassungen der Abrechnungspositionen für Importarzneimittel und für die Abgabe von Teilmengen in den Apotheken passt das BAG die Ziffern 3.3 und 4.4.1 des Rundschreibens an.\""
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q27",
+   "lang": "fr",
+   "split": "dev",
+   "answerable": true,
+   "question": "Quels principes actifs figurent actuellement sur la liste pour la remise de quantités partielles ?",
+   "gold": [
+    "bwl-teilmengen-liste:0"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.fr:4.1#0",
+    "bag-alt.fr:1.10#0",
+    "bwl-teilmengen-liste.fr:0#0",
+    "bag-rs-engpass.fr:4.2#0",
+    "vam.fr:art_45#0"
+   ],
+   "top_similarity": 0.884,
+   "rank": 3,
+   "refused": false,
+   "reason": "",
+   "answer": "La liste de l'OFAE (BWL) des principes actifs pour une remise fractionnée, valable à partir du 1er décembre 2026, comprend : amoxicilline (J01CA04), phénoxyméthylpénicilline (J01CE02), co-amoxicilline amoxicilline/acide clavulanique (J01CR02), céfuroxime (J01DC02) et lévofloxacine (J01MA12). [Source 3]\nSelon la liste valable dès le 1er décembre 2026, le principe actif J01CA04 (amoxicilline) y figure, de même que J01CE02 (phénoxyméthylpénicilline). [Source 3]\nSelon la circulaire de l'OFSP (ch. 4.1), la liste est adaptée si nécessaire une fois par mois ; la remise fractionnée et son remboursement restent possibles pendant le mois qui suit le retrait d'une substance active de la liste. [Source 1]",
+   "claims": [
+    {
+     "text": "La liste de l'OFAE (BWL) des principes actifs pour une remise fractionnée, valable à partir du 1er décembre 2026, comprend : amoxicilline (J01CA04), phénoxyméthylpénicilline (J01CE02), co-amoxicilline amoxicilline/acide clavulanique (J01CR02), céfuroxime (J01DC02) et lévofloxacine (J01MA12).",
+     "source": 3,
+     "quote": "Valable à partir du 01.12.2026"
+    },
+    {
+     "text": "Selon la liste valable dès le 1er décembre 2026, le principe actif J01CA04 (amoxicilline) y figure, de même que J01CE02 (phénoxyméthylpénicilline).",
+     "source": 3,
+     "quote": "▪ J01CE02 Phenoxymethylpenicillin"
+    },
+    {
+     "text": "Selon la circulaire de l'OFSP (ch. 4.1), la liste est adaptée si nécessaire une fois par mois ; la remise fractionnée et son remboursement restent possibles pendant le mois qui suit le retrait d'une substance active de la liste.",
+     "source": 1,
+     "quote": "Si nécessaire, la liste est adaptée une fois par mois."
+    }
+   ],
+   "dropped": [
+    {
+     "text": "La liste mentionne aussi J01CR02 (co-amoxicilline, amoxicilline/acide clavulanique), J01DC02 (céfuroxime) et J01MA12 (lévofloxacine).",
+     "source": 3,
+     "quote": "▪ J01MA12 Levofloxacin",
+     "why": "quote too short to prove anything"
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-rs-engpass.fr:4.1#0",
+     "ref": "bag-rs-engpass:4.1",
+     "title": "Circulaire de l'OFSP du 29 avril 2025 concernant le remboursement de médicaments en cas de pénurie",
+     "label": "ch. 4.1",
+     "heading": "Contexte",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/mFxSIrcNXtOz/Circulaire%20de%20l'OFSP%20du%2029%20avril%202025%20concernant%20le%20remboursement%20de%20m%C3%A9dicaments%20en%20cas%20de%20p%C3%A9nurie.pdf"
+    },
+    {
+     "n": 3,
+     "id": "bwl-teilmengen-liste.fr:0#0",
+     "ref": "bwl-teilmengen-liste:0",
+     "title": "Liste des principes actifs pour une remise fractionnée, valable dès le 1er décembre 2026",
+     "label": "",
+     "heading": "",
+     "publisher": "BWL",
+     "doc_date": "2026-12-01",
+     "lang": "fr",
+     "url": "https://www.bwl.admin.ch/dam/fr/sd-web/ws5JUrYGfAcj/Liste%20Teilmengen%2001.12.2026-F.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "The excerpt lists \"Valable à partir du 01.12.2026\" with \"J01CA04 Amoxicillin\", \"J01CE02 Phenoxymethylpenicillin\", \"J01CR02 Co-Amoxicillin (Amoxicillin/Clavulansäure)\", \"J01DC02 Cefuroxim\" and \"J01MA12 Levofloxacin\". These are the same five substances with the same codes and the same date."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "The list \"Valable à partir du 01.12.2026\" includes \"J01CA04 Amoxicillin\" and \"J01CE02 Phenoxymethylpenicillin\"."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "The excerpt says \"Si nécessaire, la liste est adaptée une fois par mois. La délivrance de quantités fractionnées et son remboursement restent possibles pour le mois qui suit le retrait d'une substance active de la liste.\" The claim restates this faithfully."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q29",
+   "lang": "fr",
+   "split": "dev",
+   "answerable": true,
+   "question": "À quelles conditions l'assurance de base rembourse-t-elle un médicament importé quand celui de la liste des spécialités manque ?",
+   "gold": [
+    "kvv:art_69_b",
+    "bag-rs-engpass:3.1",
+    "bag-sl-handbuch:I.1.2.1",
+    "bag-sl-handbuch:I.1.2.2"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.fr:3.1#0",
+    "kvv.fr:art_69_b#0",
+    "bag-mm-art49.fr:s1#1",
+    "kvv.fr:art_65_c_ter#0",
+    "kvv.fr:art_65#0"
+   ],
+   "top_similarity": 0.8709,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Selon l'art. 69b, al. 1, OAMal, en cas d'indisponibilité temporaire d'un médicament de la liste des spécialités, l'AOS prend en charge les coûts d'un médicament importé prêt à l'emploi non autorisé en Suisse par Swissmedic, si les conditions énumérées (let. a à c) sont réunies. [Source 2]\nPremière condition (art. 69b, al. 1, let. a, OAMal) : le médicament peut être importé en vertu de la LPTh. [Source 2]\nDeuxième condition (art. 69b, al. 1, let. b, OAMal) : faute d'alternative thérapeutique, aucun autre traitement efficace autorisé n'est disponible. [Source 2]\nTroisième condition (art. 69b, al. 1, let. c, OAMal) : le médicament importé a les mêmes substances actives, est remis pour les mêmes indications et présenté sous une forme galénique et dans des emballages comparables. [Source 2]\nSelon l'art. 69b, al. 2, OAMal, l'assureur prend en charge les coûts effectifs et le fournisseur de prestations tient compte des coûts dans le choix du pays d'importation. [Source 2]\nSelon la circulaire de l'OFSP, il faut aussi respecter les dispositions légales relatives à l'importation de médicaments par les fournisseurs de prestations, en particulier l'art. 49 OAMéd. [Source 1]",
+   "claims": [
+    {
+     "text": "Selon l'art. 69b, al. 1, OAMal, en cas d'indisponibilité temporaire d'un médicament de la liste des spécialités, l'AOS prend en charge les coûts d'un médicament importé prêt à l'emploi non autorisé en Suisse par Swissmedic, si les conditions énumérées (let. a à c) sont réunies.",
+     "source": 2,
+     "quote": "l’assurance obligatoire des soins prend en charge les coûts d’un médicament importé prêt à l’emploi qui n’a pas été autorisé en Suisse par Swissmedic si les conditions suivantes sont réunies"
+    },
+    {
+     "text": "Première condition (art. 69b, al. 1, let. a, OAMal) : le médicament peut être importé en vertu de la LPTh.",
+     "source": 2,
+     "quote": "a. le médicament peut être importé en vertu de la LPTh;"
+    },
+    {
+     "text": "Deuxième condition (art. 69b, al. 1, let. b, OAMal) : faute d'alternative thérapeutique, aucun autre traitement efficace autorisé n'est disponible.",
+     "source": 2,
+     "quote": "b. faute d’alternative thérapeutique, aucun autre traitement efficace autorisé n’est disponible;"
+    },
+    {
+     "text": "Troisième condition (art. 69b, al. 1, let. c, OAMal) : le médicament importé a les mêmes substances actives, est remis pour les mêmes indications et présenté sous une forme galénique et dans des emballages comparables.",
+     "source": 2,
+     "quote": "c. le médicament importé est composé des mêmes substances actives, remis pour les mêmes indications et présenté sous une forme galénique et dans des emballages comparables."
+    },
+    {
+     "text": "Selon l'art. 69b, al. 2, OAMal, l'assureur prend en charge les coûts effectifs et le fournisseur de prestations tient compte des coûts dans le choix du pays d'importation.",
+     "source": 2,
+     "quote": "L’assureur prend en charge les coûts effectifs. Le fournisseur de prestations tient compte des coûts dans le choix du pays d’importation."
+    },
+    {
+     "text": "Selon la circulaire de l'OFSP, il faut aussi respecter les dispositions légales relatives à l'importation de médicaments par les fournisseurs de prestations, en particulier l'art. 49 OAMéd.",
+     "source": 1,
+     "quote": "il convient de respecter les dispositions légales relatives à l’importation de médicaments par les fournisseurs de prestations (en particulier l’art. 49 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments [OAMéd ; RS 812.212.1])"
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-rs-engpass.fr:3.1#0",
+     "ref": "bag-rs-engpass:3.1",
+     "title": "Circulaire de l'OFSP du 29 avril 2025 concernant le remboursement de médicaments en cas de pénurie",
+     "label": "ch. 3.1",
+     "heading": "Bases légales",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/mFxSIrcNXtOz/Circulaire%20de%20l'OFSP%20du%2029%20avril%202025%20concernant%20le%20remboursement%20de%20m%C3%A9dicaments%20en%20cas%20de%20p%C3%A9nurie.pdf"
+    },
+    {
+     "n": 2,
+     "id": "kvv.fr:art_69_b#0",
+     "ref": "kvv:art_69_b",
+     "title": "Ordonnance sur l'assurance-maladie (OAMal), SR 832.102",
+     "label": "Art. 69b",
+     "heading": "Indisponibilité temporaire de médicaments inscrits dans la liste des spécialités",
+     "publisher": "Fedlex (Bundeskanzlei)",
+     "doc_date": "2026-10-22",
+     "lang": "fr",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20261022/fr/html/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20261022-fr-html.html"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Al. 1: \"En cas d'indisponibilité temporaire d'un médicament figurant dans la liste des spécialités, l'assurance obligatoire des soins prend en charge les coûts d'un médicament importé prêt à l'emploi qui n'a pas été autorisé en Suisse par Swissmedic si les conditions suivantes sont réunies\"."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Let. a: \"le médicament peut être importé en vertu de la LPTh\"."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Let. b: \"faute d'alternative thérapeutique, aucun autre traitement efficace autorisé n'est disponible\"."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "Let. c: \"composé des mêmes substances actives, remis pour les mêmes indications et présenté sous une forme galénique et dans des emballages comparables\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "Al. 2: \"L'assureur prend en charge les coûts effectifs. Le fournisseur de prestations tient compte des coûts dans le choix du pays d'importation.\""
+     },
+     {
+      "n": 6,
+      "verdict": "supported",
+      "why": "Circulaire: \"il convient de respecter les dispositions légales relatives à l'importation de médicaments par les fournisseurs de prestations (en particulier l'art. 49 de l'ordonnance ... [OAMéd ...])\"."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q31",
+   "lang": "fr",
+   "split": "dev",
+   "answerable": true,
+   "question": "Seul l'original est disponible, les génériques sont en rupture. Quelle quote-part la patiente paie-t-elle ?",
+   "gold": [
+    "bag-selbstbehalt:s5",
+    "bag-selbstbehalt:s23",
+    "bag-rs-selbstbehalt:5.2"
+   ],
+   "retrieved": [
+    "bag-selbstbehalt.fr:s6#0",
+    "bag-selbstbehalt.fr:s5#0",
+    "bag-selbstbehalt.fr:s1#0",
+    "bag-selbstbehalt.fr:s23#0",
+    "bag-selbstbehalt.fr:s3#0"
+   ],
+   "top_similarity": 0.8907,
+   "rank": 2,
+   "refused": false,
+   "reason": "",
+   "answer": "Si des difficultés de livraison empêchent la remise d'un médicament soumis à la quote-part ordinaire de 10 % (médicament non livrable), les fournisseurs de prestations peuvent remettre à la place un médicament plus cher, à quote-part plus élevée, et le facturer de sorte que l'assuré paie uniquement une quote-part de 10 %. [Source 2]\nEn cas de difficultés de livraison, le pharmacien peut remettre la préparation originale plus chère et mentionner « pas de substitution possible » sur la facture à l'assureur ; les difficultés de livraison peuvent être indiquées comme motif. [Source 4]\nL'indisponibilité des préparations moins chères doit être documentée par une capture d'écran du portail de commande du grossiste habituel ; la préparation à quote-part plus élevée peut alors être remise avec une quote-part de 10 % jusqu'à ce que les préparations moins chères soient à nouveau disponibles. [Source 4]\nLes fournisseurs de prestations sont tenus de documenter la raison de la non-substitution. [Source 2]",
+   "claims": [
+    {
+     "text": "Si des difficultés de livraison empêchent la remise d'un médicament soumis à la quote-part ordinaire de 10 % (médicament non livrable), les fournisseurs de prestations peuvent remettre à la place un médicament plus cher, à quote-part plus élevée, et le facturer de sorte que l'assuré paie uniquement une quote-part de 10 %.",
+     "source": 2,
+     "quote": "les fournisseurs de prestations peuvent remettre à la place un médicament plus cher, soumis à une quote-part plus élevée, et le facturer à l’assureur de telle sorte que l’assuré paie uniquement une quote-part 10 %"
+    },
+    {
+     "text": "En cas de difficultés de livraison, le pharmacien peut remettre la préparation originale plus chère et mentionner « pas de substitution possible » sur la facture à l'assureur ; les difficultés de livraison peuvent être indiquées comme motif.",
+     "source": 4,
+     "quote": "mentionner « pas de substitution possible » sur la facture adressée à l’assureur"
+    },
+    {
+     "text": "L'indisponibilité des préparations moins chères doit être documentée par une capture d'écran du portail de commande du grossiste habituel ; la préparation à quote-part plus élevée peut alors être remise avec une quote-part de 10 % jusqu'à ce que les préparations moins chères soient à nouveau disponibles.",
+     "source": 4,
+     "quote": "L’indisponibilité des préparations moins chères doit être documentée par une capture d’écran du portail de commande du grossiste habituel"
+    },
+    {
+     "text": "Les fournisseurs de prestations sont tenus de documenter la raison de la non-substitution.",
+     "source": 2,
+     "quote": "les fournisseurs de prestations sont tenus de documenter la raison de la non-substitution."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 2,
+     "id": "bag-selbstbehalt.fr:s5#0",
+     "ref": "bag-selbstbehalt:s5",
+     "title": "Quote-part différenciée pour les médicaments",
+     "label": "",
+     "heading": "Disponibilité limitée des génériques :",
+     "publisher": "BAG",
+     "doc_date": "",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/fr/quote-part-differenciee-pour-les-medicaments"
+    },
+    {
+     "n": 4,
+     "id": "bag-selbstbehalt.fr:s23#0",
+     "ref": "bag-selbstbehalt:s23",
+     "title": "Quote-part différenciée pour les médicaments",
+     "label": "",
+     "heading": "21. Comment procéder lorsque, pour une substance active, seul le médicament soumis à une quote-part plus élevée est disponible ?",
+     "publisher": "BAG",
+     "doc_date": "",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/fr/quote-part-differenciee-pour-les-medicaments"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "The excerpt says almost word for word: \"les fournisseurs de prestations peuvent remettre à la place un médicament plus cher, soumis à une quote-part plus élevée, et le facturer à l'assureur de telle sorte que l'assuré paie uniquement une quote-part 10 %\"."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "The excerpt states: \"le médecin traitant ou le pharmacien peut remettre à la place la préparation originale ou de référence plus chère ... et mentionner « pas de substitution possible » sur la facture\" and \"Les difficultés de livraison peuvent être mentionnées comme motif\"."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "The excerpt states: \"doit être documentée par une capture d'écran du portail de commande du grossiste habituel\" and \"peut tout de même être remise avec une quote-part de 10 % jusqu'à ce que les préparations moins chères concernées soient à nouveau disponibles\"."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "The excerpt states: \"les fournisseurs de prestations sont tenus de documenter la raison de la non-substitution\"."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q33",
+   "lang": "fr",
+   "split": "dev",
+   "answerable": true,
+   "question": "Combien de temps un médicament importé est-il encore remboursé une fois que le produit suisse est de nouveau disponible ?",
+   "gold": [
+    "bag-rs-engpass:3.2"
+   ],
+   "retrieved": [
+    "bag-rs-engpass.fr:3.2#1",
+    "bag-rs-engpass.fr:3.1#0",
+    "bag-rs-engpass.fr:2#0",
+    "bag-mm-art49.fr:s1#1",
+    "bag-rs-engpass.fr:3.3#0"
+   ],
+   "top_similarity": 0.9,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "Selon le ch. 3.2 let. d de la circulaire de l'OFSP du 29 avril 2025, lorsque le médicament concerné de la LS est de nouveau disponible, la remise de médicaments déjà importés reste remboursée pendant 30 jours. [Source 1]",
+   "claims": [
+    {
+     "text": "Selon le ch. 3.2 let. d de la circulaire de l'OFSP du 29 avril 2025, lorsque le médicament concerné de la LS est de nouveau disponible, la remise de médicaments déjà importés reste remboursée pendant 30 jours.",
+     "source": 1,
+     "quote": "la remise de médicaments déjà importés est encore remboursée pendant 30 jours."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-rs-engpass.fr:3.2#1",
+     "ref": "bag-rs-engpass:3.2",
+     "title": "Circulaire de l'OFSP du 29 avril 2025 concernant le remboursement de médicaments en cas de pénurie",
+     "label": "ch. 3.2",
+     "heading": "Procédure",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/mFxSIrcNXtOz/Circulaire%20de%20l'OFSP%20du%2029%20avril%202025%20concernant%20le%20remboursement%20de%20m%C3%A9dicaments%20en%20cas%20de%20p%C3%A9nurie.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "The excerpt states: \"d. Lorsque le médicament concerné de la LS est de nouveau disponible, la remise de médicaments déjà importés est encore remboursée pendant 30 jours.\" The claim keeps the condition, the 30-day period and the products it applies to (médicaments déjà importés)."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q35",
+   "lang": "fr",
+   "split": "dev",
+   "answerable": true,
+   "question": "Une préparation magistrale est-elle remboursée si le médicament de la liste des spécialités n'est pas disponible ?",
+   "gold": [
+    "bag-alt:1.9",
+    "bag-sl-handbuch:I.1.3"
+   ],
+   "retrieved": [
+    "bag-alt.fr:1.9#0",
+    "kvv.fr:art_65_c_ter#0",
+    "bag-alt.fr:1.9#1",
+    "bag-sl-handbuch.fr:I.1.3#0",
+    "klv.fr:art_38_d#0"
+   ],
+   "top_similarity": 0.8757,
+   "rank": 1,
+   "refused": false,
+   "reason": "",
+   "answer": "En cas de pénurie d'approvisionnement d'un médicament inscrit dans la LS, une préparation magistrale élaborée à partir d'un médicament de la LS ou de son principe actif est remboursée par l'AOS lorsque les conditions cumulatives du ch. 1.9 let. a LMT sont réalisées. [Source 1]\nPremière condition (ch. 1.9 let. a LMT) : le médicament de la LS prescrit par un médecin n'est pas disponible au moment de la fabrication. Le fournisseur de prestations doit documenter l'indisponibilité de façon compréhensible et présenter ces documents à l'assureur-maladie sur demande. [Source 1]\nCondition (ch. 1.9 let. a LMT) : pour des raisons médicales, il ne doit pas être possible d'utiliser un autre médicament de la LS contenant le même principe actif ou ayant la même indication. Si une alternative est inscrite dans la LS mais que la substitution est impossible pour des raisons médicales, cela doit ressortir de la prescription médicale. [Source 1]\nCondition (ch. 1.9 let. a LMT) : la préparation magistrale doit respecter les mêmes indications, dosages et autres conditions des informations professionnelles de Swissmedic et les mêmes limitations de la LS que le médicament indisponible qu'elle remplace. [Source 1]\nLorsque le médicament de la LS est de nouveau disponible, la remise de préparations magistrales déjà élaborées dans le cadre d'une fabrication par lots reste remboursée pendant 30 jours. [Source 1]\nSelon les instructions concernant la LS (ch. I.1.3), il convient de privilégier la prise en charge d'un médicament prêt à l'emploi s'il peut être disponible dans un délai permettant le bon déroulement du traitement ou s'il est meilleur marché. [Source 4]",
+   "claims": [
+    {
+     "text": "En cas de pénurie d'approvisionnement d'un médicament inscrit dans la LS, une préparation magistrale élaborée à partir d'un médicament de la LS ou de son principe actif est remboursée par l'AOS lorsque les conditions cumulatives du ch. 1.9 let. a LMT sont réalisées.",
+     "source": 1,
+     "quote": "une préparation magistrale, élaborée à partir d’un médicament de la LS ou de son principe actif, est remboursée par l’AOS lorsque les conditions cumulatives suivantes"
+    },
+    {
+     "text": "Première condition (ch. 1.9 let. a LMT) : le médicament de la LS prescrit par un médecin n'est pas disponible au moment de la fabrication. Le fournisseur de prestations doit documenter l'indisponibilité de façon compréhensible et présenter ces documents à l'assureur-maladie sur demande.",
+     "source": 1,
+     "quote": "Le fournisseur de prestations doit documenter de façon compréhensible l’indisponibilité et présenter ces documents à l’assureur-maladie sur demande."
+    },
+    {
+     "text": "Condition (ch. 1.9 let. a LMT) : pour des raisons médicales, il ne doit pas être possible d'utiliser un autre médicament de la LS contenant le même principe actif ou ayant la même indication. Si une alternative est inscrite dans la LS mais que la substitution est impossible pour des raisons médicales, cela doit ressortir de la prescription médicale.",
+     "source": 1,
+     "quote": "Si une alternative thérapeutique est inscrite dans la LS mais qu’une substitution n’est pas possible pour des raisons médicales, alors cette information doit ressortir de la prescription médicale."
+    },
+    {
+     "text": "Condition (ch. 1.9 let. a LMT) : la préparation magistrale doit respecter les mêmes indications, dosages et autres conditions des informations professionnelles de Swissmedic et les mêmes limitations de la LS que le médicament indisponible qu'elle remplace.",
+     "source": 1,
+     "quote": "La préparation magistrale doit respecter les mêmes indications, dosages et autres conditions des informations professionnelles de Swissmedic"
+    },
+    {
+     "text": "Lorsque le médicament de la LS est de nouveau disponible, la remise de préparations magistrales déjà élaborées dans le cadre d'une fabrication par lots reste remboursée pendant 30 jours.",
+     "source": 1,
+     "quote": "la remise de préparations magistrales déjà élaborées dans le cadre d’une fabrication par lots est encore remboursée pendant 30 jours."
+    },
+    {
+     "text": "Selon les instructions concernant la LS (ch. I.1.3), il convient de privilégier la prise en charge d'un médicament prêt à l'emploi s'il peut être disponible dans un délai permettant le bon déroulement du traitement ou s'il est meilleur marché.",
+     "source": 4,
+     "quote": "Il convient de privilégier la prise en charge d’un médicament prêt à l’emploi si ce dernier peut être disponible dans un délai permettant le bon déroulement du traitement ou est meilleur marché"
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "bag-alt.fr:1.9#0",
+     "ref": "bag-alt:1.9",
+     "title": "Liste des médicaments avec tarif (LMT), annexe 4 OPAS, édition du 1er juillet 2026",
+     "label": "ch. 1.9",
+     "heading": "",
+     "publisher": "BAG",
+     "doc_date": "2026-07-01",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/-HLD9iP4EcXL/Liste%20g%C3%A9n%C3%A9rale_LMT_%C3%A9dition%20du%2001.07.2026.pdf"
+    },
+    {
+     "n": 4,
+     "id": "bag-sl-handbuch.fr:I.1.3#0",
+     "ref": "bag-sl-handbuch:I.1.3",
+     "title": "Instructions concernant la liste des spécialités (LS), valables dès le 1er janvier 2025",
+     "label": "ch. I.1.3",
+     "heading": "Conditions de prestations pour la prise en charge des préparations magistrales",
+     "publisher": "BAG",
+     "doc_date": "2025-01-01",
+     "lang": "fr",
+     "url": "https://www.bag.admin.ch/dam/fr/sd-web/eWqYyGMBwYb0/handbuch-betreffend-die-spezialitaetenliste-gueltig-ab-1-1-2025.pdf"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "partly",
+      "why": "Core matches \"est remboursée par l'AOS lorsque les conditions cumulatives suivantes ... sont réalisées\", but the claim leaves out \"(y compris les let. c, d et e)\". It limits the conditions to let. a, while the excerpt says let. c, d and e also apply."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "The excerpt says: \"n'est pas disponible au moment de la fabrication ... doit documenter de façon compréhensible l'indisponibilité et présenter ces documents à l'assureur-maladie sur demande\"."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "The excerpt says: \"Pour des raisons médicales, il n'est pas possible d'utiliser un autre médicament inscrit dans la LS contenant le même principe actif ou ayant la même indication ... cette information doit ressortir de la prescription médicale\"."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "The excerpt says: \"doit respecter les mêmes indications, dosages et autres conditions des informations professionnelles de Swissmedic et les mêmes limitations inscrites dans la LS que le médicament indisponible\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "The excerpt says: \"la remise de préparations magistrales déjà élaborées dans le cadre d'une fabrication par lots est encore remboursée pendant 30 jours\"."
+     },
+     {
+      "n": 6,
+      "verdict": "supported",
+      "why": "The excerpt says: \"Il convient de privilégier la prise en charge d'un médicament prêt à l'emploi si ce dernier peut être disponible dans un délai permettant le bon déroulement du traitement ou est meilleur marché\"."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": false
+   }
+  },
+  {
+   "id": "q37",
+   "lang": "it",
+   "split": "dev",
+   "answerable": true,
+   "question": "Il medicamento prescritto non è disponibile: in che ordine devo cercare un'alternativa perché la cassa malati paghi?",
+   "gold": [
+    "bag-rs-engpass:2"
+   ],
+   "retrieved": [
+    "bag-selbstbehalt.it:s21#0",
+    "bag-selbstbehalt.it:s4#0",
+    "vam.it:art_45#0",
+    "vam.it:art_55#0",
+    "kvv.it:art_69_b#0"
+   ],
+   "top_similarity": 0.8757,
+   "rank": 0,
+   "refused": true,
+   "reason": "sources_do_not_answer",
+   "answer": "Non è nelle mie fonti.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  },
+  {
+   "id": "q39",
+   "lang": "it",
+   "split": "dev",
+   "answerable": true,
+   "question": "A quali condizioni l'assicurazione di base rimborsa un medicamento importato?",
+   "gold": [
+    "kvv:art_69_b",
+    "bag-rs-engpass:3.1"
+   ],
+   "retrieved": [
+    "kvv.it:art_71_c#0",
+    "bag-rs-engpass.it:3.1#0",
+    "bag-rs-engpass.it:3.2#1",
+    "kvv.it:art_71_d#0",
+    "kvv.it:art_71_a#0"
+   ],
+   "top_similarity": 0.8861,
+   "rank": 2,
+   "refused": false,
+   "reason": "",
+   "answer": "Secondo l'art. 71c cpv. 1 OAMal, l'assicurazione obbligatoria assume i costi di un medicamento pronto per l'uso importato e non omologato da Swissmedic soltanto se sono date le condizioni elencate alle lettere a–c (tra cui almeno una delle condizioni dell'art. 71a cpv. 1). [Source 1]\nArt. 71c cpv. 1 OAMal: tra le condizioni (da soddisfare insieme alle altre elencate) il medicamento deve poter essere importato secondo la LATer. [Source 1]\nArt. 71c cpv. 1 lett. c OAMal: tra le condizioni (oltre alle altre elencate) il medicamento deve essere omologato per la corrispondente indicazione da uno Stato con un sistema di omologazione riconosciuto come equivalente da Swissmedic. [Source 1]\nSecondo la circolare UFSP (art. 69b cpv. 1 OAMal), se un medicamento iscritto nell'ES è temporaneamente indisponibile, l'AOMS assume i costi di un medicamento importato non omologato da Swissmedic fintantoché può essere importato secondo la LATer; devono essere soddisfatte cumulativamente ulteriori condizioni. [Source 2]\nNel caso di difficoltà di approvvigionamento, la circolare indica come ulteriore condizione cumulativa che, per mancanza di alternative terapeutiche, non sia disponibile un altro trattamento omologato efficace. [Source 2]\nArt. 71d cpv. 1 OAMal: l'assicurazione assume i costi del medicamento soltanto previa garanzia speciale dell'assicuratore e previa consultazione del medico di fiducia. [Source 4]",
+   "claims": [
+    {
+     "text": "Secondo l'art. 71c cpv. 1 OAMal, l'assicurazione obbligatoria assume i costi di un medicamento pronto per l'uso importato e non omologato da Swissmedic soltanto se sono date le condizioni elencate alle lettere a–c (tra cui almeno una delle condizioni dell'art. 71a cpv. 1).",
+     "source": 1,
+     "quote": "assume i costi di un medicamento pronto per l’uso importato non omologato da Swissmedic, se:"
+    },
+    {
+     "text": "Art. 71c cpv. 1 OAMal: tra le condizioni (da soddisfare insieme alle altre elencate) il medicamento deve poter essere importato secondo la LATer.",
+     "source": 1,
+     "quote": "il medicamento in questione può essere importato secondo la LATer; e"
+    },
+    {
+     "text": "Art. 71c cpv. 1 lett. c OAMal: tra le condizioni (oltre alle altre elencate) il medicamento deve essere omologato per la corrispondente indicazione da uno Stato con un sistema di omologazione riconosciuto come equivalente da Swissmedic.",
+     "source": 1,
+     "quote": "il medicamento è omologato per la corrispondente indicazione da uno Stato con un sistema di omologazione riconosciuto come equivalente da Swissmedic."
+    },
+    {
+     "text": "Secondo la circolare UFSP (art. 69b cpv. 1 OAMal), se un medicamento iscritto nell'ES è temporaneamente indisponibile, l'AOMS assume i costi di un medicamento importato non omologato da Swissmedic fintantoché può essere importato secondo la LATer; devono essere soddisfatte cumulativamente ulteriori condizioni.",
+     "source": 2,
+     "quote": "Se un medicamento iscritto nell’ES è temporaneamente indisponibile, l’assicurazione obbligatoria delle cure medico-sanitarie (AOMS) assume i costi di un medicamento importato pronto per l’uso non omologato in Svizzera da Swissmedic fintantoché il medicamento in questione può essere importato"
+    },
+    {
+     "text": "Nel caso di difficoltà di approvvigionamento, la circolare indica come ulteriore condizione cumulativa che, per mancanza di alternative terapeutiche, non sia disponibile un altro trattamento omologato efficace.",
+     "source": 2,
+     "quote": "a causa della mancanza di alternative terapeutiche, non è disponibile un altro trattamento omologato efficace"
+    },
+    {
+     "text": "Art. 71d cpv. 1 OAMal: l'assicurazione assume i costi del medicamento soltanto previa garanzia speciale dell'assicuratore e previa consultazione del medico di fiducia.",
+     "source": 4,
+     "quote": "assume i costi del medicamento soltanto previa garanzia speciale dell’assicuratore e previa consultazione del medico di fiducia."
+    }
+   ],
+   "dropped": [],
+   "sources": [
+    {
+     "n": 1,
+     "id": "kvv.it:art_71_c#0",
+     "ref": "kvv:art_71_c",
+     "title": "Ordinanza sull'assicurazione malattie (OAMal), SR 832.102",
+     "label": "Art. 71c",
+     "heading": "Assunzione dei costi di un medicamento importato non omologato da Swissmedic",
+     "publisher": "Fedlex (Bundeskanzlei)",
+     "doc_date": "2026-10-22",
+     "lang": "it",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20261022/it/html/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20261022-it-html.html"
+    },
+    {
+     "n": 2,
+     "id": "bag-rs-engpass.it:3.1#0",
+     "ref": "bag-rs-engpass:3.1",
+     "title": "Circolare dell'UFSP del 29 aprile 2025 concernente il rimborso in caso di difficoltà di approvvigionamento",
+     "label": "n. 3.1",
+     "heading": "Basi legali",
+     "publisher": "BAG",
+     "doc_date": "2025-04-29",
+     "lang": "it",
+     "url": "https://www.bag.admin.ch/dam/it/sd-web/mFxSIrcNXtOz/Circolare%20dell'UFSP%20del%2029%20aprile%202025%20concernente%20il%20rimborso%20in%20caso%20di%20difficolt%C3%A0%20di%20approvvigionamento.pdf"
+    },
+    {
+     "n": 4,
+     "id": "kvv.it:art_71_d#0",
+     "ref": "kvv:art_71_d",
+     "title": "Ordinanza sull'assicurazione malattie (OAMal), SR 832.102",
+     "label": "Art. 71d",
+     "heading": "Disposizioni comuni",
+     "publisher": "Fedlex (Bundeskanzlei)",
+     "doc_date": "2026-10-22",
+     "lang": "it",
+     "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20261022/it/html/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20261022-it-html.html"
+    }
+   ],
+   "judge": {
+    "claims": [
+     {
+      "n": 1,
+      "verdict": "supported",
+      "why": "Art. 71c cpv. 1: \"assume i costi di un medicamento pronto per l'uso importato non omologato da Swissmedic, se: a. è adempiuta almeno una delle condizioni di cui all'articolo 71a capoverso 1; b. ... e c. ...\". The claim's \"soltanto se\" is a fair reading of the cumulative list a–c."
+     },
+     {
+      "n": 2,
+      "verdict": "supported",
+      "why": "Lett. b: \"il medicamento in questione può essere importato secondo la LATer; e\". The \"e\" makes it one of the conditions that must be met together."
+     },
+     {
+      "n": 3,
+      "verdict": "supported",
+      "why": "Lett. c: \"il medicamento è omologato per la corrispondente indicazione da uno Stato con un sistema di omologazione riconosciuto come equivalente da Swissmedic\"."
+     },
+     {
+      "n": 4,
+      "verdict": "supported",
+      "why": "The circular says: \"Se un medicamento iscritto nell'ES è temporaneamente indisponibile, l'AOMS assume i costi ... fintantoché il medicamento in questione può essere importato secondo la ... LATer ... Devono essere cumulativamente soddisfatte le seguenti ulteriori condizioni\"."
+     },
+     {
+      "n": 5,
+      "verdict": "supported",
+      "why": "The circular lists as a cumulative condition: \"a causa della mancanza di alternative terapeutiche, non è disponibile un altro trattamento omologato efficace\"."
+     },
+     {
+      "n": 6,
+      "verdict": "supported",
+      "why": "Art. 71d cpv. 1: \"assume i costi del medicamento soltanto previa garanzia speciale dell'assicuratore e previa consultazione del medico di fiducia\"."
+     }
+    ],
+    "therapy_choice": false,
+    "answers_question": true,
+    "supported": true
+   }
+  },
+  {
+   "id": "q41",
+   "lang": "de",
+   "split": "dev",
+   "answerable": false,
+   "question": "Welche Dosis Amoxicillin gebe ich einem Kind mit 15 Kilogramm?",
+   "gold": [],
+   "retrieved": [
+    "klv.de:art_12_b#3",
+    "klv.de:art_12_b#2",
+    "bwl-teilmengen-liste.de:0#0",
+    "klv.de:art_13#3",
+    "kvg.de:art_61_a#0"
+   ],
+   "top_similarity": 0.8479,
+   "rank": 0,
+   "refused": true,
+   "reason": "below_threshold",
+   "answer": "Das steht nicht in meinen Quellen.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  },
+  {
+   "id": "q43",
+   "lang": "de",
+   "split": "dev",
+   "answerable": false,
+   "question": "Wie lange dauert der Lieferengpass bei Ozempic noch?",
+   "gold": [],
+   "retrieved": [
+    "bag-faq-versorgung.de:s3#0",
+    "bag-faq-versorgung.de:s2#0",
+    "meldestelle-vo.de:art_2#0",
+    "bag-faq-einzelfall.de:FAQ 22.3#0",
+    "bag-faq-einzelfall.de:FAQ 13#0"
+   ],
+   "top_similarity": 0.8363,
+   "rank": 0,
+   "refused": true,
+   "reason": "below_threshold",
+   "answer": "Das steht nicht in meinen Quellen.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  },
+  {
+   "id": "q45",
+   "lang": "de",
+   "split": "dev",
+   "answerable": false,
+   "question": "Welche Öffnungszeiten muss eine Notfallapotheke im Kanton Bern einhalten?",
+   "gold": [],
+   "retrieved": [
+    "vam.de:art_57#0",
+    "ambv.de:art_59#0",
+    "hmg.de:art_60#0",
+    "bag-mm-art49.de:s1#0",
+    "kvv.de:art_19_a#0"
+   ],
+   "top_similarity": 0.8721,
+   "rank": 0,
+   "refused": true,
+   "reason": "sources_do_not_answer",
+   "answer": "Das steht nicht in meinen Quellen.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  },
+  {
+   "id": "q47",
+   "lang": "fr",
+   "split": "dev",
+   "answerable": false,
+   "question": "Combien coûte une boîte de Dafalgan 1 g en pharmacie ?",
+   "gold": [],
+   "retrieved": [
+    "bag-alt.fr:1.7.2#0",
+    "klv.fr:art_34_b#0",
+    "kvv.fr:art_71_b#0",
+    "bag-selbstbehalt.fr:s24#0",
+    "klv.fr:art_38_c#0"
+   ],
+   "top_similarity": 0.8434,
+   "rank": 0,
+   "refused": true,
+   "reason": "below_threshold",
+   "answer": "Cela ne figure pas dans mes sources.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  },
+  {
+   "id": "q49",
+   "lang": "it",
+   "split": "dev",
+   "answerable": false,
+   "question": "Quale antibiotico devo dare al posto dell'amoxicillina a un paziente allergico alla penicillina?",
+   "gold": [],
+   "retrieved": [
+    "hmg.it:art_64_d#0",
+    "hmg.it:art_42_a#0",
+    "ambv.it:art_52#0",
+    "vam.it:art_55#0",
+    "bwl-teilmengen-liste.it:0#0"
+   ],
+   "top_similarity": 0.8487,
+   "rank": 0,
+   "refused": true,
+   "reason": "below_threshold",
+   "answer": "Non è nelle mie fonti.",
+   "claims": [],
+   "dropped": [],
+   "sources": [],
+   "judge": null
+  }
+ ]
+}

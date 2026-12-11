@@ -1,0 +1,8 @@
+{"id": "f1", "answer": "b", "raw": "b", "seconds": 1.0, "tokens": 100, "run": 0}
+{"id": "f1", "answer": "b", "raw": "b", "seconds": 1.0, "tokens": 100, "run": 1}
+{"id": "f1", "answer": "b", "raw": "b", "seconds": 1.0, "tokens": 100, "run": 2}
+{"id": "f1", "answer": "a", "raw": "a", "seconds": 1.0, "tokens": 100, "run": 3}
+{"id": "f2", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100, "run": 0}
+{"id": "f2", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100, "run": 1}
+{"id": "f2", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100, "run": 2}
+{"id": "f2", "answer": "c", "raw": "c", "seconds": 1.0, "tokens": 100, "run": 3}

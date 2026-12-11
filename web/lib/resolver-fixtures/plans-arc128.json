@@ -1,0 +1,800 @@
+{
+ "moxifloxacin": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680629470014",
+   "pack": {
+    "gtin": "7680629470014",
+    "name": "Moxifloxacin-Mepha, Filmtabletten",
+    "pack_size": "5 TABL",
+    "holder": "Mepha Pharma AG",
+    "substance": "moxifloxacinum",
+    "atc": "J01MA14",
+    "strength": "400 mg",
+    "form": "Filmtabletten",
+    "dispensing_category": "A",
+    "strength_source": "register",
+    "declared": "moxifloxacinum 400 mg"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "open",
+    "snapshot": "2026-12-07",
+    "since": "2025-05-07",
+    "remark": "Bei anderen Anbietern beziehen / à commander chez d'autres prestataires / Ordinare presso altri fornitori",
+    "expected_end_note": "BWL's expected end: 2026-12-13.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-07/7c836034668a42d595a14add99d04031",
+    "withdrawal_report": {
+     "remark": "Marktrückzug / produit retiré du marché / Ritiro dal mercato",
+     "from": "2026-12-14",
+     "last_listed": "2026-10-16",
+     "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-10-16/642ba3dd37f14b02b639d13c320ac674"
+    }
+   },
+   "forecast": {
+    "forecast": {
+     "basis": "calibrated_bwl_date",
+     "status": "withdrawn",
+     "horizons": [],
+     "text": "BWL's remark says the product is withdrawn from the market; no return is announced.",
+     "counted_from": "2026-12-07"
+    },
+    "accuracy": "",
+    "note": "A fact from BWL's report, not a forecast."
+   },
+   "steps": [
+    {
+     "kind": "same_substance_pack",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680552130023",
+       "name": "Avalox, Filmtabletten",
+       "pack_size": "5 TABL",
+       "holder": "Bayer (Schweiz) AG"
+      },
+      {
+       "gtin": "7680631830011",
+       "name": "Moxifloxacin Sandoz 400, Filmtabletten",
+       "pack_size": "5 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      },
+      {
+       "gtin": "7680631830042",
+       "name": "Moxifloxacin Sandoz 400, Filmtabletten",
+       "pack_size": "5 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      },
+      {
+       "gtin": "7680653830013",
+       "name": "Moxifloxacin Spirig HC 400mg, Filmtabletten",
+       "pack_size": "5 TABL",
+       "holder": "Spirig HealthCare AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs with the same substance, strength and form that are not on BWL's list.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Sind mehrere Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste aufgeführt, so können Apotheker oder Apothekerinnen bei gleicher medizinischer Eignung für die versicherte Person ein preisgünstigeres Arzneimittel abgeben",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      },
+      {
+       "quote": "Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber.",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      }
+     ],
+     "shown": 4,
+     "total": 12
+    },
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680582570110",
+       "name": "Avalox, Infusionslösung",
+       "pack_size": "250 ML",
+       "holder": "Bayer (Schweiz) AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 1,
+     "total": 1
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "inform_substitution",
+    "text": "The prescribed pack cannot be supplied at present. The pharmacy can dispense a pack with the same active substance, strength and form from the list below, and informs you of the substitution. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 62947 or the product name 'Moxifloxacin-Mepha, Filmtabletten'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "vitamin_d3_injection": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680324350253",
+   "pack": {
+    "gtin": "7680324350253",
+    "name": "Vitamin D3 Streuli, Injektionslösung",
+    "pack_size": "10 AMP",
+    "holder": "Streuli Pharma AG",
+    "substance": "cholecalciferolum",
+    "atc": "A11CC05",
+    "strength": null,
+    "form": "Injektionslösung",
+    "dispensing_category": "B",
+    "strength_source": null,
+    "declared": "cholecalciferolum 300000 U.I."
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "closed_unclear",
+    "snapshot": "2026-12-07",
+    "since": "2026-02-02",
+    "remark": "Eine mögliche Substitution ist individuell zu bestimmen / Une éventuelle substitution doit être décidée individuellement / Una possibile sostituzione deve essere determinata individualmente",
+    "expected_end_note": "BWL's expected end: 2026-12-21.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-12-07/7e9f7a1b95b9410fa284c99232226bba"
+   },
+   "forecast": null,
+   "steps": [
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680682610013",
+       "name": "Dekristol 20.000 I.E., Weichkapseln",
+       "pack_size": "14 KAP",
+       "holder": "Dermapharm AG"
+      },
+      {
+       "gtin": "7680682610020",
+       "name": "Dekristol 20.000 I.E., Weichkapseln",
+       "pack_size": "3 KAP",
+       "holder": "Dermapharm AG"
+      },
+      {
+       "gtin": "7680682610037",
+       "name": "Dekristol 20.000 I.E., Weichkapseln",
+       "pack_size": "4 KAP",
+       "holder": "Dermapharm AG"
+      },
+      {
+       "gtin": "7680682610044",
+       "name": "Dekristol 20.000 I.E., Weichkapseln",
+       "pack_size": "6 KAP",
+       "holder": "Dermapharm AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 4,
+     "total": 46
+    },
+    {
+     "kind": "not_comparable",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680658560014",
+       "name": "DIBASE 10'000, orale Tropflösung",
+       "pack_size": "1 x 10 ml FLAS",
+       "holder": "EffRx Pharmaceuticals SA"
+      },
+      {
+       "gtin": "7680658560021",
+       "name": "DIBASE 10'000, orale Tropflösung",
+       "pack_size": "1 x 10 ml FLAS",
+       "holder": "EffRx Pharmaceuticals SA"
+      },
+      {
+       "gtin": "7680674960010",
+       "name": "Vitamin D3 Spirig HC 2740 I.E./ml, ölige Lösung zum Einnehmen",
+       "pack_size": "25 ML",
+       "holder": "Spirig HealthCare AG"
+      },
+      {
+       "gtin": "7680576900046",
+       "name": "Veractiv Vitamin D3 Wild Huile, solution buvable huileuse",
+       "pack_size": "10 ml FLAS",
+       "holder": "Verfora SA"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance. The register does not show whether their strength is the same as this pack's: compare them by hand.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 4,
+     "total": 6
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "compare_first",
+    "text": "The prescribed pack cannot be supplied at present. For the packs of the same active substance listed below, the register does not show whether the strength is the same; the pharmacy compares them before it dispenses one. Dispensing another strength or form needs your agreement. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "solution_ready",
+   "patient_script_precondition": "Send only after the prescriber has agreed to the other strength or form.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 32435 or the product name 'Vitamin D3 Streuli, Injektionslösung'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "morphin_bichsel": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680535711669",
+   "pack": {
+    "gtin": "7680535711669",
+    "name": "Morphin HCl 10 mg/ml Bichsel, Injektionslösung",
+    "pack_size": "10 AMP",
+    "holder": "Streuli Pharma AG",
+    "substance": "morphinum",
+    "atc": "N02AA01",
+    "strength": "10 mg/ml",
+    "form": "Injektionslösung",
+    "dispensing_category": "A+",
+    "strength_source": "name",
+    "declared": "morphinum 7.6 mg"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "closed_withdrawn",
+    "snapshot": "2026-12-07",
+    "since": "2026-11-30",
+    "remark": "Vertriebseinstellung per 30.11.2026 / arrêt de la distribution au 30.11.2026 / cessazione della commercializzazione al 30.11.2026",
+    "expected_end_note": "BWL gives no expected end.",
+    "source_url": "https://health.ld.admin.ch/fones/supply-disruptions/observation/2026-10-28/b9271286a3ed4d72b82e54954af8d4b3",
+    "last_listed": "2026-10-28"
+   },
+   "forecast": null,
+   "steps": [
+    {
+     "kind": "same_substance_pack",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680565600018",
+       "name": "Morphini HCl Streuli 10 mg/ml, Injektionslösung",
+       "pack_size": "10 AMP",
+       "holder": "Streuli Pharma AG"
+      },
+      {
+       "gtin": "7680565130010",
+       "name": "Morphin HCl 10 mg/ml Amino, Injektionslösung",
+       "pack_size": "10 x 1 ml AMP",
+       "holder": "Amino AG, Fabrikation"
+      },
+      {
+       "gtin": "7680565130027",
+       "name": "Morphin HCl 10 mg/ml Amino, Injektionslösung",
+       "pack_size": "100 x 1 ml AMP",
+       "holder": "Amino AG, Fabrikation"
+      },
+      {
+       "gtin": "7680564010016",
+       "name": "Morphin Sulfate Sintetica 10mg/ml, soluzione iniettabile",
+       "pack_size": "1 DUR",
+       "holder": "Sintetica SA"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs with the same substance, strength and form that are not on BWL's list.",
+     "flags": [
+      "authorised_not_verified_available",
+      "narcotic"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Sind mehrere Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste aufgeführt, so können Apotheker oder Apothekerinnen bei gleicher medizinischer Eignung für die versicherte Person ein preisgünstigeres Arzneimittel abgeben",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      },
+      {
+       "quote": "Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber.",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      }
+     ],
+     "shown": 4,
+     "total": 5
+    },
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680565540079",
+       "name": "Morphini HCl Streuli 10 mg/ml, Tropfen zum Einnehmen",
+       "pack_size": "20 ML",
+       "holder": "Streuli Pharma AG"
+      },
+      {
+       "gtin": "7680565540086",
+       "name": "Morphini HCl Streuli 10 mg/ml, Tropfen zum Einnehmen",
+       "pack_size": "50 ML",
+       "holder": "Streuli Pharma AG"
+      },
+      {
+       "gtin": "7680565130034",
+       "name": "Morphin HCl 20 mg/ml Amino, Injektionslösung",
+       "pack_size": "10 x 1 ml AMP",
+       "holder": "Amino AG, Fabrikation"
+      },
+      {
+       "gtin": "7680565130041",
+       "name": "Morphin HCl 20 mg/ml Amino, Injektionslösung",
+       "pack_size": "100 x 1 ml AMP",
+       "holder": "Amino AG, Fabrikation"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form.",
+     "flags": [
+      "authorised_not_verified_available",
+      "narcotic"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 4,
+     "total": 55
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "inform_substitution",
+    "text": "The prescribed pack cannot be supplied at present. The pharmacy can dispense a pack with the same active substance, strength and form from the list below, and informs you of the substitution. This medicine is a narcotic (dispensing category A+). This plan has not checked the narcotics rules for dispensing another pack, strength or form; the pharmacy checks them before it dispenses. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 53571 or the product name 'Morphin HCl 10 mg/ml Bichsel, Injektionslösung'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ],
+   "narcotic": {
+    "category": "A+",
+    "note": "This medicine is a narcotic (dispensing category A+). This plan has not checked the narcotics rules for dispensing another pack, strength or form; the pharmacy checks them before it dispenses.",
+    "confirmed": false
+   }
+  },
+  "interventions": []
+ },
+ "ospen": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680375230115",
+   "pack": {
+    "gtin": "7680375230115",
+    "name": "Ospen 1000, Filmtabletten",
+    "pack_size": "12 TABL",
+    "holder": "Sandoz Pharmaceuticals AG",
+    "substance": "phenoxymethylpenicillinum kalicum",
+    "atc": "J01CE02",
+    "strength": null,
+    "form": "Filmtabletten",
+    "dispensing_category": "B",
+    "strength_source": null,
+    "declared": "phenoxymethylpenicillinum kalicum 654 mg"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "not_listed",
+    "snapshot": "2026-12-07"
+   },
+   "forecast": null,
+   "steps": [
+    {
+     "kind": "not_comparable",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680375230542",
+       "name": "Ospen 1500, Filmtabletten",
+       "pack_size": "12 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      },
+      {
+       "gtin": "7680375230382",
+       "name": "Ospen 1000, Filmtabletten",
+       "pack_size": "24 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      },
+      {
+       "gtin": "7680375230627",
+       "name": "Ospen 1500, Filmtabletten",
+       "pack_size": "24 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance. The register does not show whether their strength is the same as this pack's: compare them by hand.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 3,
+     "total": 3
+    },
+    {
+     "kind": "partial_quantity",
+     "evidence": [
+      "T4"
+     ],
+     "packs": [],
+     "quotes": [],
+     "note": "The substance is on BWL's list for partial quantities.",
+     "flags": [],
+     "basis": [
+      {
+       "quote": "Es wird empfohlen, dass Leistungserbringer von den Arzneimitteln mit diesen Wirkstoffen Teilmengen abgeben.",
+       "passage": "bag-rs-engpass.de:4.1#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > 4 Abgabe von Teilmengen > Ziff. 4.1 Ausgangslage",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Die Abgabe von Teilmengen sowie deren Vergütung ist im Folgemonat nach Streichung eines Wirkstoffes von der Liste noch möglich.",
+       "passage": "bag-rs-engpass.de:4.1#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > 4 Abgabe von Teilmengen > Ziff. 4.1 Ausgangslage",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "list_entry": "J01CE02 Phenoxymethylpenicillin",
+     "list_source": {
+      "label": "Wirkstoffliste Teilmengenabgabe, gültig ab 1. Dezember 2026",
+      "url": "https://www.bwl.admin.ch/dam/de/sd-web/ws5JUrYGfAcj/Liste%20Teilmengen%2001.12.2026-D.pdf",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "compare_first",
+    "text": "The prescribed pack cannot be supplied at present. For the packs of the same active substance listed below, the register does not show whether the strength is the same; the pharmacy compares them before it dispenses one. Dispensing another strength or form needs your agreement. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "solution_ready",
+   "patient_script_precondition": "Send only after the prescriber has agreed to the other strength or form.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 37523 or the product name 'Ospen 1000, Filmtabletten'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ },
+ "ibuprofen": {
+  "status": "ok",
+  "mode": "workflow",
+  "error": null,
+  "plan": {
+   "gtin": "7680491560035",
+   "pack": {
+    "gtin": "7680491560035",
+    "name": "Ibuprofen-Mepha Teva 400 mg, Filmtabletten",
+    "pack_size": "20 TABL",
+    "holder": "Mepha Pharma AG",
+    "substance": "ibuprofenum",
+    "atc": "M01AE01",
+    "strength": "400 mg",
+    "form": "Filmtabletten",
+    "dispensing_category": "B",
+    "strength_source": "name",
+    "declared": "ibuprofenum 400 mg"
+   },
+   "draft": true,
+   "ladder_note": "DRAFT ladder: a reading of official documents by a model. No pharmacist has confirmed it. The pharmacist decides and approves; nothing is ordered or sent.",
+   "bwl": {
+    "status": "not_listed",
+    "snapshot": "2026-12-07"
+   },
+   "forecast": null,
+   "steps": [
+    {
+     "kind": "same_substance_pack",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680679910034",
+       "name": "Ibu Zentiva 400 mg, Filmtabletten",
+       "pack_size": "20 TABL",
+       "holder": "Helvepharm AG"
+      },
+      {
+       "gtin": "7680673730096",
+       "name": "Irfen 400 mg, Filmtabletten",
+       "pack_size": "20 TABL",
+       "holder": "Mepha Pharma AG"
+      },
+      {
+       "gtin": "7680481641027",
+       "name": "Ibuprofen Sandoz 400, Filmtabletten",
+       "pack_size": "20 TABL",
+       "holder": "Sandoz Pharmaceuticals AG"
+      },
+      {
+       "gtin": "7680475960257",
+       "name": "Optifen 400, Filmtabletten",
+       "pack_size": "20 TABL",
+       "holder": "Spirig HealthCare AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs with the same substance, strength and form that are not on BWL's list.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      },
+      {
+       "quote": "Sind mehrere Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste aufgeführt, so können Apotheker oder Apothekerinnen bei gleicher medizinischer Eignung für die versicherte Person ein preisgünstigeres Arzneimittel abgeben",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      },
+      {
+       "quote": "Ersetzt die abgebende Person das verschriebene durch ein preisgünstigeres Arzneimittel, so informiert sie die verschreibende Person darüber.",
+       "passage": "kvg.de:art_52_a#0",
+       "where": "Bundesgesetz über die Krankenversicherung (KVG), SR 832.10 > 2. Titel: Obligatorische Krankenpflegeversicherung > 4. Kapitel: Leistungserbringer > 4. Abschnitt: Tarife und Preise > Art. 52a Substitutionsrecht",
+       "publisher": "Fedlex (Bundeskanzlei)",
+       "date": "2026-07-01",
+       "url": "https://www.fedlex.admin.ch/eli/cc/1995/1328_1328_1328/de#art_52_a"
+      }
+     ],
+     "shown": 4,
+     "total": 38
+    },
+    {
+     "kind": "other_strength_or_form",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680500630469",
+       "name": "Spedifen 400, granulare",
+       "pack_size": "30 SAC",
+       "holder": "Zambon Svizzera SA"
+      },
+      {
+       "gtin": "7680500630704",
+       "name": "Spedifen 400, granulare",
+       "pack_size": "12 SAC",
+       "holder": "Zambon Svizzera SA"
+      },
+      {
+       "gtin": "7680704250012",
+       "name": "Alcacyl Ibu 400, Pulver zur Herstellung einer Suspension zum Einnehmen",
+       "pack_size": "10 BEU",
+       "holder": "Hänseler AG"
+      },
+      {
+       "gtin": "7680690500016",
+       "name": "Irfen Dolo liquid caps 400 mg, Weichkapseln",
+       "pack_size": "10 KAP",
+       "holder": "Mepha Pharma AG"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance in another strength or form.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 4,
+     "total": 76
+    },
+    {
+     "kind": "not_comparable",
+     "evidence": [
+      "T3"
+     ],
+     "packs": [
+      {
+       "gtin": "7680496690140",
+       "name": "Brufen, Brausegranulat",
+       "pack_size": "20 SAC",
+       "holder": "Viatris Pharma GmbH"
+      },
+      {
+       "gtin": "7680679420021",
+       "name": "Ibuprofen Viatris, Brausegranulat",
+       "pack_size": "20 SAC",
+       "holder": "Viatris Pharma GmbH"
+      },
+      {
+       "gtin": "7680656080019",
+       "name": "Algifor Dolo Junior, Suspension, Sachets",
+       "pack_size": "18 SAC",
+       "holder": "Verfora SA"
+      }
+     ],
+     "quotes": [],
+     "note": "Authorised packs of the same substance. The register does not show whether their strength is the same as this pack's: compare them by hand.",
+     "flags": [
+      "authorised_not_verified_available"
+     ],
+     "basis": [
+      {
+       "quote": "Abgabe einer in der Schweiz zugelassenen und in der SL aufgeführten Alternative (anderes Präparat mit gleichem Wirkstoff, andere Dosisstärke, andere Packungsgrösse oder geeignete Darreichungsform, alternatives Arzneimittel).",
+       "passage": "bag-rs-engpass.de:2#0",
+       "where": "Rundschreiben des BAG vom 29. April 2025 zur Vergütung bei Versorgungsengpässen > Ziff. 2 Allgemeine Hinweise",
+       "publisher": "BAG",
+       "date": "2025-04-29",
+       "url": "https://www.bag.admin.ch/dam/de/sd-web/mFxSIrcNXtOz/Rundschreiben%20des%20BAG%20vom%2029.%20April%202025%20zur%20Verg%C3%BCtung%20bei%20Versorgungsengp%C3%A4ssen.pdf"
+      }
+     ],
+     "shown": 3,
+     "total": 3
+    }
+   ],
+   "prescriber_note": {
+    "purpose": "inform_substitution",
+    "text": "The prescribed pack cannot be supplied at present. The pharmacy can dispense a pack with the same active substance, strength and form from the list below, and informs you of the substitution. The choice of medicine and dose is yours. This note is a draft; the pharmacist reviews it before it is sent."
+   },
+   "patient_script": "set_aside",
+   "patient_script_precondition": "Send only after the pack (or the alternative pack) has been ordered, has arrived and is set aside for the patient. The plan does not know the pharmacy's shelf.",
+   "manual_checks": [
+    {
+     "page": "https://www.swissmedic.ch/swissmedic/de/home/humanarzneimittel/marktueberwachung/out-of-stock.html",
+     "look_for": "authorisation number 49156 or the product name 'Ibuprofen-Mepha Teva 400 mg, Filmtabletten'",
+     "why": "Whether Swissmedic approved a pack in foreign packaging for this shortage (Art. 9b para. 2 HMG) is published on swissmedic.ch only. Its terms of use forbid automated queries, so this tool does not look."
+    }
+   ]
+  },
+  "interventions": []
+ }
+}

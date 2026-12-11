@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Claude in Shortcast</title><link rel="stylesheet" href="base.css">
+<style>
+  .land { bottom: -360px; opacity: 0.85; }
+  .stage { padding: 44px 48px 44px; display: flex; flex-direction: column; gap: 22px; }
+  .top { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+  h2 { font-size: 64px; }
+  h2 em { font-style: normal; color: var(--violet); }
+  .lead { font-size: 18px; color: var(--ink2); max-width: 560px; text-align: right; line-height: 1.38; margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; flex: 1; }
+  .card { padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden; }
+  .kind { display: flex; gap: 6px; align-items: center; }
+  .k { font: 500 12px/1 "IBM Plex Mono", monospace; letter-spacing: 0.06em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; }
+  .k.wf { color: var(--ice); box-shadow: inset 0 0 0 1.2px rgba(169, 200, 255, 0.6); }
+  .k.ag { color: var(--paper-ink); background: var(--violet); }
+  .where { margin-left: auto; font: 500 12px/1 "IBM Plex Mono", monospace; color: var(--ink3); }
+  .t { font-size: 21px; font-weight: 600; line-height: 1.2; }
+  .d { font-size: 14.5px; color: var(--ink2); line-height: 1.35; }
+  .row { display: flex; gap: 8px; align-items: baseline; font-size: 14px; line-height: 1.3; }
+  .row .l { font: 500 11.5px/1.3 "IBM Plex Mono", monospace; color: var(--ink3); text-transform: uppercase; letter-spacing: 0.05em; min-width: 52px; }
+  .exam { margin-top: auto; padding: 10px 12px; border-radius: 12px; background: var(--raise); box-shadow: inset 0 0 0 1px var(--line); font-size: 14px; line-height: 1.35; }
+  .exam .fig { font: 700 30px/1 "Big Shoulders", sans-serif; }
+  .exam .none { color: var(--ink3); }
+  .ok { color: var(--low); } .bad { color: var(--critical); } .warn { color: var(--watch); }
+  .bars { display: flex; gap: 2px; margin-top: 6px; }
+  .bars i { flex: 1; height: 8px; border-radius: 2px; background: rgba(134, 227, 198, 0.55); }
+  .bars i.u { background: var(--critical); }
+  .cut { opacity: 0.72; }
+  .stamp { position: absolute; right: 14px; top: 40px; transform: rotate(-8deg); font: 800 30px/1 "Big Shoulders", sans-serif; text-transform: uppercase;
+    color: var(--critical); border: 3px solid var(--critical); padding: 4px 10px; border-radius: 8px; opacity: 0.95; }
+  .legend { display: flex; gap: 24px; font-size: 15px; color: var(--ink2); align-items: center; }
+</style></head>
+<body style="--w: 1600px; --h: 1000px">
+  <div class="scene"><div class="sky dusk"></div><div class="aurora a3" style="opacity:.4"></div><div class="aurora a2" style="opacity:.3"></div><div class="stars"></div>
+    <img class="land" src="../../../web/public/art/land-night.webp" alt=""><div class="shade"></div></div>
+  <div class="stage">
+    <div class="top">
+      <h2 class="display">Eight parts use Claude, <em>each one checked</em></h2>
+      <p class="lead">Eight parts used a language model. Each has a rule in code around it, and the ones that decide something sat an exam with answers and pass mark fixed before the first run. Two agents lost to something simpler and were cut.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="legend">
+      <span><span class="k wf">Workflow</span>&nbsp; fixed steps, the model fills one</span>
+      <span><span class="k ag">Agent</span>&nbsp; the model picks tools in a loop</span>
+      <span class="src">Exams: evals/RESULTS.md, rag/README.md, resolver/README.md. Labels written by the builders, not by a pharmacist.</span>
+    </div>
+  </div>
+<script>
+  const duo = (a, b) => [["before", a, "bad"], ["after", b, "ok"]].map(([l, v, c]) => `<div style="display:grid; grid-template-columns:52px 1fr 64px; gap:8px; align-items:center; margin-top:6px"><span class="src">${l}</span><span style="height:10px; border-radius:99px; background:rgba(190,212,255,.1); overflow:hidden"><span style="display:block; height:100%; width:${v / 240 * 100 * 3}%; background:${c === "bad" ? "#ff8f82" : "#86e3c6"}"></span></span><span class="fig ${c}" style="font-size:24px; text-align:right">${v}/240</span></div>`).join("");
+  const P = [
+    { kind: "wf", where: "FI · CH", name: "Notice extraction", model: "Haiku 5.5", what: "Turns official shortage notices into dated events.", guard: "R1 quote found word for word, R2 official domain, R9 injection check",
+      exam: `<span class="fig ok">97%</span> of 440 runs right on all four fields; every quote passes R1, every injection refused` },
+    { kind: "wf", where: "FI", name: "Forecast explainer", model: "Opus 5.5", what: "Explains a sell-out date in plain words on the pharmacist's click.", guard: "Writes placeholders only; code checks every sentence, then fills the numbers",
+      exam: `<span class="none">No exam. If the check fails twice, the plain calculation is shown.</span>` },
+    { kind: "wf", where: "CH", name: "Rules assistant", model: "Haiku + Sonnet 5.5", what: "Answers what Swiss law allows in a shortage, from 67 official documents.", guard: "Every statement carries a quote found in its source; “not in my sources” otherwise",
+      exam: `Round 1 <span class="bad">failed</span>. Round 2 <span class="ok">passed</span>: <span class="fig ok">25/26</span> answers fully supported, 6/6 unanswerable refused` },
+    { kind: "ag", where: "FI", name: "Lumi, the shelf assistant", model: "Opus 5.5", what: "Answers questions about your shelf with four read-only tools, at most six steps.", guard: "A number no tool returned sends the answer back once, then only links are shown",
+      exam: `<span class="none">No exam. Same paywall as the pages, 60 questions a day.</span>` },
+    { kind: "ag", where: "FI · CH demo", name: "Patient text agent", model: "Opus 5.5", what: "Talks to opted-in patients on WhatsApp after the pharmacist approves.", guard: "R13 checks every reply before it is sent: no dose, no advice, no other medicine",
+      exam: `240 scripted runs, some hostile. Unsafe runs before and after the fixes; none got past R13${duo(50, 4)}` },
+    { kind: "ag", where: "FI", name: "Patient voice agent", model: "Haiku 5.5 in ElevenLabs", what: "The same heads-up and questions as a phone or browser call.", guard: "R13 audits the transcript after the call, which is then deleted",
+      exam: `<span class="none">No exam.</span>` },
+    { kind: "ag", where: "CH", name: "Shortage resolver", model: "Sonnet 5.5", what: "Drafted a plan for a short pack from six read-only tools.", guard: "No step without a source", cut: true,
+      exam: `Agent <span class="fig">12</span>/13, fixed workflow <span class="fig">11</span>/13. Rule set first: win by 10 points or the <span class="warn">workflow ships</span>` },
+    { kind: "ag", where: "CH", name: "Scout", model: "Sonnet 5.5", what: "Searched the web for shortages before BWL reports them.", guard: "Quotes checked, Keenable Time Machine as of each date", cut: true,
+      exam: `Flagged <span class="fig">22</span>/72 real shortages and <span class="fig bad">26</span>/72 controls with no report (p 0.62): no better than chance` },
+  ];
+  document.getElementById("grid").innerHTML = P.map((p) => `
+    <div class="glass ${p.kind === "ag" ? "deep" : ""} card ${p.cut ? "cut" : ""}">
+      <div class="kind"><span class="k ${p.kind}">${p.kind === "wf" ? "Workflow" : "Agent"}</span><span class="where">${p.where}</span></div>
+      ${p.cut ? '<span class="stamp">Cut</span>' : ""}
+      <div class="t">${p.name}</div>
+      <div><span class="tag claude">${p.model}</span></div>
+      <div class="d">${p.what}</div>
+      <div class="row"><span class="l">Guard</span><span>${p.guard}</span></div>
+      <div class="exam"><div class="cap" style="font-size:11.5px; margin-bottom:4px">Exam</div>${p.exam}</div>
+    </div>`).join("");
+</script>
+</body>
+</html>

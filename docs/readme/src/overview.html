@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>How Shortcast works</title><link rel="stylesheet" href="base.css">
+<style>
+  .land { bottom: -380px; opacity: 0.95; }
+  .stage { padding: 40px 44px 40px; display: flex; flex-direction: column; gap: 18px; }
+  .top { display: flex; align-items: flex-end; justify-content: space-between; }
+  h2 { font-size: 66px; }
+  .sub { font-size: 19px; color: var(--ink2); max-width: 640px; text-align: right; line-height: 1.35; }
+  .cols { display: grid; grid-template-columns: 1fr 1.08fr 1fr 1.05fr 1.12fr; gap: 26px; flex: 1; }
+  .col { padding: 18px 16px 16px; display: flex; flex-direction: column; gap: 9px; position: relative; }
+  .col:not(:last-child)::after { content: ""; position: absolute; right: -22px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%) rotate(45deg);
+    border-top: 3px solid var(--ink2); border-right: 3px solid var(--ink2); border-radius: 2px; opacity: 0.7; }
+  .hd { display: flex; align-items: center; gap: 10px; padding: 0 4px 6px; }
+  .hd .k { font: 800 30px/1 "Big Shoulders", sans-serif; text-transform: uppercase; }
+  .hd .w { font: 500 13px/1.2 "IBM Plex Mono", monospace; color: var(--ink3); text-transform: uppercase; letter-spacing: 0.05em; margin-left: auto; text-align: right; }
+  .it { padding: 10px 12px; border-radius: 12px; background: var(--raise); box-shadow: inset 0 0 0 1px var(--line); }
+  .it .t { font-size: 16.5px; font-weight: 600; line-height: 1.2; display: flex; gap: 8px; align-items: baseline; }
+  .it .t .fl { margin-left: auto; font: 500 11.5px/1 "IBM Plex Mono", monospace; color: var(--ink3); white-space: nowrap; }
+  .it .d { font-size: 13.5px; color: var(--ink2); line-height: 1.3; margin-top: 3px; }
+  .it .tg { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 5px; }
+  .it .tg .tag { font-size: 10.5px; padding: 1px 7px; }
+  .grp { font: 500 11.5px/1 "IBM Plex Mono", monospace; color: var(--ink3); letter-spacing: 0.08em; text-transform: uppercase; margin: 4px 4px 0; }
+  .c1 .k { color: var(--ice); } .c2 .k { color: var(--keen); } .c3 .k { color: var(--paper); } .c4 .k { color: var(--watch); } .c5 .k { color: var(--low); }
+  .c2 { box-shadow: inset 0 0 0 1.5px rgba(134, 227, 198, 0.45), 0 24px 48px -32px rgba(2, 4, 14, 0.9); }
+  .motto { display: grid; grid-template-columns: 1fr 1.08fr 1fr 1.05fr 1.12fr; gap: 26px; margin-top: -4px; }
+  .motto span { text-align: center; font: 700 22px/1 "Big Shoulders", sans-serif; text-transform: uppercase; letter-spacing: 0.03em; }
+  .money { display: grid; grid-template-columns: 220px repeat(5, 1fr); gap: 12px; padding: 16px 18px; align-items: stretch;
+    box-shadow: inset 0 0 0 1.5px rgba(255, 171, 102, 0.55), 0 24px 48px -32px rgba(2, 4, 14, 0.9); }
+  .money .k { font: 800 30px/1 "Big Shoulders", sans-serif; text-transform: uppercase; color: var(--creem); align-self: center; }
+  .money .m { padding: 10px 12px; border-radius: 12px; background: rgba(255, 171, 102, 0.07); box-shadow: inset 0 0 0 1px rgba(255, 171, 102, 0.25); position: relative; }
+  .money .m:not(:last-child)::after { content: "→"; position: absolute; right: -11px; top: 50%; transform: translateY(-50%); color: var(--creem); font-weight: 700; }
+  .money .m b { display: block; font-size: 16px; }
+  .money .m span { font-size: 13.5px; color: var(--ink2); }
+</style></head>
+<body style="--w: 1600px; --h: 1240px">
+  <div class="scene"><div class="sky"></div><div class="aurora a1" style="opacity:.35"></div><div class="aurora a2"></div><div class="aurora a3"></div><div class="aurora a4" style="opacity:.35"></div><div class="stars"></div>
+    <img class="land" src="../../../web/public/art/land-night.webp" alt=""><img class="land" src="../../../web/public/art/fore-night.webp" alt=""><div class="shade"></div></div>
+  <div class="stage">
+    <div class="top">
+      <h2 class="display">How Shortcast works</h2>
+      <p class="sub">It reads official open data, Keenable adds what the registers don't say, small models forecast, rules in code check every step, and the pharmacist approves.</p>
+    </div>
+
+    <div class="cols" id="cols"></div>
+    <div class="motto"><span></span><span></span><span style="color:var(--paper)">Models predict</span><span style="color:var(--watch)">Rules decide</span><span style="color:var(--low)">Pharmacists approve</span></div>
+
+    <div class="glass deep money">
+      <span class="k">Money · CREEM</span>
+      <div class="m"><b>Free</b><span>10 medicines, two forecasts each</span></div>
+      <div class="m"><b>Hosted checkout</b><span>€49 per location a month, €19 credit pack</span></div>
+      <div class="m"><b>Signed webhook</b><span>verified, deduplicated, refunds and disputes taken back</span></div>
+      <div class="m"><b>Credit ledger</b><span>append-only; 1 credit per check or patient contact</span></div>
+      <div class="m"><b>Unlock</b><span>500 medicines, sell-out dates, plans; API pack for other agents</span></div>
+    </div>
+  </div>
+<script>
+  const T = { k: "keen", c: "creem", a: "claude", r: "rule", o: "open" };
+  const tag = (s) => s.split(",").filter(Boolean).map((x) => { const [k, ...l] = x.split(":"); return `<span class="tag ${T[k]}">${l.join(":")}</span>`; }).join("");
+  const item = ([t, fl, d, tg]) => `<div class="it"><div class="t">${t}<span class="fl">${fl}</span></div>${d ? `<div class="d">${d}</div>` : ""}${tg ? `<div class="tg">${tag(tg)}</div>` : ""}</div>`;
+  const COLS = [
+    { c: "c1", k: "Read", w: "official open data", items: [
+      ["Fimea register + shortage file", "FI", "30k products, 147k packs; loaded every morning, every daily copy kept and diffed", "o:open data"],
+      ["THL weekly cases", "FI", "flu, RSV, COVID, rhinovirus, mycoplasma", "k:keenable fetch"],
+      ["Pharmaca Fennica pages", "FI", "the announced return date of each short pack", "k:keenable fetch"],
+      ["Stock-out reports", "FI", "pharmacies report what they can't get (+1 credit)", "c:credit bonus"],
+      ["BWL reports, Swissmedic register", "CH", "shortage reports with BWL's end date; every authorised pack", "o:open data"],
+      ["BAG cases, Fedlex, BAG / BWL texts", "CH", "flu, COVID, RSV; 67 rule documents in DE / FR / IT", "o:open data"],
+    ] },
+    { c: "c2", k: "Sense", w: "keenable", items: [
+      ["Fetch with a JSON schema", "FI", "reads a product page live while the pharmacist waits; date kept only if quoted word for word", "k:fetch,r:R1"],
+      ["Realtime search", "FI", "the last 30 days of shortage news on the pack page", "k:realtime"],
+      ["Time Machine", "FI", "past versions of each page: 431 return dates and how they moved", "k:time machine"],
+      ["Search + extraction", "FI", "regulator notices and news per substance; Claude turns them into dated events", "k:search,a:claude haiku,r:R1 R2 R9"],
+      ["Monitors", "FI", "webhook for new shortage news, matched to the watch lists", "k:monitors"],
+    ] },
+    { c: "c3", k: "Predict", w: "small models, no LLM", items: [
+      ["Shortage radar", "FI", "which packs go short in the next 6 weeks", "o:gradient boosting"],
+      ["Return-date slip", "FI", "will the announced date hold; the realistic date if not", "o:logistic regression"],
+      ["Illness wave → sell-out", "FI · CH", "cases in 2 weeks, then the day your own shelf runs out and the day to order", "o:ridge, walk-forward"],
+      ["Early warning", "CH", "weekly top 30 substances before a BWL report", "o:lift score"],
+      ["BWL date track record", "CH", "how often a BWL end date held in the past", "o:calibrated table"],
+      ["Nightly scoreboard", "FI", "each forecast scored against every later Fimea file", "o:backtest"],
+    ] },
+    { c: "c4", k: "Decide", w: "rules in code", items: [
+      ["Alternatives ladder", "FI", "substitution group → other strength or form (57 f §) → special-permit import → prescriber note", "r:R3 R4 R10"],
+      ["Resolver plans", "CH", "fixed workflow over six read-only tools; no step without a source", "r:R10,o:no model"],
+      ["Order cap", "FI · CH", "a stock-up is capped at 30 days of forecast need; no order when the supplier is short", "r:R5"],
+      ["Abstain without evidence", "FI", "a forecast with nothing behind it is not shown", "r:R8"],
+      ["Number check", "FI", "Claude's explanations use placeholders; code fills in every number", "a:claude opus"],
+      ["Patient message guards", "FI · CH", "fixed opener, then every reply checked: no dose, no advice", "r:R7 R12 R13"],
+    ] },
+    { c: "c5", k: "Approve", w: "the pharmacist's app", items: [
+      ["Today, Shelf, Forecast", "FI", "the morning check, everything watched, the timelines", ""],
+      ["Medicine page", "FI", "live read, both forecasts, what may be given instead", "k:fetch,c:1 credit"],
+      ["Order before a wave", "FI", "sell-out date, order-by date, draft order", "c:plan"],
+      ["Stock-up list and plans", "CH", "order this week; approve or reject each plan", ""],
+      ["Patients", "FI · CH demo", "opted-in patients get a heads-up by WhatsApp or call", "a:claude,c:1 credit"],
+      ["Lumi · Rules assistant", "FI · CH", "ask your shelf; ask Swiss law", "a:claude"],
+    ] },
+  ];
+  document.getElementById("cols").innerHTML = COLS.map((c) =>
+    `<div class="glass col ${c.c}"><div class="hd"><span class="k">${c.k}</span><span class="w">${c.w}</span></div>${c.items.map(item).join("")}</div>`).join("");
+</script>
+</body>
+</html>

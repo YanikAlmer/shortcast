@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/cron/notify", "schedule": "30 8 * * *" },
+    { "path": "/api/cron/purge", "schedule": "0 3 * * *" },
+    { "path": "/api/cron/billing-refill", "schedule": "0 6 * * *" }
+  ]
+}

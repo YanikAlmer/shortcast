@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>The app</title><link rel="stylesheet" href="base.css">
+<style>
+  .land { bottom: -330px; opacity: 0.9; }
+  .stage { padding: 44px 48px 44px; display: flex; flex-direction: column; gap: 22px; }
+  h2 { font-size: 64px; }
+  h2 em { font-style: normal; color: var(--low); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; flex: 1; }
+  .card { padding: 16px 16px 16px; display: flex; flex-direction: column; gap: 10px; }
+  .hd { display: flex; align-items: baseline; gap: 12px; }
+  .n { font: 700 36px/1 "Big Shoulders", sans-serif; color: var(--ice); }
+  .t { font-size: 20px; font-weight: 600; }
+  .fl { margin-left: auto; font: 500 12px/1 "IBM Plex Mono", monospace; color: var(--ink3); }
+  .d { font-size: 14.5px; color: var(--ink2); line-height: 1.35; min-height: 40px; }
+  .shot { aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 16px 32px -18px rgba(0, 0, 0, 0.9); background: #eef1f8; }
+  .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tags { margin-top: auto; display: flex; gap: 6px; flex-wrap: wrap; }
+</style></head>
+<body style="--w: 1600px; --h: 1070px">
+  <div class="scene"><div class="sky dawn"></div><div class="aurora a1" style="opacity:.25"></div><div class="aurora a4" style="opacity:.25"></div><div class="stars"></div>
+    <img class="land" src="../../../web/public/art/land-night.webp" alt=""><div class="shade"></div></div>
+  <div class="stage">
+    <h2 class="display">One shortage, <em>from question to patient</em></h2>
+    <div class="grid" id="grid"></div>
+  </div>
+<script>
+  const S = [
+    { n: 1, t: "Ask Lumi", fl: "Finland", img: "ask", pos: "0% 0%", d: "“Which of my medicines will come back late?” Every number in the answer comes from a tool.", tags: "claude:Opus 5.5 · 4 read-only tools" },
+    { n: 2, t: "See the forecast", fl: "Finland", img: "pack", pos: "0% 0%", d: "Fimea says 19 Apr 2027. Shortcast expects 27 Dec 2027: 69 % likely later than announced.", tags: "open:slip model,keen:Keenable data" },
+    { n: 3, t: "Read the source live", fl: "Finland", img: "live", pos: "0% 0%", d: "Keenable fetches the product page and 30 days of news while you wait. R1 drops any line not on the page.", tags: "keen:fetch + JSON schema,keen:realtime search,rule:R1" },
+    { n: 4, t: "Order before the wave", fl: "Switzerland", img: "stockup", pos: "0% 0%", d: "Flu ×1.9 in two weeks, so this pack runs out early: order today. R5 caps the quantity.", tags: "open:illness model,rule:R5" },
+    { n: 5, t: "Approve the plan", fl: "Switzerland", img: "plan", pos: "0% 0%", d: "Every step rests on a register entry or an official quote. Nothing is sent or ordered.", tags: "open:fixed workflow · no model,rule:R10" },
+    { n: 6, t: "Tell the patient", fl: "Switzerland · demo", img: "patient", pos: "0% 0%", d: "Asked about halving the dose, the assistant does not answer and hands over to the pharmacist.", tags: "claude:Opus 5.5,rule:R12 R13" },
+  ];
+  const tg = (s) => s.split(",").map((x) => { const [k, l] = x.split(":"); return `<span class="tag ${k}">${l}</span>`; }).join("");
+  document.getElementById("grid").innerHTML = S.map((s) => `
+    <div class="glass card">
+      <div class="hd"><span class="n">${s.n}</span><span class="t">${s.t}</span><span class="fl">${s.fl}</span></div>
+      <div class="d">${s.d}</div>
+      <div class="shot"><img src="shots/${s.img}.jpg" style="object-position:${s.pos}" alt=""></div>
+      <div class="tags">${tg(s.tags)}</div>
+    </div>`).join("");
+</script>
+</body>
+</html>
